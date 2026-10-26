@@ -6,8 +6,8 @@
   <title>Sam Khalaf | SCADA &amp; Controls Engineer</title>
   <meta name="description" content="Sam Khalaf, SCADA and controls engineer: PLC, HMI/SCADA, BMS/EPMS, industrial networking, troubleshooting, validation, commissioning. Ignition Gold certified.">
   <meta name="author" content="Sam Khalaf">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#05080f">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://samkhalaf.org/">
 
   <!-- Link previews (LinkedIn, Slack, iMessage). These must be absolute URLs. -->
@@ -28,6 +28,12 @@
   <!-- The three project videos are YouTube players, and their preview pictures come from YouTube too; script.js adds both. -->
   <link rel="dns-prefetch" href="https://www.youtube-nocookie.com">
   <link rel="dns-prefetch" href="https://i.ytimg.com">
+
+  <!-- Type: Manrope for the page, JetBrains Mono for tags and data. The self-hosted
+       Poppins and DejaVu Mono in styles.css are the fallbacks if these do not load. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="./styles.css">
 
@@ -66,9 +72,9 @@
 
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <ul role="list">
-          <li><a href="#stack">Skills</a></li>
           <li><a href="#demo">Demo</a></li>
           <li><a href="#projects">Work</a></li>
+          <li><a href="#stack">Skills</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#credentials">Credentials</a></li>
           <li><a href="#background">Education</a></li>
@@ -91,8 +97,30 @@
          INTRODUCTION: who, what, where, and the proof, before anything else
          ===================================================================== -->
     <section class="hero" aria-labelledby="hero-title">
-      <!-- A slow field of connected nodes, drawn by script.js; decoration only. -->
+      <!-- A slow field of connected nodes, drawn by script.js; kept for the script, hidden by the stylesheet. -->
       <canvas class="hero-net" aria-hidden="true"></canvas>
+      <!-- A faint chilled-water loop, line art only, behind the portrait. Decoration. -->
+      <svg class="hero-schematic" viewBox="0 0 900 520" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+          <path d="M90 150H250M370 150H500M556 150H780V400H90V150"/>
+          <rect x="250" y="112" width="120" height="76" rx="6"/>
+          <path d="M268 136h84M268 152h60M268 168h72"/>
+          <circle cx="528" cy="150" r="28"/>
+          <path d="M518 136l26 14-26 14z"/>
+          <path d="M420 388l24 24v-24l-24 24z"/>
+          <path d="M660 150V96"/>
+          <circle cx="660" cy="74" r="22"/>
+          <rect x="330" y="230" width="220" height="100" rx="8"/>
+          <path d="M350 258h180M350 282h130M350 306h150"/>
+          <path d="M90 300H40"/>
+          <circle cx="18" cy="300" r="20"/>
+        </g>
+        <g fill="currentColor">
+          <path d="M180 143l16 7-16 7z"/>
+          <path d="M787 270l-7 16-7-16z"/>
+          <path d="M300 407l-16-7 16-7z"/>
+        </g>
+      </svg>
       <div class="wrap">
         <div class="hero-grid">
           <div class="hero-copy">
@@ -104,31 +132,33 @@
               <a class="btn" href="./assets/docs/sam-khalaf-resume.pdf" download><svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 3v10M5.5 9 10 13.5 14.5 9M4 17h12"/></svg>Download résumé</a>
               <a class="hero-link" href="https://www.linkedin.com/in/sam-khalaf-352b83169" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </p>
-            <!-- Credentials at a glance: one large tile for Ignition (Gold leads), and two equal tiles beside it. -->
-            <ul class="hero-quals" role="list">
-              <li><a class="qual qual-ignition" href="#certs-ignition" aria-label="Ignition Gold Certified, Ignition Core Certified, and the Ignition 8.3 Credential">
-                <img class="badge-gold" src="./assets/ignition-gold-badge.webp" width="250" height="251" decoding="async" alt="">
-                <img class="badge-core" src="./assets/ignition-core-badge.webp" width="250" height="251" decoding="async" alt="">
-                <img class="badge-83" src="./assets/ignition-83-badge.webp" width="248" height="256" decoding="async" alt="">
-              </a></li>
-              <li><a class="qual" href="#certs-procore" aria-label="Procore Certified: Project Manager, Admin, and Superintendent">
-                <span class="qual-plate"><img src="./assets/procore-badge-pm.webp" width="968" height="700" decoding="async" alt=""><img src="./assets/procore-badge-admin.webp" width="968" height="700" decoding="async" alt=""><img src="./assets/procore-badge-superintendent.webp" width="968" height="700" decoding="async" alt=""></span>
-                <span class="qual-label"><strong>Procore Certified</strong><span>PM, Admin, Superintendent</span></span>
-              </a></li>
-              <li><a class="qual" href="#certs-nachi" aria-label="Nachi robot training: operation, programming, PLC and I/O">
-                <span class="qual-plate"><img src="./assets/logo-nachi.webp" width="160" height="160" decoding="async" alt=""></span>
-                <span class="qual-label"><strong>Nachi robot training</strong><span>Programming, PLC and I/O</span></span>
-              </a></li>
-            </ul>
+            <a class="hero-scroll" href="#demo"><span class="hero-scroll-line" aria-hidden="true"></span>Or try the live plant display</a>
           </div>
           <div class="hero-visual">
             <div class="portrait">
-              <img src="/assets/3.jpg"
-                   srcset="/assets/3.jpg , /assets/3.jpg"
-                   sizes="(min-width: 62rem) 21rem, 15rem" width="640" height="640" fetchpriority="high" decoding="async" alt="Portrait of Sam Khalaf.">
+              <img src="./assets/3.jpg" width="640" height="640" fetchpriority="high" decoding="async" alt="Portrait of Sam Khalaf.">
+              <a class="portrait-chip" href="#certs-ignition"><img src="./assets/ignition-gold-badge.webp" width="250" height="251" decoding="async" alt="">Ignition Gold Certified<span>93.5%</span></a>
             </div>
           </div>
         </div>
+
+        <!-- Credentials at a glance: one large tile for Ignition (Gold leads), and two tiles beside it. -->
+        <ul class="hero-quals" role="list">
+          <li><a class="qual qual-ignition" href="#certs-ignition" aria-label="Ignition Gold Certified, Ignition Core Certified, and the Ignition 8.3 Credential">
+            <img class="badge-gold" src="./assets/ignition-gold-badge.webp" width="250" height="251" decoding="async" alt="">
+            <img class="badge-core" src="./assets/ignition-core-badge.webp" width="250" height="251" decoding="async" alt="">
+            <img class="badge-83" src="./assets/ignition-83-badge.webp" width="248" height="256" decoding="async" alt="">
+            <span class="qual-label"><strong>Ignition certified</strong><span>Gold, Core, and the 8.3 credential</span></span>
+          </a></li>
+          <li><a class="qual" href="#certs-procore" aria-label="Procore Certified: Project Manager, Admin, and Superintendent">
+            <span class="qual-plate"><img src="./assets/procore-badge-pm.webp" width="968" height="700" decoding="async" alt=""><img src="./assets/procore-badge-admin.webp" width="968" height="700" decoding="async" alt=""><img src="./assets/procore-badge-superintendent.webp" width="968" height="700" decoding="async" alt=""></span>
+            <span class="qual-label"><strong>Procore Certified</strong><span>PM, Admin, Superintendent</span></span>
+          </a></li>
+          <li><a class="qual" href="#certs-nachi" aria-label="Nachi robot training: operation, programming, PLC and I/O">
+            <span class="qual-plate"><img src="./assets/logo-nachi.webp" width="160" height="160" decoding="async" alt=""></span>
+            <span class="qual-label"><strong>Nachi robot training</strong><span>Programming, PLC and I/O</span></span>
+          </a></li>
+        </ul>
 
         <!-- Courses and other training: each issuer opens its records in the Credentials archive. -->
         <div class="hero-training">
@@ -170,76 +200,22 @@
           </a></li>
         </ul>
       </div>
+
+      <!-- The tools, drifting slowly across the full width. The list is repeated once so the
+           loop is seamless; it is decoration, and the same tools are listed in Skills. -->
+      <div class="marquee" aria-hidden="true">
+        <ul class="marquee-track">
+          <li>Ignition Perspective</li><li>UDTs and alarm pipelines</li><li>Allen-Bradley Studio 5000</li><li>Siemens TIA Portal</li><li>BACnet/IP</li><li>Modbus TCP</li><li>Profinet</li><li>SQL and Python</li><li>VLANs and switching</li><li>Commissioning</li><li>Root-cause analysis</li>
+        </ul>
+        <ul class="marquee-track">
+          <li>Ignition Perspective</li><li>UDTs and alarm pipelines</li><li>Allen-Bradley Studio 5000</li><li>Siemens TIA Portal</li><li>BACnet/IP</li><li>Modbus TCP</li><li>Profinet</li><li>SQL and Python</li><li>VLANs and switching</li><li>Commissioning</li><li>Root-cause analysis</li>
+        </ul>
+      </div>
     </section>
 
     <div class="sections">
-
-      <!-- SKILLS BY LAYER: the signal path, field to screen. -->
-      <section class="section" id="stack" aria-labelledby="stack-title">
-        <div class="wrap">
-          <header class="sec-head" data-num="01">
-            <p class="sec-kicker"><span class="sec-num">01</span>Skills</p>
-            <h2 id="stack-title">Skills by layer</h2>
-            <p class="sec-note">Field to screen</p>
-          </header>
-
-          <p class="section-lede">My strongest work sits at the boundaries between disciplines: what the field device is doing, what the PLC thinks is happening, what the network transports, and what the operator ultimately sees.</p>
-
-          <ol class="stack">
-            <li class="layer">
-              <svg class="layer-icon" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><path d="M4 60h64M36 46v14"/><circle cx="36" cy="28" r="18"/><text x="36" y="33">PT</text></svg>
-              <div>
-                <p class="layer-step">Acquire</p>
-                <h3>Field devices</h3>
-                <p>Sensors, actuators, motors, relays, valves, VFDs, and instrumentation, checked against the drawings.</p>
-                <ul class="tags" role="list" aria-label="Tools">
-                  <li>Electrical schematics</li><li>Wiring verification</li><li>I/O checks</li><li>Multimeters</li><li>Oscilloscopes</li><li>Root-cause analysis</li>
-                </ul>
-                <p class="layer-proof">See it in <a href="#experience">Controls Technician at AAM</a></p>
-              </div>
-            </li>
-            <li class="layer">
-              <svg class="layer-icon" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><path d="M6 14h60v44H6zM20 14v44M34 14v44M48 14v44"/><path d="M11 23h4M25 23h4M39 23h4M53 23h8M11 31h4M25 31h4M39 31h4M25 39h4M39 39h4M11 39h4"/></svg>
-              <div>
-                <p class="layer-step">Control</p>
-                <h3>Control logic</h3>
-                <p>Ladder logic, sequences, permissives, interlocks, and alarms, traced until the fault is found.</p>
-                <ul class="tags" role="list" aria-label="Tools">
-                  <li>Allen-Bradley Studio 5000</li><li>RSLogix 5000</li><li>Siemens TIA Portal</li><li>STEP 7</li><li>Ladder logic</li>
-                </ul>
-                <p class="layer-proof">See it in <a href="#project-cell-title">Fastening and traceability cell</a></p>
-              </div>
-            </li>
-            <li class="layer">
-              <svg class="layer-icon" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><path d="M6 20h60v24H6z"/><path d="M13 28h7v8h-7zM26 28h7v8h-7zM39 28h7v8h-7zM52 28h7v8h-7z"/><path d="M16 44v16M29 44v9M42 44v16M55 44v9"/></svg>
-              <div>
-                <p class="layer-step">Connect</p>
-                <h3>Industrial networks</h3>
-                <p>Ethernet and TCP/IP fundamentals, VLANs, switching, and routing, plus the industrial protocols that run over them.</p>
-                <ul class="tags" role="list" aria-label="Tools">
-                  <li>BACnet/IP</li><li>Modbus TCP</li><li>Profinet</li><li>CAN</li>
-                </ul>
-                <p class="layer-proof">See it in <a href="#project-network-title">Switched network labs</a></p>
-              </div>
-            </li>
-            <li class="layer">
-              <svg class="layer-icon" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><path d="M6 10h60v42H6zM36 52v9M22 61h28"/><path d="M13 42l9-11 8 6 9-15 8 10 12-6"/></svg>
-              <div>
-                <p class="layer-step">Visualize</p>
-                <h3>SCADA, BMS, and EPMS</h3>
-                <p>Equipment views, alarms, and trends that show operators what the system is doing, with SQL and Python where the data needs work.</p>
-                <ul class="tags" role="list" aria-label="Tools">
-                  <li>Ignition</li><li>UDTs</li><li>Alarms and trends</li><li>SQL</li><li>Python</li>
-                </ul>
-                <p class="layer-proof">See it in <a href="#project-ignition-title">Ignition BMS/EMS demonstration</a></p>
-              </div>
-            </li>
-          </ol>
-        </div>
-      </section>
-
       <!-- DEMO. A story column (what to do, what happened) beside the display. -->
-      <section class="section band" id="demo" aria-labelledby="demo-title">
+      <section class="section" id="demo" aria-labelledby="demo-title">
         <div class="wrap">
           <header class="sec-head" data-num="02">
             <p class="sec-kicker"><span class="sec-num">02</span>Live demo</p>
@@ -734,8 +710,72 @@
         </div>
       </section>
 
+      <!-- SKILLS BY LAYER: the signal path, field to screen. -->
+      <section class="section" id="stack" aria-labelledby="stack-title">
+        <div class="wrap">
+          <header class="sec-head" data-num="01">
+            <p class="sec-kicker"><span class="sec-num">01</span>Skills</p>
+            <h2 id="stack-title">Skills by layer</h2>
+            <p class="sec-note">Field to screen</p>
+          </header>
+
+          <p class="section-lede">My strongest work sits at the boundaries between disciplines: what the field device is doing, what the PLC thinks is happening, what the network transports, and what the operator ultimately sees.</p>
+
+          <ol class="stack">
+            <li class="layer">
+              <svg class="layer-icon" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><path d="M4 60h64M36 46v14"/><circle cx="36" cy="28" r="18"/><text x="36" y="33">PT</text></svg>
+              <div>
+                <p class="layer-step">Acquire</p>
+                <h3>Field devices</h3>
+                <p>Sensors, actuators, motors, relays, valves, VFDs, and instrumentation, checked against the drawings.</p>
+                <ul class="tags" role="list" aria-label="Tools">
+                  <li>Electrical schematics</li><li>Wiring verification</li><li>I/O checks</li><li>Multimeters</li><li>Oscilloscopes</li><li>Root-cause analysis</li>
+                </ul>
+                <p class="layer-proof">See it in <a href="#experience">Controls Technician at AAM</a></p>
+              </div>
+            </li>
+            <li class="layer">
+              <svg class="layer-icon" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><path d="M6 14h60v44H6zM20 14v44M34 14v44M48 14v44"/><path d="M11 23h4M25 23h4M39 23h4M53 23h8M11 31h4M25 31h4M39 31h4M25 39h4M39 39h4M11 39h4"/></svg>
+              <div>
+                <p class="layer-step">Control</p>
+                <h3>Control logic</h3>
+                <p>Ladder logic, sequences, permissives, interlocks, and alarms, traced until the fault is found.</p>
+                <ul class="tags" role="list" aria-label="Tools">
+                  <li>Allen-Bradley Studio 5000</li><li>RSLogix 5000</li><li>Siemens TIA Portal</li><li>STEP 7</li><li>Ladder logic</li>
+                </ul>
+                <p class="layer-proof">See it in <a href="#project-cell-title">Fastening and traceability cell</a></p>
+              </div>
+            </li>
+            <li class="layer">
+              <svg class="layer-icon" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><path d="M6 20h60v24H6z"/><path d="M13 28h7v8h-7zM26 28h7v8h-7zM39 28h7v8h-7zM52 28h7v8h-7z"/><path d="M16 44v16M29 44v9M42 44v16M55 44v9"/></svg>
+              <div>
+                <p class="layer-step">Connect</p>
+                <h3>Industrial networks</h3>
+                <p>Ethernet and TCP/IP fundamentals, VLANs, switching, and routing, plus the industrial protocols that run over them.</p>
+                <ul class="tags" role="list" aria-label="Tools">
+                  <li>BACnet/IP</li><li>Modbus TCP</li><li>Profinet</li><li>CAN</li>
+                </ul>
+                <p class="layer-proof">See it in <a href="#project-network-title">Switched network labs</a></p>
+              </div>
+            </li>
+            <li class="layer">
+              <svg class="layer-icon" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><path d="M6 10h60v42H6zM36 52v9M22 61h28"/><path d="M13 42l9-11 8 6 9-15 8 10 12-6"/></svg>
+              <div>
+                <p class="layer-step">Visualize</p>
+                <h3>SCADA, BMS, and EPMS</h3>
+                <p>Equipment views, alarms, and trends that show operators what the system is doing, with SQL and Python where the data needs work.</p>
+                <ul class="tags" role="list" aria-label="Tools">
+                  <li>Ignition</li><li>UDTs</li><li>Alarms and trends</li><li>SQL</li><li>Python</li>
+                </ul>
+                <p class="layer-proof">See it in <a href="#project-ignition-title">Ignition BMS/EMS demonstration</a></p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
       <!-- EXPERIENCE. To add a role, copy one <article class="role"> block and edit it. -->
-      <section class="section band" id="experience" aria-labelledby="experience-title">
+      <section class="section" id="experience" aria-labelledby="experience-title">
         <div class="wrap">
           <header class="sec-head" data-num="04">
             <p class="sec-kicker"><span class="sec-num">04</span>Experience</p>
@@ -1369,7 +1409,7 @@
       </section>
 
       <!-- EDUCATION (the id stays "background" so old links still work) -->
-      <section class="section band" id="background" aria-labelledby="background-title">
+      <section class="section" id="background" aria-labelledby="background-title">
         <div class="wrap">
           <header class="sec-head" data-num="06">
             <p class="sec-kicker"><span class="sec-num">06</span>Education</p>
@@ -1580,7 +1620,7 @@
       </section>
 
       <!-- CONTACT -->
-      <section class="section band" id="contact" aria-labelledby="contact-title">
+      <section class="section" id="contact" aria-labelledby="contact-title">
         <div class="wrap">
           <header class="sec-head" data-num="08">
             <p class="sec-kicker"><span class="sec-num">08</span>Contact</p>
@@ -1608,7 +1648,6 @@
           </div>
         </div>
       </section>
-
     </div>
   </main>
 
@@ -1621,16 +1660,16 @@
         <span>Sam Khalaf</span>
       </a>
       <ul class="footer-links" role="list">
-        <li><a href="#stack">Skills</a></li>
         <li><a href="#demo">Demo</a></li>
         <li><a href="#projects">Work</a></li>
+        <li><a href="#stack">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#credentials">Credentials</a></li>
         <li><a href="#background">Education</a></li>
         <li><a href="#endorsements">Endorsements</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <p class="footer-legal">© Sam Khalaf. 2026.10.04. All rights reserved.</p>
+      <p class="footer-legal">© Sam Khalaf. 2026.10.26. All rights reserved.</p>
     </div>
   </footer>
 
