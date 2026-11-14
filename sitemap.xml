@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://SamKhalaf.org/</loc>
-    <lastmod>2026-10-04</lastmod>
+    <loc>https://samkhalaf.org/</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://samkhalaf.org/projects/siemens-s7-1500-plc-scl-traceability.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://samkhalaf.org/projects/industrial-networking-vlan-switching-labs.html</loc>
+    <priority>0.8</priority>
   </url>
 </urlset>
