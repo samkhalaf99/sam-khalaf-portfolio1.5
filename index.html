@@ -65,6 +65,15 @@
     .project-index .shot-links { display: flex; flex-wrap: wrap; gap: 0.65rem 1.3rem; }
     .project-case-link { margin-block: 0.75rem 1.5rem; }
     .footer-updated { display: block; margin-top: 0.35rem; }
+    .services-cta { margin-top: 1.75rem; }
+    .hero-headline {
+      margin: 0.9rem 0 0;
+      max-width: 46rem;
+      font-size: clamp(0.9375rem, 0.9rem + 0.3vw, 1.0625rem);
+      line-height: 1.65;
+      text-wrap: balance;
+    }
+    .hero-headline .hl-sep { margin-inline: 0.4em; opacity: 0.5; }
   </style>
 
   <!-- Runs before first paint: flags JavaScript as available. -->
@@ -124,9 +133,13 @@
           },
           {
             "@id": "https://samkhalaf.org/#faq"
+          },
+          {
+            "@id": "https://samkhalaf.org/#services"
           }
         ],
-        "dateModified": "2026-11-14"
+        "dateModified": "2026-11-14",
+        "alternativeHeadline": "SCADA Project Specialist II: Ignition Gold 93.5%, Core | PLC, HMI, BMS/EPMS, Datacenter | Studio 5000, Siemens TIA Portal | MQTT, Modbus TCP, BACnet/IP, OPC UA | EPLAN P8, & AutoCAD"
       },
       {
         "@type": "Person",
@@ -225,7 +238,10 @@
           "Allen-Bradley PLC programming",
           "Profinet",
           "UDTs",
-          "Alarm management"
+          "Alarm management",
+          "EPLAN P8",
+          "AutoCAD",
+          "BMS/EPMS"
         ],
         "mainEntityOfPage": {
           "@id": "https://samkhalaf.org/#webpage"
@@ -353,6 +369,142 @@
         "recognizedBy": {
           "@type": "Organization",
           "name": "360training"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://samkhalaf.org/#services",
+        "name": "SCADA, PLC and controls engineering services",
+        "serviceType": "SCADA, PLC and HMI engineering",
+        "url": "https://samkhalaf.org/#services",
+        "description": "PLC, SCADA and HMI development for manufacturers and critical facilities, from design through commissioning: Ignition (Perspective, Vision, SQL, OPC UA, MQTT), Allen-Bradley (Studio 5000, FactoryTalk, legacy modernization), Siemens (TIA Portal, WinCC, commissioning), and data center BMS/EMS. Remote or in person from Litchfield Park, Arizona.",
+        "provider": {
+          "@id": "https://samkhalaf.org/#person"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Litchfield Park, Arizona"
+        },
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "name": "Remote or in person",
+          "serviceLocation": {
+            "@type": "Place",
+            "name": "Litchfield Park, Arizona"
+          }
+        },
+        "offers": {
+          "@type": "Offer",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": 95,
+            "priceCurrency": "USD",
+            "unitText": "HOUR"
+          }
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Business services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Ignition SCADA/HMI development"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Allen-Bradley PLC programming and legacy modernization"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Siemens PLC programming and commissioning"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Data center BMS/EMS controls"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Application development"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Custom software development"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Database development"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Web design"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Web development"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Software testing"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Computer networking"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Network support"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "IT consulting"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Technical support"
+              }
+            }
+          ]
         }
       },
       {
@@ -578,6 +730,7 @@
           <li><a href="#credentials">Credentials</a></li>
           <li><a href="#background">Education</a></li>
           <li><a href="#endorsements">Endorsements</a></li>
+          <li><a href="#services">Services</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -625,6 +778,7 @@
           <div class="hero-copy">
             <p class="hero-role"><span class="pulse" aria-hidden="true"></span><b class="seo-text-strong">SCADA Project Specialist II</b></p>
             <h1 id="hero-title">Sam Khalaf<span class="hero-title-specialty">Ignition SCADA &amp; Controls Engineer</span></h1>
+            <p class="hero-headline">Ignition <b class="seo-text-strong">Gold</b> 93.5%, <b class="seo-text-strong">Core</b> <span class="hl-sep" aria-hidden="true">|</span> PLC, HMI, BMS/EPMS, Datacenter <span class="hl-sep" aria-hidden="true">|</span> Studio 5000, Siemens TIA Portal <span class="hl-sep" aria-hidden="true">|</span> MQTT, Modbus TCP, BACnet/IP, OPC UA <span class="hl-sep" aria-hidden="true">|</span> EPLAN P8, &amp; AutoCAD</p>
             <p class="lede">I build operator-focused <strong>Ignition SCADA/HMI applications</strong>, program and troubleshoot PLCs, and integrate <strong>data center BMS/EMS</strong>. Based in Litchfield Park, Arizona (Phoenix metro), I hold <strong>Ignition Gold (93.5%)</strong>, Core, and 8.3 credentials.</p>
             <p class="hero-actions">
               <a class="btn btn-solid" href="#experience">Explore experience<svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
@@ -740,7 +894,7 @@
             <div class="roles">
               <!-- CURRENT ROLE — BOSCH BUILDING TECHNOLOGIES -->
               <article class="role" id="experience-bosch-building-technologies" aria-labelledby="experience-bosch-building-technologies-title">
-                <img class="role-logo" src="./assets/logo-bosch.png" alt="Bosch logo" loading="lazy" decoding="async">
+                <img class="role-logo" src="./assets/Robert_Bosch_GmbH-Logo.wine.png" alt="Bosch logo" loading="lazy" decoding="async">
                 <div class="role-head">
                   <div>
                     <h3 id="experience-bosch-building-technologies-title">Project Specialist II — Ignition SCADA/HMI | BMS/EMS</h3>
@@ -2213,16 +2367,72 @@
         </div>
       </section>
 
+      <!-- BUSINESS SERVICES -->
+      <section class="section" id="services" aria-labelledby="services-title">
+        <div class="wrap">
+          <header class="sec-head" data-num="08">
+            <p class="sec-kicker"><span class="sec-num">08</span>Business services</p>
+            <h2 id="services-title">SCADA, PLC &amp; controls engineering services</h2>
+            <p class="sec-note">Remote or in person</p>
+          </header>
+
+          <p class="section-lede">I take on business projects in PLC, SCADA, and HMI development for manufacturers and critical facilities, from design through commissioning. Work is remote or in person from <strong>Litchfield Park, Arizona</strong> (Phoenix metro). The demonstrations on this site use simulated data; my <a href="#experience">professional experience</a> is listed separately.</p>
+
+          <ul class="highlights" role="list">
+          <li><a class="highlight glow" href="#project-ignition-title">
+            <svg class="icon highlight-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 14 14 6M7.5 6H14v6.5"/></svg>
+            <span class="highlight-kind">Ignition SCADA/HMI</span>
+            <strong>Perspective, Vision, SQL, OPC UA &amp; MQTT</strong>
+            <span class="highlight-text">Operator-focused SCADA/HMI applications, with the Perspective BMS/EMS prototype as a worked example.</span>
+          </a></li>
+          <li><a class="highlight glow" href="#experience-aam">
+            <svg class="icon highlight-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 14 14 6M7.5 6H14v6.5"/></svg>
+            <span class="highlight-kind">Allen-Bradley PLCs</span>
+            <strong>Studio 5000, FactoryTalk, legacy modernization</strong>
+            <span class="highlight-text">PLC programming, fault isolation, and upgrades for existing Allen-Bradley control systems.</span>
+          </a></li>
+          <li><a class="highlight glow" href="#project-cell-title">
+            <svg class="icon highlight-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 14 14 6M7.5 6H14v6.5"/></svg>
+            <span class="highlight-kind">Siemens PLCs</span>
+            <strong>TIA Portal, WinCC, commissioning</strong>
+            <span class="highlight-text">Siemens programming and commissioning support, with the S7-1500 cell as a worked example.</span>
+          </a></li>
+          <li><a class="highlight glow" href="#experience-rovisys">
+            <svg class="icon highlight-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 14 14 6M7.5 6H14v6.5"/></svg>
+            <span class="highlight-kind">Data center BMS/EMS</span>
+            <strong>Design through commissioning</strong>
+            <span class="highlight-text">Monitoring, alarms, and controls for critical facilities, drawing on data center integration and commissioning-readiness work.</span>
+          </a></li>
+          </ul>
+
+          <h3 class="subhead">Additional technical services</h3>
+          <ul class="tags" role="list" aria-label="Additional technical services">
+            <li>Application development</li><li>Custom software development</li><li>Database development</li><li>Web design</li><li>Web development</li><li>Software testing</li><li>Computer networking</li><li>Network support</li><li>IT consulting</li><li>Technical support</li>
+          </ul>
+
+          <h3 class="subhead">Availability and rates</h3>
+          <div class="case-grid">
+            <div><h4>Availability</h4><p>Remote or in person, based in Litchfield Park, Arizona.</p></div>
+            <div><h4>Rates</h4><p>Starting at $95 per hour. Email the project scope and timeline to discuss fit and pricing.</p></div>
+          </div>
+
+          <p class="contact-actions services-cta">
+            <a class="btn btn-solid" href="mailto:samkhalaf99@gmail.com?subject=SCADA%20%2F%20controls%20project%20inquiry">Email about a project</a>
+            <a class="btn" href="#contact">See contact options</a>
+          </p>
+        </div>
+      </section>
+
       <!-- CONTACT -->
       <section class="section" id="contact" aria-labelledby="contact-title">
         <div class="wrap">
-          <header class="sec-head" data-num="08">
-            <p class="sec-kicker"><span class="sec-num">08</span>Contact</p>
+          <header class="sec-head" data-num="09">
+            <p class="sec-kicker"><span class="sec-num">09</span>Contact</p>
             <h2 id="contact-title">Discuss SCADA &amp; controls projects</h2>
             <p class="sec-note">Email, LinkedIn, phone</p>
           </header>
 
-          <p class="section-lede">Based in <strong>Litchfield Park, Arizona</strong>. Contact me about Ignition SCADA/HMI development, PLC programming, data center BMS/EMS, industrial networking, or controls-project opportunities. Explore my <a href="#experience">professional experience</a>, <a href="#projects">engineering projects</a>, and <a href="#credentials">certifications</a> before we connect.</p>
+          <p class="section-lede">Based in <strong>Litchfield Park, Arizona</strong>. Contact me about Ignition SCADA/HMI development, PLC programming, data center BMS/EMS, industrial networking, or controls-project opportunities. Explore my <a href="#experience">professional experience</a>, <a href="#projects">engineering projects</a>, <a href="#credentials">certifications</a>, and <a href="#services">business services</a> before we connect.</p>
 
           <div class="contact">
             <img class="contact-photo" src="./assets/0.jpg" width="320" height="320" loading="lazy" decoding="async"
@@ -2281,6 +2491,7 @@
         <li><a href="#credentials">Credentials</a></li>
         <li><a href="#background">Education</a></li>
         <li><a href="#endorsements">Endorsements</a></li>
+          <li><a href="#services">Services</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <p class="footer-legal">© 2026 Sam Khalaf. All rights reserved.<span class="footer-updated">Portfolio updated <time datetime="2026-11-14">November 14, 2026</time>.</span></p>
@@ -2306,3 +2517,4 @@
   </dialog>
 </body>
 </html>
+
