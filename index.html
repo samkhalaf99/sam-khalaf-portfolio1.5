@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sam Khalaf | Ignition SCADA &amp; Controls Engineer in Arizona</title>
-  <meta name="description" content="Ignition Gold-certified SCADA &amp; Controls Engineer near Phoenix, AZ. Data center BMS/EMS, Siemens and Allen-Bradley PLC programming. Available for projects.">
+  <meta name="description" content="Ignition Gold-certified SCADA &amp; Controls Engineer in Scottsdale, AZ. Data center BMS/EMS, Siemens and Allen-Bradley PLC programming. Available for projects.">
   <meta name="author" content="Sam Khalaf">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#ffffff">
@@ -20,7 +20,7 @@
   <meta property="og:site_name" content="Sam Khalaf">
   <meta property="og:url" content="https://samkhalaf.org/">
   <meta property="og:title" content="Sam Khalaf | Ignition SCADA &amp; Controls Engineer in Arizona">
-  <meta property="og:description" content="Ignition Gold-certified SCADA &amp; Controls Engineer near Phoenix, AZ. Data center BMS/EMS, Siemens and Allen-Bradley PLC programming. Available for projects.">
+  <meta property="og:description" content="Ignition Gold-certified SCADA &amp; Controls Engineer in Scottsdale, AZ. Data center BMS/EMS, Siemens and Allen-Bradley PLC programming. Available for projects.">
   <meta property="og:image" content="https://samkhalaf.org/og-image.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
   <meta property="og:image:alt" content="Sam Khalaf with his portrait and Ignition Gold, Core, and 8.3 credential badges.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Sam Khalaf | Ignition SCADA &amp; Controls Engineer in Arizona">
-  <meta name="twitter:description" content="Ignition Gold-certified SCADA &amp; Controls Engineer near Phoenix, AZ. Data center BMS/EMS, Siemens and Allen-Bradley PLC programming. Available for projects.">
+  <meta name="twitter:description" content="Ignition Gold-certified SCADA &amp; Controls Engineer in Scottsdale, AZ. Data center BMS/EMS, Siemens and Allen-Bradley PLC programming. Available for projects.">
   <meta name="twitter:image" content="https://samkhalaf.org/og-image.png">
   <meta name="twitter:image:alt" content="Sam Khalaf with his portrait and Ignition Gold, Core, and 8.3 credential badges.">
 
@@ -65,31 +65,74 @@
     .project-index .shot-links { display: flex; flex-wrap: wrap; gap: 0.65rem 1.3rem; }
     .project-case-link { margin-block: 0.75rem 1.5rem; }
     .footer-updated { display: block; margin-top: 0.35rem; }
-    /* Business services */
-    #services .svc-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.5rem), 1fr)); margin: 2rem 0 0; padding: 0; list-style: none; }
-    #services .svc-card { position: relative; display: flex; flex-direction: column; gap: 0.7rem; margin: 0; padding: 1.5rem; border: 1px solid rgba(0, 0, 0, 0.14); border: 1px solid color-mix(in srgb, currentColor 14%, transparent); border-radius: 1rem; background: rgba(0, 0, 0, 0.025); background: color-mix(in srgb, currentColor 3%, transparent); transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease; }
-    #services .svc-card:hover, #services .svc-card:focus-within { border-color: rgba(0, 0, 0, 0.4); border-color: color-mix(in srgb, currentColor 40%, transparent); box-shadow: 0 14px 30px -20px rgba(0, 0, 0, 0.45); transform: translateY(-2px); }
-    #services .svc-icon { width: 2.75rem; height: 2.75rem; padding: 0.6rem; border-radius: 0.75rem; background: rgba(0, 0, 0, 0.06); background: color-mix(in srgb, currentColor 7%, transparent); fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-    #services .svc-kind { margin: 0.35rem 0 0; font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.72; }
-    #services .svc-title { margin: 0; font-size: 1.2rem; line-height: 1.3; }
-    #services .svc-desc { margin: 0; line-height: 1.6; }
-    #services .svc-tools, #services .svc-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0; padding: 0; list-style: none; }
-    #services .svc-tools li, #services .svc-chips li { margin: 0; padding: 0.2rem 0.65rem; border: 1px solid rgba(0, 0, 0, 0.14); border: 1px solid color-mix(in srgb, currentColor 14%, transparent); border-radius: 999px; font-size: 0.8125rem; line-height: 1.5; }
-    #services .svc-chips { margin-top: 0.85rem; }
-    #services .svc-link { display: inline-flex; align-items: center; gap: 0.45rem; margin-top: auto; padding-top: 0.4rem; font-weight: 600; color: inherit; text-decoration: underline; text-underline-offset: 0.25em; }
-    #services .svc-link::after { content: ""; position: absolute; inset: 0; border-radius: 1rem; }
-    #services .svc-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-    #services .svc-arrow { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.2s ease; }
+    /* Business services: a light blue band built from the site tokens */
+    #services { position: relative; border-block: 1px solid var(--accent-line); background: radial-gradient(48rem 24rem at 92% 0, rgba(26, 79, 214, 0.09), transparent 62%), linear-gradient(180deg, var(--accent-soft), #f6f9ff 70%, #ffffff); }
+    #services .sec-head { border-bottom-color: var(--accent-line); }
+    #services .svc-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.8rem; }
+    #services .svc-stats li { padding: 1rem 1.2rem; border: 1px solid var(--line-2); border-radius: var(--radius); background: #fff; }
+    #services .svc-stats b { display: block; color: var(--accent-ink); font-family: var(--font-display); font-size: var(--fs-3); font-weight: 400; line-height: 1.15; }
+    #services .svc-stats span { color: var(--ink-2); font-size: var(--fs-0); }
+    #services .svc-path { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.5rem; margin-top: 0.8rem; padding: 1rem 1.25rem; border: 1px solid var(--accent-line); border-radius: var(--radius); background: rgba(255, 255, 255, 0.7); }
+    #services .svc-path p { color: var(--ink-2); font-family: var(--font-display); font-size: var(--fs-3); font-style: italic; }
+    #services .svc-path ol { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    #services .svc-path li { padding: 0.25rem 0.85rem; border: 1px solid var(--line-2); border-radius: var(--radius-pill); background: #fff; font-size: var(--fs-0); font-weight: 600; }
+    #services .svc-path li:not(:last-child)::after { content: "\2192"; margin-left: 0.6rem; color: var(--accent); }
+    #services .svc-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); margin-top: 1.75rem; }
+    #services .svc-card { position: relative; display: flex; flex-direction: column; gap: 0.7rem; padding: 1.5rem; border: 1px solid var(--line-2); border-radius: var(--radius); background: #fff; transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; }
+    #services .svc-card:hover, #services .svc-card:focus-within { border-color: var(--accent-line); box-shadow: var(--glow); transform: translateY(-2px); }
+    #services .svc-icon { width: 2.9rem; height: 2.9rem; padding: 0.65rem; border-radius: var(--radius-s); background: var(--accent-soft); fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    #services .svc-kind { color: var(--accent-ink); font-size: var(--fs-0); font-weight: 500; }
+    #services .svc-title { font-family: var(--font-display); font-size: 1.6rem; font-weight: 400; line-height: 1.12; letter-spacing: -0.01em; }
+    #services .svc-desc { color: var(--ink-2); }
+    #services .svc-list { display: grid; gap: 0.4rem; }
+    #services .svc-list li { position: relative; padding-left: 1.5rem; font-size: var(--fs-1); line-height: 1.45; }
+    #services .svc-list li::before { content: ""; position: absolute; left: 0.1rem; top: 0.42em; width: 0.72rem; height: 0.4rem; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
+    #services .svc-tools, #services .svc-chips { display: flex; flex-wrap: wrap; gap: 0 0.4rem; color: var(--ink-2); font-size: var(--fs-1); }
+    #services .svc-tools li:not(:last-child)::after, #services .svc-chips:not(.svc-pills) li:not(:last-child)::after { content: ","; }
+    #services .svc-pills { gap: 0.6rem; }
+    #services .svc-pills a { display: inline-flex; align-items: center; min-height: 2.6rem; padding: 0 1.1rem; border: 1px solid var(--line-2); border-radius: var(--radius-pill); background: #fff; font-size: var(--fs-0); font-weight: 600; text-decoration: none; }
+    #services .svc-pills a:hover { border-color: var(--accent); }
+    #services .svc-link { display: inline-flex; align-items: center; gap: 0.45rem; margin-top: auto; padding-top: 0.3rem; font-weight: 600; }
+    #services .svc-link::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
+    #services .svc-arrow { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.2s; }
     #services .svc-card:hover .svc-arrow { transform: translateX(3px); }
-    #services .svc-cta { display: grid; gap: 1.25rem 2rem; margin-top: 2rem; padding: 1.5rem; border: 1px solid rgba(0, 0, 0, 0.14); border: 1px solid color-mix(in srgb, currentColor 14%, transparent); border-radius: 1rem; background: rgba(0, 0, 0, 0.04); background: color-mix(in srgb, currentColor 4%, transparent); }
-    #services .svc-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); gap: 1rem 1.5rem; margin: 0; }
-    #services .svc-facts div { margin: 0; }
-    #services .svc-facts dt { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.72; }
-    #services .svc-facts dd { margin: 0.25rem 0 0; font-weight: 600; line-height: 1.45; }
-    #services .svc-facts .svc-rate { font-size: 1.35rem; }
-    #services .svc-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0; }
+    #services .svc-steps { counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); gap: 0.8rem; }
+    #services .svc-steps li { counter-increment: s; padding: 1.1rem 1.1rem 1.2rem; border: 1px solid var(--line-2); border-radius: var(--radius); background: rgba(255, 255, 255, 0.8); }
+    #services .svc-steps li::before { content: counter(s); display: grid; place-items: center; width: 1.8rem; height: 1.8rem; margin-bottom: 0.6rem; border-radius: 50%; background: var(--accent); color: #fff; font-size: var(--fs-0); font-weight: 700; }
+    #services .svc-steps b { display: block; margin-bottom: 0.2rem; }
+    #services .svc-steps span { color: var(--ink-2); font-size: var(--fs-0); line-height: 1.5; }
+    #services .svc-tiers { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.5rem), 1fr)); }
+    #services .svc-tier { display: flex; flex-direction: column; gap: 0.7rem; padding: 1.5rem; border: 1px solid var(--line-2); border-radius: var(--radius); background: #fff; }
+    #services .svc-tier:nth-child(2) { border-color: var(--accent); box-shadow: var(--glow); }
+    #services .svc-tier h4 { font-family: var(--font-display); font-size: 1.6rem; font-weight: 400; line-height: 1.1; }
+    #services .svc-tier p { color: var(--ink-2); }
+    #services .svc-tier .svc-price { color: var(--accent-ink); font-family: var(--font-display); font-size: 2.6rem; line-height: 1; }
+    #services .svc-tier .btn { align-self: flex-start; margin-top: auto; }
+    #services .svc-note { margin-top: 1rem; color: var(--ink-3); font-size: var(--fs-0); }
+    #services .svc-cta { display: grid; gap: 1.25rem 2rem; margin-top: clamp(2.25rem, 5vw, 3.25rem); padding: clamp(1.4rem, 3vw, 2rem); border: 1px solid var(--accent-line); border-radius: var(--radius-xl); background: #fff; box-shadow: var(--shadow-float); }
+    #services .svc-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); gap: 1rem 1.5rem; }
+    #services .svc-facts dt { color: var(--accent-ink); font-size: var(--fs-0); font-weight: 500; }
+    #services .svc-facts dd { margin-top: 0.2rem; font-weight: 600; line-height: 1.4; }
+    #services .svc-facts .svc-rate { font-family: var(--font-display); font-size: 1.9rem; font-weight: 400; line-height: 1.1; }
+    #services .svc-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; }
     @media (min-width: 56rem) { #services .svc-cta { grid-template-columns: 1fr auto; align-items: center; } }
     @media (prefers-reduced-motion: reduce) { #services .svc-card, #services .svc-arrow { transition: none; } #services .svc-card:hover, #services .svc-card:focus-within, #services .svc-card:hover .svc-arrow { transform: none; } }
+    /* Project request form */
+    .header-request { display: none; }
+    @media (min-width: 100rem) { .header-request { display: inline-flex; } }
+    .request { width: min(40rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 0; border: 1px solid var(--line-2); border-radius: var(--radius-xl); background: #fff; color: var(--ink); box-shadow: var(--shadow-pop); }
+    .request::backdrop { background: rgba(14, 26, 51, 0.5); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+    .request form { display: grid; gap: 1rem; padding: clamp(1.25rem, 3vw, 1.9rem); }
+    .request .rq-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+    .request .rq-kicker { color: var(--accent-ink); font-size: var(--fs-0); font-weight: 500; }
+    .request h2 { font-size: var(--fs-5); line-height: 1; }
+    .request .rq-grid { display: grid; gap: 0.9rem; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+    .request label { display: grid; gap: 0.3rem; font-size: var(--fs-0); font-weight: 600; }
+    .request :is(input, select, textarea) { padding: 0.7rem 0.85rem; border: 1px solid var(--line-2); border-radius: var(--radius-s); background: var(--bg-2); color: var(--ink); font: inherit; font-weight: 400; }
+    .request :is(input, select, textarea):focus { border-color: var(--accent); background: #fff; }
+    .request textarea { min-height: 7rem; resize: vertical; }
+    .request .rq-note { color: var(--ink-3); font-size: var(--fs-0); }
+    .request .rq-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; }
     .hero-headline {
       margin: 0.9rem 0 0;
       max-width: 46rem;
@@ -125,7 +168,7 @@
         "@id": "https://samkhalaf.org/#webpage",
         "url": "https://samkhalaf.org/",
         "name": "Sam Khalaf | Ignition SCADA & Controls Engineer in Arizona",
-        "description": "Ignition Gold-certified SCADA & Controls Engineer near Phoenix, AZ. Data center BMS/EMS, Siemens and Allen-Bradley PLC programming. Available for projects.",
+        "description": "Ignition Gold-certified SCADA & Controls Engineer in Scottsdale, AZ. Data center BMS/EMS, Siemens and Allen-Bradley PLC programming. Available for projects.",
         "inLanguage": "en-US",
         "isPartOf": {
           "@id": "https://samkhalaf.org/#website"
@@ -162,7 +205,7 @@
             "@id": "https://samkhalaf.org/#services"
           }
         ],
-        "dateModified": "2026-11-14",
+        "dateModified": "2026-11-15",
         "alternativeHeadline": "SCADA Project Specialist II: Ignition Gold 93.5%, Core | PLC, HMI, BMS/EPMS, Datacenter | Studio 5000, Siemens TIA Portal | MQTT, Modbus TCP, BACnet/IP, OPC UA | EPLAN P8, & AutoCAD"
       },
       {
@@ -171,7 +214,7 @@
         "name": "Sam Khalaf",
         "url": "https://samkhalaf.org/",
         "jobTitle": "Project Specialist II — Ignition SCADA/HMI",
-        "description": "Ignition Gold-certified SCADA and Controls Engineer based in Litchfield Park, Arizona; Project Specialist II focused on Ignition SCADA/HMI, PLC programming, data center BMS/EMS, industrial networking, and commissioning.",
+        "description": "Ignition Gold-certified SCADA and Controls Engineer based in Scottsdale, Arizona; Project Specialist II focused on Ignition SCADA/HMI, PLC programming, data center BMS/EMS, industrial networking, and commissioning.",
         "image": {
           "@id": "https://samkhalaf.org/#portrait"
         },
@@ -185,12 +228,12 @@
           "name": "Bosch Building Technologies North America",
           "location": {
             "@type": "Place",
-            "name": "Litchfield Park, AZ"
+            "name": "Scottsdale, AZ"
           }
         },
         "workLocation": {
           "@type": "Place",
-          "name": "Litchfield Park, Arizona, United States"
+          "name": "Scottsdale, Arizona, United States"
         },
         "alumniOf": [
           {
@@ -272,7 +315,7 @@
         },
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Litchfield Park",
+          "addressLocality": "Scottsdale",
           "addressRegion": "AZ",
           "addressCountry": "US"
         },
@@ -401,23 +444,23 @@
         "name": "SCADA, PLC and controls engineering services",
         "serviceType": "SCADA, PLC and HMI engineering",
         "url": "https://samkhalaf.org/#services",
-        "description": "PLC, SCADA and HMI development for manufacturers and critical facilities, from design through commissioning: Ignition (Perspective, Vision, SQL, OPC UA, MQTT), Allen-Bradley (Studio 5000, FactoryTalk, legacy modernization), Siemens (TIA Portal, WinCC, commissioning), and data center BMS/EMS. Remote or in person from Litchfield Park, Arizona.",
+        "description": "PLC, SCADA and HMI development for manufacturers and critical facilities, from design through commissioning: Ignition (Perspective, Vision, SQL, OPC UA, MQTT), Allen-Bradley (Studio 5000, FactoryTalk, legacy modernization), Siemens (TIA Portal, WinCC, commissioning), and data center BMS/EMS. Remote or in person from Scottsdale, Arizona.",
         "provider": {
           "@id": "https://samkhalaf.org/#person"
         },
         "areaServed": {
           "@type": "City",
-          "name": "Litchfield Park, Arizona"
+          "name": "Scottsdale, Arizona"
         },
         "availableChannel": {
           "@type": "ServiceChannel",
           "name": "Remote or in person",
           "serviceLocation": {
             "@type": "Place",
-            "name": "Litchfield Park, Arizona"
+            "name": "Scottsdale, Arizona"
           }
         },
-        "offers": {
+        "offers": [{
           "@type": "Offer",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
@@ -425,7 +468,7 @@
             "priceCurrency": "USD",
             "unitText": "HOUR"
           }
-        },
+        }, {"@type": "Offer", "name": "Essential package", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 2500, "priceCurrency": "USD"}}, {"@type": "Offer", "name": "Professional package", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 5000, "maxPrice": 7500, "priceCurrency": "USD"}}, {"@type": "Offer", "name": "Enterprise package", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 10000, "priceCurrency": "USD"}}],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "Business services",
@@ -707,7 +750,7 @@
             "name": "Do you take on contract SCADA and PLC projects?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. I take on business projects in Ignition SCADA/HMI development, Allen-Bradley and Siemens PLC programming, and data center BMS/EMS controls for manufacturers and critical facilities, from design through commissioning. Work is remote or in person from Litchfield Park, Arizona. See the business services section for scope, rates, and how to get in touch."
+              "text": "Yes. I take on business projects in Ignition SCADA/HMI development, Allen-Bradley and Siemens PLC programming, and data center BMS/EMS controls for manufacturers and critical facilities, from design through commissioning. Work is remote or in person from Scottsdale, Arizona. See the business services section for scope, rates, and how to get in touch."
             }
           },
           {
@@ -755,8 +798,8 @@
 
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <ul role="list">
-          <li><a href="#experience">Experience</a></li>
           <li><a href="#services">Services</a></li>
+          <li><a href="#experience">Experience</a></li>
           <li><a href="#demo">Demo</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#stack">Skills</a></li>
@@ -767,6 +810,7 @@
         </ul>
       </nav>
 
+      <a class="btn btn-small btn-solid header-request" href="mailto:samkhalaf99@gmail.com?subject=Project%20request&amp;body=Name%3A%0D%0ACompany%3A%0D%0AProject%20type%3A%0D%0ATimeline%3A%0D%0ABudget%3A%0D%0A%0D%0AProject%20details%3A%0D%0A" data-request>Submit a project request</a>
       <a class="btn btn-small header-cta" href="./assets/docs/Sam_Khalaf_resume.pdf" download><svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 3v10M5.5 9 10 13.5 14.5 9M4 17h12"/></svg>Résumé</a>
 
       <div class="header-tools js-only">
@@ -811,10 +855,11 @@
             <p class="hero-role"><span class="pulse" aria-hidden="true"></span><b class="seo-text-strong">SCADA Project Specialist II</b></p>
             <h1 id="hero-title">Sam Khalaf<span class="hero-title-specialty">Ignition SCADA &amp; Controls Engineer</span></h1>
             <p class="hero-headline">Ignition <b class="seo-text-strong">Gold</b> 93.5%, <b class="seo-text-strong">Core</b> <span class="hl-sep" aria-hidden="true">|</span> PLC, HMI, BMS/EPMS, Datacenter <span class="hl-sep" aria-hidden="true">|</span> Studio 5000, Siemens TIA Portal <span class="hl-sep" aria-hidden="true">|</span> MQTT, Modbus TCP, BACnet/IP, OPC UA <span class="hl-sep" aria-hidden="true">|</span> EPLAN P8, &amp; AutoCAD</p>
-            <p class="lede">I build operator-focused <strong>Ignition SCADA/HMI applications</strong>, program and troubleshoot PLCs, and integrate <strong>data center BMS/EMS</strong>. Based in Litchfield Park, Arizona (Phoenix metro), I hold <strong>Ignition Gold (93.5%)</strong>, Core, and 8.3 credentials.</p>
+            <p class="lede">I build operator-focused <strong>Ignition SCADA/HMI applications</strong>, program and troubleshoot PLCs, and integrate <strong>data center BMS/EMS</strong>. Based in Scottsdale, Arizona (Phoenix metro), I hold <strong>Ignition Gold (93.5%)</strong>, Core, and 8.3 credentials.</p>
             <p class="hero-actions">
-              <a class="btn btn-solid" href="#experience">Explore experience<svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+              <a class="btn btn-solid" href="mailto:samkhalaf99@gmail.com?subject=Project%20request&amp;body=Name%3A%0D%0ACompany%3A%0D%0AProject%20type%3A%0D%0ATimeline%3A%0D%0ABudget%3A%0D%0A%0D%0AProject%20details%3A%0D%0A" data-request>Submit a project request</a>
               <a class="btn" href="./assets/docs/Sam_Khalaf_resume.pdf" download><svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 3v10M5.5 9 10 13.5 14.5 9M4 17h12"/></svg>Download résumé</a>
+              <a class="btn" href="#experience">Explore experience<svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
               <a class="hero-link" href="https://www.linkedin.com/in/sam-khalaf-352b83169" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </p>
             <a class="hero-scroll" href="#projects"><span class="hero-scroll-line" aria-hidden="true"></span>Explore SCADA and PLC project evidence</a>
@@ -899,11 +944,129 @@
     </section>
 
     <div class="sections">
-      <!-- PROFESSIONAL EXPERIENCE: first section after the introduction. -->
-      <section class="section" id="experience" aria-labelledby="experience-title">
+      <!-- BUSINESS SERVICES: first section, so the offer comes before the proof. -->
+      <section class="section" id="services" aria-labelledby="services-title">
         <div class="wrap">
           <header class="sec-head" data-num="01">
-            <p class="sec-kicker"><span class="sec-num">01</span>Experience</p>
+            <p class="sec-kicker"><span class="sec-num">01</span>Business services</p>
+            <h2 id="services-title">SCADA, PLC &amp; controls engineering services</h2>
+            <p class="sec-note">Remote or in person</p>
+          </header>
+
+          <p class="section-lede">I take on business projects in PLC, SCADA, and HMI development for manufacturers and critical facilities, from design through commissioning. Work is remote or in person from <strong>Scottsdale, Arizona</strong> (Phoenix metro). The demonstrations on this site use simulated data; my <a href="#experience">professional experience</a> is listed separately.</p>
+
+          <ul class="svc-stats" role="list">
+            <li><b>Ignition Gold</b><span>Certified, 93.5% project assessment</span></li>
+            <li><b>Design to go-live</b><span>The full project lifecycle</span></li>
+            <li><b>Remote or on-site</b><span>Based in Scottsdale, Arizona</span></li>
+            <li><b>From $95/hr</b><span>Or a fixed-scope package</span></li>
+          </ul>
+          <div class="svc-path">
+            <p>One engineer across the whole signal path:</p>
+            <ol role="list"><li>Field devices</li><li>PLC</li><li>Industrial network</li><li>SCADA / HMI</li></ol>
+          </div>
+
+          <ul class="svc-grid" role="list">
+            <li class="svc-card">
+              <svg class="svc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M6.5 13l3-3.5 2.5 2 3.5-4"/></svg>
+              <p class="svc-kind">Ignition SCADA/HMI</p>
+              <h3 class="svc-title">Operator-focused Ignition applications</h3>
+              <p class="svc-desc">SCADA and HMI applications on the Ignition platform, built so operators see what needs attention first.</p>
+              <ul class="svc-list" role="list"><li>Perspective and Vision screens with reusable, parameterized views</li><li>UDT-based tag models, alarm design, and tag history</li><li>Gateway scripting with Python and SQL</li></ul>
+              <ul class="svc-tools" role="list" aria-label="Tools"><li>Perspective</li><li>Vision</li><li>SQL</li><li>OPC UA</li><li>MQTT</li></ul>
+              <a class="svc-link" href="#project-ignition-title">See the Perspective BMS/EMS prototype<svg class="svc-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+            </li>
+            <li class="svc-card">
+              <svg class="svc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v14M13 5v14M18 5v14"/><path d="M5.5 9h.01M10.5 9h.01M15.5 9h.01"/></svg>
+              <p class="svc-kind">Allen-Bradley PLCs</p>
+              <h3 class="svc-title">PLC programming and legacy modernization</h3>
+              <p class="svc-desc">Programming, fault isolation, and upgrades for Allen-Bradley control systems.</p>
+              <ul class="svc-list" role="list"><li>New logic and changes in Studio 5000 and RSLogix 5000</li><li>Legacy code review, documentation, and modernization planning</li><li>Fault isolation on running equipment</li></ul>
+              <ul class="svc-tools" role="list" aria-label="Tools"><li>Studio 5000</li><li>RSLogix 5000</li><li>FactoryTalk</li><li>Legacy modernization</li></ul>
+              <a class="svc-link" href="#experience-aam">See PLC troubleshooting at AAM<svg class="svc-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+            </li>
+            <li class="svc-card">
+              <svg class="svc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4v16M19 4v16"/><path d="M5 8h3.5M15.5 8H19M8.5 5.5v5M15.5 5.5v5"/><path d="M5 16h6M13 16h6"/><circle cx="12" cy="16" r="1.5"/></svg>
+              <p class="svc-kind">Siemens PLCs</p>
+              <h3 class="svc-title">TIA Portal programming and commissioning</h3>
+              <p class="svc-desc">Siemens PLC programming and commissioning support, with the S7-1500 cell as a worked example.</p>
+              <ul class="svc-list" role="list"><li>Modular SCL function blocks and structured programs</li><li>PROFINET device and HMI configuration</li><li>PLCSIM testing before anything reaches the floor</li></ul>
+              <ul class="svc-tools" role="list" aria-label="Tools"><li>TIA Portal</li><li>STEP 7</li><li>WinCC</li><li>Commissioning</li></ul>
+              <a class="svc-link" href="#project-cell-title">See the S7-1500 cell project<svg class="svc-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+            </li>
+            <li class="svc-card">
+              <svg class="svc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="5" rx="1"/><rect x="4" y="10" width="16" height="5" rx="1"/><rect x="4" y="17" width="16" height="4" rx="1"/><path d="M7 5.5h.01M7 12.5h.01M7 19h.01"/></svg>
+              <p class="svc-kind">Data center BMS/EMS</p>
+              <h3 class="svc-title">Critical-facility monitoring and controls</h3>
+              <p class="svc-desc">Monitoring, alarm, and controls work for critical facilities, drawing on data center integration and commissioning-readiness experience.</p>
+              <ul class="svc-list" role="list"><li>Multi-site overviews for PUE, load, alarms, and subsystem health</li><li>Chiller and chilled-water sequences, interlocks, and FAT preparation</li><li>BACnet/IP integration and field-controller connectivity</li></ul>
+              <ul class="svc-tools" role="list" aria-label="Tools"><li>BMS/EPMS</li><li>Alarms and KPIs</li><li>Commissioning readiness</li></ul>
+              <a class="svc-link" href="#experience-rovisys">See data center work at RoviSys<svg class="svc-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+            </li>
+            <li class="svc-card">
+              <svg class="svc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/></svg>
+              <p class="svc-kind">Integration</p>
+              <h3 class="svc-title">Industrial networking and data integration</h3>
+              <p class="svc-desc">Connecting controllers, supervisory systems, and databases so data moves reliably from the field to the screen.</p>
+              <ul class="svc-list" role="list"><li>OPC UA, MQTT, Modbus TCP, EtherNet/IP, and BACnet/IP links</li><li>VLAN, trunking, and switching designs verified in lab</li><li>Structured troubleshooting of communication faults</li></ul>
+              <ul class="svc-tools" role="list" aria-label="Tools"><li>OPC UA</li><li>MQTT</li><li>Modbus TCP</li><li>EtherNet/IP</li><li>BACnet/IP</li><li>VLANs</li></ul>
+              <a class="svc-link" href="#project-network-title">See the switched network labs<svg class="svc-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+            </li>
+            <li class="svc-card">
+              <svg class="svc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.5 6.5a4 4 0 0 0-5 5L4 17l3 3 5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>
+              <p class="svc-kind">Troubleshooting and startup</p>
+              <h3 class="svc-title">Fault isolation, startup, and commissioning support</h3>
+              <p class="svc-desc">Hands-on help when a line is down or a new system needs to go live.</p>
+              <ul class="svc-list" role="list"><li>Root-cause analysis from alarms and logic to field I/O and devices</li><li>I/O checks, interlock validation, and controlled test cycles</li><li>Written root causes, corrective actions, and handoff notes</li></ul>
+              <ul class="svc-tools" role="list" aria-label="Tools"><li>Root-cause analysis</li><li>I/O checks</li><li>FAT</li><li>Startup</li></ul>
+              <a class="svc-link" href="#stack">See the field-to-screen skills<svg class="svc-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+            </li>
+          </ul>
+
+          <h3 class="subhead">How a project runs</h3>
+          <ol class="svc-steps" role="list">
+            <li><b>Discover</b><span>Drawings, sequences of operation, I/O lists, and the problem to solve.</span></li>
+            <li><b>Design</b><span>Architecture, tag and UDT standards, screen layouts, and an agreed scope.</span></li>
+            <li><b>Build</b><span>PLC logic, SCADA/HMI screens, and integrations, reviewed as they take shape.</span></li>
+            <li><b>Verify</b><span>Simulation and factory acceptance testing, with results recorded in a test table.</span></li>
+            <li><b>Commission</b><span>Startup support, documentation, and handoff so your team can run it.</span></li>
+          </ol>
+
+          <h3 class="subhead">Project packages</h3>
+          <ul class="svc-tiers" role="list">
+            <li class="svc-tier"><h4>Essential</h4><p class="svc-price">$2.5K+</p><p>Well-defined, smaller jobs.</p><ul class="svc-list" role="list"><li>Single-system HMI or PLC changes</li><li>Program review or troubleshooting sprint</li><li>Written summary of the work</li></ul><a class="btn btn-small" data-request data-budget="Essential, $2.5K+" href="mailto:samkhalaf99@gmail.com?subject=Project%20request&amp;body=Name%3A%0D%0ACompany%3A%0D%0AProject%20type%3A%0D%0ATimeline%3A%0D%0ABudget%3A%0D%0A%0D%0AProject%20details%3A%0D%0A">Request this package</a></li>
+            <li class="svc-tier"><h4>Professional</h4><p class="svc-price">$5K to $7.5K</p><p>A complete system or a major upgrade.</p><ul class="svc-list" role="list"><li>SCADA/HMI application or PLC program for one system</li><li>Simulation or FAT testing with a test record</li><li>Documentation and handoff</li></ul><a class="btn btn-small" data-request data-budget="Professional, $5K to $7.5K" href="mailto:samkhalaf99@gmail.com?subject=Project%20request&amp;body=Name%3A%0D%0ACompany%3A%0D%0AProject%20type%3A%0D%0ATimeline%3A%0D%0ABudget%3A%0D%0A%0D%0AProject%20details%3A%0D%0A">Request this package</a></li>
+            <li class="svc-tier"><h4>Enterprise</h4><p class="svc-price">$10K+</p><p>Multi-system, multi-site, or critical-facility work.</p><ul class="svc-list" role="list"><li>Architecture and standards across systems or sites</li><li>Commissioning and startup support</li><li>Phased delivery with review points</li></ul><a class="btn btn-small" data-request data-budget="Enterprise, $10K+" href="mailto:samkhalaf99@gmail.com?subject=Project%20request&amp;body=Name%3A%0D%0ACompany%3A%0D%0AProject%20type%3A%0D%0ATimeline%3A%0D%0ABudget%3A%0D%0A%0D%0AProject%20details%3A%0D%0A">Request this package</a></li>
+          </ul>
+          <p class="svc-note">Packages are starting points; final pricing depends on scope. Hourly work starts at $95/hr.</p>
+
+          <h3 class="subhead">Additional technical services</h3>
+          <ul class="svc-chips" role="list" aria-label="Additional technical services"><li>Application development</li><li>Custom software development</li><li>Database development</li><li>Web design</li><li>Web development</li><li>Software testing</li><li>Computer networking</li><li>Network support</li><li>IT consulting</li><li>Technical support</li></ul>
+
+          <h3 class="subhead">Check the work first</h3>
+          <ul class="svc-chips svc-pills" role="list" aria-label="Proof of work"><li><a href="#certs-ignition">Ignition Gold, 93.5%</a></li><li><a href="#project-ignition-title">Perspective BMS/EMS prototype</a></li><li><a href="#project-cell-title">S7-1500 cell and traceability</a></li><li><a href="#demo">Interactive controls demo</a></li><li><a href="#endorsements">Recommendations</a></li><li><a href="./assets/docs/Sam_Khalaf_resume.pdf" download>Résumé (PDF)</a></li><li><a href="mailto:samkhalaf99@gmail.com?subject=Project%20request&amp;body=Name%3A%0D%0ACompany%3A%0D%0AProject%20type%3A%0D%0ATimeline%3A%0D%0ABudget%3A%0D%0A%0D%0AProject%20details%3A%0D%0A" data-request>Submit a project request</a></li></ul>
+
+          <aside class="svc-cta" aria-label="Availability, rates, and contact">
+            <dl class="svc-facts">
+              <div><dt>Availability</dt><dd>Remote or in person, based in Scottsdale, Arizona</dd></div>
+              <div><dt>Rates</dt><dd class="svc-rate">Starting at $95/hr</dd></div>
+              <div><dt>Best fit</dt><dd>Manufacturers and critical facilities</dd></div>
+              <div><dt>Estimate</dt><dd>Free project estimate</dd></div>
+            </dl>
+            <p class="svc-actions">
+              <a class="btn btn-solid" href="mailto:samkhalaf99@gmail.com?subject=Project%20request&amp;body=Name%3A%0D%0ACompany%3A%0D%0AProject%20type%3A%0D%0ATimeline%3A%0D%0ABudget%3A%0D%0A%0D%0AProject%20details%3A%0D%0A" data-request>Submit a project request</a>
+              <a class="btn" href="tel:+15862243245">Call (586) 224-3245</a>
+              <a class="btn" href="#contact">Contact options</a>
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- PROFESSIONAL EXPERIENCE: follows the services. -->
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="wrap">
+          <header class="sec-head" data-num="02">
+            <p class="sec-kicker"><span class="sec-num">02</span>Experience</p>
             <h2 id="experience-title">SCADA &amp; controls experience</h2>
             <p class="sec-note">5 roles · <strong>2+ years of professional experience</strong></p>
           </header>
@@ -930,7 +1093,7 @@
                 <div class="role-head">
                   <div>
                     <h3 id="experience-bosch-building-technologies-title">Project Specialist II — Ignition SCADA/HMI | BMS/EMS</h3>
-                    <p class="role-org">Bosch Building Technologies North America, Litchfield Park, AZ (Hybrid)</p>
+                    <p class="role-org">Bosch Building Technologies North America, Scottsdale, AZ (Hybrid)</p>
                   </div>
                   <p class="role-dates"><time datetime="2026-11">Nov 2026</time> to Present <span class="role-length">Current</span></p>
                 </div>
@@ -1037,69 +1200,6 @@
               </article>
             </div>
           </div>
-        </div>
-      </section>
-
-      <!-- BUSINESS SERVICES: directly after experience, so the offer follows the proof. -->
-      <section class="section" id="services" aria-labelledby="services-title">
-        <div class="wrap">
-          <header class="sec-head" data-num="02">
-            <p class="sec-kicker"><span class="sec-num">02</span>Business services</p>
-            <h2 id="services-title">SCADA, PLC &amp; controls engineering services</h2>
-            <p class="sec-note">Remote or in person</p>
-          </header>
-
-          <p class="section-lede">I take on business projects in PLC, SCADA, and HMI development for manufacturers and critical facilities, from design through commissioning. Work is remote or in person from <strong>Litchfield Park, Arizona</strong> (Phoenix metro). The demonstrations on this site use simulated data; my <a href="#experience">professional experience</a> is listed separately.</p>
-
-          <ul class="svc-grid" role="list">
-            <li class="svc-card">
-              <svg class="svc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M6.5 13l3-3.5 2.5 2 3.5-4"/></svg>
-              <p class="svc-kind">Ignition SCADA/HMI</p>
-              <h3 class="svc-title">Operator-focused Ignition applications</h3>
-              <p class="svc-desc">SCADA and HMI applications on the Ignition platform, from tags and alarms to Perspective and Vision screens.</p>
-              <ul class="svc-tools" role="list" aria-label="Tools"><li>Perspective</li><li>Vision</li><li>SQL</li><li>OPC UA</li><li>MQTT</li></ul>
-              <a class="svc-link" href="#project-ignition-title">See the Perspective BMS/EMS prototype<svg class="svc-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
-            </li>
-            <li class="svc-card">
-              <svg class="svc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v14M13 5v14M18 5v14"/><path d="M5.5 9h.01M10.5 9h.01M15.5 9h.01"/></svg>
-              <p class="svc-kind">Allen-Bradley PLCs</p>
-              <h3 class="svc-title">PLC programming and legacy modernization</h3>
-              <p class="svc-desc">Programming, fault isolation, and upgrades for existing Allen-Bradley control systems.</p>
-              <ul class="svc-tools" role="list" aria-label="Tools"><li>Studio 5000</li><li>FactoryTalk</li><li>Legacy modernization</li></ul>
-              <a class="svc-link" href="#experience-aam">See PLC troubleshooting at AAM<svg class="svc-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
-            </li>
-            <li class="svc-card">
-              <svg class="svc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4v16M19 4v16"/><path d="M5 8h3.5M15.5 8H19M8.5 5.5v5M15.5 5.5v5"/><path d="M5 16h6M13 16h6"/><circle cx="12" cy="16" r="1.5"/></svg>
-              <p class="svc-kind">Siemens PLCs</p>
-              <h3 class="svc-title">TIA Portal programming and commissioning</h3>
-              <p class="svc-desc">Siemens PLC programming and commissioning support, with the S7-1500 cell as a worked example.</p>
-              <ul class="svc-tools" role="list" aria-label="Tools"><li>TIA Portal</li><li>WinCC</li><li>Commissioning</li></ul>
-              <a class="svc-link" href="#project-cell-title">See the S7-1500 cell project<svg class="svc-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
-            </li>
-            <li class="svc-card">
-              <svg class="svc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="5" rx="1"/><rect x="4" y="10" width="16" height="5" rx="1"/><rect x="4" y="17" width="16" height="4" rx="1"/><path d="M7 5.5h.01M7 12.5h.01M7 19h.01"/></svg>
-              <p class="svc-kind">Data center BMS/EMS</p>
-              <h3 class="svc-title">Critical-facility monitoring and controls</h3>
-              <p class="svc-desc">Monitoring, alarm, and controls work for critical facilities, drawing on data center integration and commissioning-readiness experience.</p>
-              <ul class="svc-tools" role="list" aria-label="Tools"><li>BMS/EPMS</li><li>Alarms and KPIs</li><li>Commissioning readiness</li></ul>
-              <a class="svc-link" href="#experience-rovisys">See data center work at RoviSys<svg class="svc-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
-            </li>
-          </ul>
-
-          <h3 class="subhead">Additional technical services</h3>
-          <ul class="svc-chips" role="list" aria-label="Additional technical services"><li>Application development</li><li>Custom software development</li><li>Database development</li><li>Web design</li><li>Web development</li><li>Software testing</li><li>Computer networking</li><li>Network support</li><li>IT consulting</li><li>Technical support</li></ul>
-
-          <aside class="svc-cta" aria-label="Availability, rates, and contact">
-            <dl class="svc-facts">
-              <div><dt>Availability</dt><dd>Remote or in person, based in Litchfield Park, Arizona</dd></div>
-              <div><dt>Rates</dt><dd class="svc-rate">Starting at $95/hr</dd></div>
-              <div><dt>Best fit</dt><dd>Manufacturers and critical facilities</dd></div>
-            </dl>
-            <p class="svc-actions">
-              <a class="btn btn-solid" href="mailto:samkhalaf99@gmail.com?subject=SCADA%20%2F%20controls%20project%20inquiry">Email about a project</a>
-              <a class="btn" href="#contact">Contact options</a>
-            </p>
-          </aside>
         </div>
       </section>
 
@@ -2471,7 +2571,7 @@
             <p class="sec-note">Email, LinkedIn, phone</p>
           </header>
 
-          <p class="section-lede">Based in <strong>Litchfield Park, Arizona</strong>. Contact me about Ignition SCADA/HMI development, PLC programming, data center BMS/EMS, industrial networking, or controls-project opportunities. Explore my <a href="#experience">professional experience</a>, <a href="#projects">engineering projects</a>, <a href="#credentials">certifications</a>, and <a href="#services">business services</a> before we connect.</p>
+          <p class="section-lede">Based in <strong>Scottsdale, Arizona</strong>. Contact me about Ignition SCADA/HMI development, PLC programming, data center BMS/EMS, industrial networking, or controls-project opportunities. Explore my <a href="#experience">professional experience</a>, <a href="#projects">engineering projects</a>, <a href="#credentials">certifications</a>, and <a href="#services">business services</a> before we connect.</p>
 
           <div class="contact">
             <img class="contact-photo" src="./assets/0.jpg" width="320" height="320" loading="lazy" decoding="async"
@@ -2479,9 +2579,10 @@
             <div class="contact-body">
             <p class="contact-email" id="contact-email">samkhalaf99@gmail.com</p>
             <p class="contact-actions">
-              <a class="btn btn-solid" href="mailto:samkhalaf99@gmail.com">Email me</a>
+              <a class="btn" href="mailto:samkhalaf99@gmail.com">Email me</a>
               <button type="button" class="btn js-only" data-copy="samkhalaf99@gmail.com" data-copy-target="#contact-email" aria-live="polite">Copy email</button>
               <a class="btn" href="./assets/docs/Sam_Khalaf_resume.pdf" download>Download résumé</a>
+              <a class="btn btn-solid" href="mailto:samkhalaf99@gmail.com?subject=Project%20request&amp;body=Name%3A%0D%0ACompany%3A%0D%0AProject%20type%3A%0D%0ATimeline%3A%0D%0ABudget%3A%0D%0A%0D%0AProject%20details%3A%0D%0A" data-request>Submit a project request</a>
               <a class="btn" href="https://www.linkedin.com/in/sam-khalaf-352b83169" target="_blank" rel="noopener noreferrer">LinkedIn</a>
               <a class="btn" href="tel:+15862243245">Call (586) 224-3245</a>
             </p>
@@ -2493,7 +2594,7 @@
             <summary>Do you take on contract SCADA and PLC projects?</summary>
             <div class="case-grid">
               <div><h4>Business projects</h4><p>Yes. I take on business projects in Ignition SCADA/HMI development, Allen-Bradley and Siemens PLC programming, and data center BMS/EMS controls for manufacturers and critical facilities, from design through commissioning.</p></div>
-              <div><h4>Location and rates</h4><p>Work is remote or in person from Litchfield Park, Arizona. See the <a href="#services">business services section</a> for scope, rates, and how to get in touch.</p></div>
+              <div><h4>Location and rates</h4><p>Work is remote or in person from Scottsdale, Arizona. See the <a href="#services">business services section</a> for scope, rates, and how to get in touch.</p></div>
             </div>
           </details>
           <details class="case" id="question-platforms">
@@ -2530,8 +2631,8 @@
         <span>Sam Khalaf</span>
       </a>
       <ul class="footer-links" role="list">
-        <li><a href="#experience">Experience</a></li>
         <li><a href="#services">Services</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#demo">Demo</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#stack">Skills</a></li>
@@ -2539,8 +2640,9 @@
         <li><a href="#background">Education</a></li>
         <li><a href="#endorsements">Endorsements</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><a href="mailto:samkhalaf99@gmail.com?subject=Project%20request&amp;body=Name%3A%0D%0ACompany%3A%0D%0AProject%20type%3A%0D%0ATimeline%3A%0D%0ABudget%3A%0D%0A%0D%0AProject%20details%3A%0D%0A" data-request>Project request</a></li>
       </ul>
-      <p class="footer-legal">© 2026 Sam Khalaf. All rights reserved.<span class="footer-updated">Portfolio updated <time datetime="2026-11-14">November 14, 2026</time>.</span></p>
+      <p class="footer-legal">© 2026 Sam Khalaf. All rights reserved.<span class="footer-updated">Portfolio updated <time datetime="2026-11-15">November 15, 2026</time>.</span></p>
     </div>
   </footer>
 
@@ -2561,6 +2663,44 @@
     <div class="viewer-stage"></div>
     <p class="viewer-caption"></p>
   </dialog>
+  <!-- Project request form: builds an email draft in the visitor's own mail app. -->
+  <dialog class="request" id="request" aria-labelledby="request-title">
+    <form method="dialog">
+      <div class="rq-top">
+        <div><p class="rq-kicker">Project request</p><h2 id="request-title">Tell me about your project</h2></div>
+        <button type="button" class="btn btn-small" data-close>Close</button>
+      </div>
+      <div class="rq-grid">
+        <label>Name<input name="name" autocomplete="name" required autofocus></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Company (optional)<input name="company" autocomplete="organization"></label>
+        <label>Project type<select name="type"><option>Ignition SCADA/HMI</option><option>Allen-Bradley PLC</option><option>Siemens PLC</option><option>Data center BMS/EMS</option><option>Networking and integration</option><option>Troubleshooting and commissioning</option><option>Something else</option></select></label>
+        <label>Work format<select name="format"><option>Remote</option><option>On-site</option><option>Either</option></select></label>
+        <label>Timeline<select name="timeline"><option>Urgent, under 2 weeks</option><option>2 to 6 weeks</option><option>1 to 3 months</option><option>Flexible</option></select></label>
+        <label>Budget<select name="budget"><option>Not sure yet</option><option>Hourly, from $95/hr</option><option>Essential, $2.5K+</option><option>Professional, $5K to $7.5K</option><option>Enterprise, $10K+</option></select></label>
+      </div>
+      <label>Project details<textarea name="details" required placeholder="What needs to be built, fixed, or commissioned? Platforms, site type, and any deadlines help."></textarea></label>
+      <p class="rq-note">This opens your email app with the request filled in. Nothing is sent until you press Send there.</p>
+      <div class="rq-actions"><button type="submit" class="btn btn-solid">Open email draft</button><button type="button" class="btn" data-copy-request>Copy request text</button></div>
+    </form>
+  </dialog>
+  <script>
+  (function () {
+    var d = document.getElementById('request'), f = d && d.querySelector('form');
+    if (d && f && typeof d.showModal === 'function') {
+      var text = function () {
+        var v = function (n) { return (f.elements[n].value || '').trim() || 'Not specified'; };
+        return ['Name: ' + v('name'), 'Email: ' + v('email'), 'Company: ' + v('company'), 'Project type: ' + v('type'), 'Work format: ' + v('format'), 'Timeline: ' + v('timeline'), 'Budget: ' + v('budget'), '', 'Project details:', v('details')].join('\n');
+      };
+      document.addEventListener('click', function (e) { var a = e.target.closest('[data-request]'); if (a) { e.preventDefault(); if (a.dataset.budget) f.elements.budget.value = a.dataset.budget; d.showModal(); } });
+      d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+      f.querySelector('[data-close]').addEventListener('click', function () { d.close(); });
+      f.addEventListener('submit', function (e) { e.preventDefault(); location.href = 'mailto:samkhalaf99@gmail.com?subject=' + encodeURIComponent('Project request: ' + f.elements.type.value) + '&body=' + encodeURIComponent(text()); });
+      f.querySelector('[data-copy-request]').addEventListener('click', function () { var b = this; (navigator.clipboard ? navigator.clipboard.writeText(text()) : Promise.reject()).then(function () { b.textContent = 'Copied'; }, function () { b.textContent = 'Copy not available'; }); });
+    }
+  })();
+  </script>
 </body>
 </html>
+
 
