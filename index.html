@@ -32,7 +32,7 @@
   <!-- Styles. Web fonts load without blocking first paint; styles.css holds the fallbacks. -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
-  <link rel="stylesheet" href="./styles.css?v=20261213p">
+  <link rel="stylesheet" href="./styles.css?v=20261213r">
   <script src="./script.js" defer></script>
  
   <!-- Link previews (LinkedIn, Slack, iMessage). These must be absolute URLs. -->
@@ -2625,13 +2625,19 @@
   /* ---------- world select: one project at a time ---------- */
   var worlds = $$('#projects article.project');
   var tabs = $$('#projects .project-index a');
+  var heads = $$('#projects > .wrap > .subhead');
   var current = 0;
   function showWorld(i) {
     current = (i + worlds.length) % worlds.length;
     worlds.forEach(function (w, n) { w.classList.toggle('gm-off', n !== current); });
-    worlds.forEach(function (w) {
-      var wrap = w.parentNode;
-      if (!wrap.classList.contains('wrap')) wrap.classList.toggle('gm-off', !wrap.querySelector('article.project:not(.gm-off)'));
+    /* "Supporting work" and "Concept study" only show above a project that is on screen */
+    heads.forEach(function (h) {
+      var el = h.nextElementSibling, any = false;
+      while (el && !el.classList.contains('subhead')) {
+        if (el.matches('article.project:not(.gm-off)')) any = true;
+        el = el.nextElementSibling;
+      }
+      h.classList.toggle('gm-off', !any);
     });
     tabs.forEach(function (a, n) {
       if (n === current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
