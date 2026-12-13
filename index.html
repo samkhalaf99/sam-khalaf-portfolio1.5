@@ -32,7 +32,7 @@
   <!-- Styles. Web fonts load without blocking first paint; styles.css holds the fallbacks. -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
-  <link rel="stylesheet" href="./styles.css?v=20261213r">
+  <link rel="stylesheet" href="./styles.css?v=20261213s">
   <script src="./script.js" defer></script>
  
   <!-- Link previews (LinkedIn, Slack, iMessage). These must be absolute URLs. -->
@@ -2769,7 +2769,7 @@
   }
 
   /* ---------- phone action bar ---------- */
-  var bar = $('.gm-bar'), start = $('.hero-actions'), end = document.getElementById('contact');
+  var bar = $('.gm-bar'), start = $('.hero-row'), end = document.getElementById('contact');
   if (bar && start && 'IntersectionObserver' in window) {
     var past = false, atEnd = false;
     var paint = function () { bar.classList.toggle('is-up', past && !atEnd); };
