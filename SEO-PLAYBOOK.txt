@@ -1,0 +1,189 @@
+SEO PLAYBOOK FOR SAMKHALAF.ORG
+==============================
+
+Everything on the site itself is done: seventeen indexable pages, structured
+data on every one, Lighthouse 100s, sitemaps for pages, images and videos.
+What decides whether "Sam Khalaf" shows samkhalaf.org first is now OFF the
+site: links from profiles you control, a handful of pages that mention you,
+and time. This file is the order to do things in and the text to paste.
+
+Three rules that apply to everything below
+- Use exactly the same name, title and city everywhere:
+      Sam Khalaf · Controls & SCADA Engineer · Litchfield Park, Arizona
+- Link to https://samkhalaf.org (with https, no www) every time.
+- Where a profile has a "website" field, use it. A website field is a
+  followed link on most networks; a URL in a bio paragraph often is not.
+
+
+WEEK 1 — INDEXING (30 minutes)
+------------------------------
+1. Google Search Console: add property "samkhalaf.org" (Domain type), verify
+   with the DNS TXT record. Submit https://samkhalaf.org/sitemap.xml. Then
+   URL Inspection > Request indexing for these, in this order:
+      https://samkhalaf.org/
+      https://samkhalaf.org/about/
+      https://samkhalaf.org/resume/
+      https://samkhalaf.org/credentials/
+      https://samkhalaf.org/articles/
+   (Google limits requests per day; do the rest the next day.)
+2. Bing Webmaster Tools: "Import from Google Search Console", then submit the
+   sitemap. Bing also feeds DuckDuckGo and ChatGPT search.
+3. Paste https://samkhalaf.org into the LinkedIn Post Inspector
+   (linkedin.com/post-inspector) to refresh the link preview, then into a
+   LinkedIn post (text below).
+
+
+WEEK 1 — PROFILE LINKS (the ones that matter most)
+--------------------------------------------------
+Do these in order of weight. Each is a link from a site Google already trusts
+to a site that is new to it.
+
+1. LinkedIn (linkedin.com/in/sam-khalaf-352b83169)
+   - Contact info > Website: https://samkhalaf.org  (type: Portfolio)
+   - Featured: add a link card for https://samkhalaf.org and one for
+     https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/
+   - About: end it with "Portfolio and case studies: samkhalaf.org"
+   - Each Experience entry's description: add "Case study: samkhalaf.org/
+     projects/..." where one exists (Bosch and RoviSys → the Ignition one).
+   - Licenses & certifications: for Ignition Gold, set the credential URL to
+     https://samkhalaf.org/credentials/#certs-ignition
+
+2. YouTube (youtube.com/@samkhalaf7607)
+   - Channel > Customization > Basic info > Links: add samkhalaf.org as the
+     first link (it then shows on the channel banner).
+   - Channel description (paste):
+        Sam Khalaf, controls & SCADA engineer in Litchfield Park, Arizona.
+        Ignition SCADA/HMI, PLC programming (Studio 5000, TIA Portal) and
+        data center BMS/EMS. Projects and case studies: https://samkhalaf.org
+   - On each of the three cell videos, edit the description to start with
+     the case-study link:
+        https://samkhalaf.org/projects/siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/
+   - Rename the first video (its title is currently a date): suggested
+        "Siemens S7-1500 oil pan fastening & traceability cell | PLC, HMI, SCADA demo"
+
+3. GitHub: create github.com/samkhalaf (or claim your handle) even with one
+   repository. Profile fields: name "Sam Khalaf", bio text below, website
+   https://samkhalaf.org, location "Litchfield Park, AZ". Publish the Python
+   barcode-check project or the Packet Tracer lab files as a public repo with
+   a README that links to the case study. GitHub profiles rank very well for
+   name queries on their own, which is a second result with your name.
+
+4. Instagram (@samkhalaf99): bio link https://samkhalaf.org.
+
+5. Inductive Automation: your Ignition certification is listed in their
+   public directory of certified integrators/individuals where available;
+   log in to your Inductive University account and add the website to your
+   profile if the field exists.
+
+6. Gravatar (gravatar.com): one profile, same name, headshot, link. It is
+   used by hundreds of sites and is a clean, trusted profile page.
+
+
+WEEK 2 — ONE PUBLIC POST AND ONE REPOST
+---------------------------------------
+LinkedIn post (paste, then attach the samkhalaf.org link so the preview card
+shows):
+
+   I rebuilt my portfolio: samkhalaf.org
+
+   It's for anyone who wants to see how I work, not just what I've done.
+   Every project has a verification record (test condition, expected,
+   observed, evidence), and the demos say plainly what runs in simulation.
+
+   Inside:
+   • An Ignition Perspective data center BMS/EMS prototype, with the Gateway
+     simulation behind it explained
+   • A Siemens S7-1500 oil pan fastening & traceability cell (TIA Portal,
+     SCL, PLCSIM, ROBOGUIDE)
+   • An interactive high-performance HMI demo you can run in the browser
+   • Four short articles on HMI design, Gateway scripting, verification and
+     industrial networking
+
+   Based in the West Valley of Phoenix. Ignition Gold Certified.
+   #SCADA #Ignition #PLC #DataCenter #BMS #ControlsEngineering
+
+Cross-post ONE article to LinkedIn Articles (not a post, the long-form
+Article feature) two weeks later, pasting the full text of
+"Why a good HMI is mostly gray" and ending with:
+   Originally published at https://samkhalaf.org/articles/why-a-good-hmi-is-mostly-gray/
+That line is what tells Google which copy is the original.
+
+
+MONTH 1 — PAGES THAT MENTION YOU
+--------------------------------
+Each of these is a real backlink from a site Google trusts. Ask once, politely.
+
+- United Way: you maintain their website. Ask whether the site can carry a
+  "Website by Sam Khalaf" credit in the footer, or a line on their volunteer
+  or team page, linking to https://samkhalaf.org. Agency credits in footers
+  are normal and this is the single highest-value link available to you.
+- University of Michigan-Dearborn ECE department: alumni spotlight or
+  "where are they now" pages exist for most departments. A two-paragraph
+  note to the department communications contact with your headshot, your
+  Ignition Gold result and the site link is a reasonable ask.
+- Professors who recommended you (Junaid Farooq, Furat AlObaidy, Khalil
+  Zbiss): if any keeps a personal or lab page with "students" or "alumni",
+  ask for a link.
+- Inductive Automation community forum (forum.inductiveautomation.com):
+  create an account with the website field filled in, and answer two or
+  three questions about Perspective or Gateway scripting. Forum profiles
+  with real answers are trusted and the profile link counts.
+- Reddit r/PLC and r/SCADA: same idea; a profile link and one useful comment
+  thread a month. Never post "check out my site"; answer questions and let
+  the profile do the linking.
+
+
+ONGOING — CADENCE (the only thing that keeps working)
+-----------------------------------------------------
+- One article every four to eight weeks. Each is a new page with your name
+  as author and a fresh lastmod. Ideas already grounded in your work:
+    · "What a verification table looks like for a chilled-water sequence"
+    · "UDTs and indirect bindings: one view for every chiller"
+    · "BACnet/IP vs Modbus TCP for data center power meters"
+    · "The 60 tags a site overview actually needs"
+- When you add a certificate or a project, update the date in sitemap.xml
+  and the footer. Google notices sites that change.
+- Every three months, search your own name in a private window and note
+  what ranks above you. The playbook above is how you move past it.
+
+
+READY-TO-PASTE BIOS (same facts, three lengths)
+-----------------------------------------------
+Short (bios with a character limit, GitHub, Gravatar):
+   Controls & SCADA engineer — Ignition SCADA/HMI, PLCs, data center
+   BMS/EMS. Ignition Gold Certified. Litchfield Park, AZ. samkhalaf.org
+
+Medium (YouTube, forum profiles):
+   Sam Khalaf is a controls and SCADA engineer at Bosch Building
+   Technologies North America, based in Litchfield Park in the West Valley
+   of Phoenix. He designs, integrates and commissions Ignition SCADA/HMI,
+   PLC (Studio 5000, TIA Portal) and data center BMS/EMS systems. Ignition
+   Gold Certified; dual B.S.E. in electrical and computer engineering,
+   University of Michigan-Dearborn. Portfolio: https://samkhalaf.org
+
+Long (alumni pages, speaker bios):
+   Sam Khalaf is a controls and SCADA engineer who designs, integrates and
+   commissions supervisory control systems for mission-critical facilities,
+   covering the whole signal path from the field device to the operator's
+   screen. He is a Project Specialist II at Bosch Building Technologies
+   North America, where he leads Ignition SCADA/HMI design and commissioning
+   for industrial and data center facilities, and he previously reviewed
+   data center BMS/EMS integration at RoviSys, troubleshot PLC-controlled
+   forge equipment at American Axle & Manufacturing and ran automotive EMC
+   testing at Applus. He holds dual B.S.E. degrees in electrical and
+   computer engineering from the University of Michigan-Dearborn (2024), is
+   Ignition Gold Certified (93.5%, 2026) and holds Procore, Bluebeam, Nachi
+   robotics and OSHA credentials. He is based in Litchfield Park, in the
+   West Valley of Phoenix, Arizona. His projects, with verification records,
+   are at https://samkhalaf.org.
+
+
+WHAT NOT TO DO
+--------------
+- Don't buy links, join link exchanges or submit to "free directory" lists.
+  Google ignores them at best.
+- Don't create more pages about yourself on free hosts (about.me, Carrd,
+  Linktree) unless each one links to samkhalaf.org; otherwise they compete
+  with your own site for your name.
+- Don't stuff the name into the site further; it appears where it should.
+  The next gains come from the links above, not from more text.

@@ -1,0 +1,10 @@
+/* TEAM */
+Engineer, author and owner: Sam Khalaf
+Site: https://samkhalaf.org
+Location: Litchfield Park, West Valley of Phoenix, Arizona, United States
+Contact: samkhalaf99@gmail.com
+
+/* SITE */
+Last update: 2026-12-28
+Standards: HTML5, CSS, vanilla JavaScript, JSON-LD
+Fonts: Inter, Instrument Serif, JetBrains Mono (self-hosted)
