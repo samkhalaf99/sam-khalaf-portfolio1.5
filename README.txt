@@ -1,4 +1,4 @@
-SAM KHALAF — PORTFOLIO (samkhalaf.org), version 12 (flat layout for GitHub)
+SAM KHALAF — PORTFOLIO (samkhalaf.org), version 13 (flat layout for GitHub)
 =================================================
 
 This folder is flat on purpose: every page is one file at the top level and
@@ -180,6 +180,13 @@ COMMON EDITS
                         paragraph and keeps the rest inside <details
                         class="quote-more">. The first card is featured
                         (wider, larger type); put the strongest quote first.
+- Recruiter panel:      <section class="quick"> on index.html, under the facts
+                        strip: role, base, credentials, stack, and the four
+                        buttons (résumé, certificates, vCard, email). Keep it
+                        to four rows; it is meant to be read in a minute.
+- Page titles:          keep every <title> under about 64 characters so Google
+                        shows it whole; the role is written "SCADA & Controls
+                        Engineer" everywhere (site, LinkedIn, vCard).
 - Career chart:         <div class="tl"> on index.html. Rows are listed top
                         (newest) to bottom (degree). Each bar has --s and --e
                         grid columns (column 1 = Sep 2019, 12 per year, 88 in

@@ -1,6 +1,6 @@
 # Sam Khalaf
 
-> Official portfolio of Sam Khalaf, controls and SCADA engineer at Bosch Building Technologies North America, based in Litchfield Park in the West Valley of Phoenix, Arizona. Ignition Gold Certified (93.5% project assessment, September 2026); dual B.S.E. in electrical engineering and computer engineering, University of Michigan-Dearborn (2024).
+> Official portfolio of Sam Khalaf, SCADA and controls engineer at Bosch Building Technologies North America, based in Litchfield Park in the West Valley of Phoenix, Arizona. Ignition Gold Certified (93.5% project assessment, September 2026); dual B.S.E. in electrical engineering and computer engineering, University of Michigan-Dearborn (2024).
 
 Sam Khalaf designs, integrates and commissions Ignition SCADA/HMI, PLC (Allen-Bradley Studio 5000, Siemens TIA Portal) and data center BMS/EMS control systems. Protocols: BACnet/IP, Modbus TCP, EtherNet/IP, OPC UA, MQTT, PROFINET. Languages: English and Arabic.
 
