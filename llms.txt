@@ -10,6 +10,7 @@ Sam Khalaf designs, integrates and commissions Ignition SCADA/HMI, PLC (Allen-Br
 - [About Sam Khalaf](https://samkhalaf.org/about.html): biography, quick facts, where he is based, how to reach him
 - [Résumé](https://samkhalaf.org/resume.html): the résumé as a web page, with the PDF
 - [Credentials](https://samkhalaf.org/credentials.html): all 61 certifications, trainings and courses with certificate images
+- [All certificates, one PDF](https://samkhalaf.org/assets/docs/Sam-Khalaf-certifications.pdf): the 50 issued certificates with a cover sheet; each is also at /assets/docs/certificates/<name>.pdf
 - [Projects](https://samkhalaf.org/projects.html): index of the five case studies
 - [Glossary](https://samkhalaf.org/glossary.html): SCADA, BMS/EMS and PLC terms defined in plain language
 - [West Valley, Phoenix](https://samkhalaf.org/west-valley-phoenix.html): where Sam Khalaf is based and the data center controls work in the region

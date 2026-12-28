@@ -21,10 +21,10 @@ WEEK 1 — INDEXING (30 minutes)
    with the DNS TXT record. Submit https://samkhalaf.org/sitemap.xml. Then
    URL Inspection > Request indexing for these, in this order:
       https://samkhalaf.org/
-      https://samkhalaf.org/about/
-      https://samkhalaf.org/resume/
-      https://samkhalaf.org/credentials/
-      https://samkhalaf.org/articles/
+      https://samkhalaf.org/about.html
+      https://samkhalaf.org/resume.html
+      https://samkhalaf.org/credentials.html
+      https://samkhalaf.org/articles.html
    (Google limits requests per day; do the rest the next day.)
 2. Bing Webmaster Tools: "Import from Google Search Console", then submit the
    sitemap. Bing also feeds DuckDuckGo and ChatGPT search.
@@ -41,12 +41,18 @@ to a site that is new to it.
 1. LinkedIn (linkedin.com/in/sam-khalaf-352b83169)
    - Contact info > Website: https://samkhalaf.org  (type: Portfolio)
    - Featured: add a link card for https://samkhalaf.org and one for
-     https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/
+     https://samkhalaf.org/project-ignition-scada-data-center-bms-ems.html
    - About: end it with "Portfolio and case studies: samkhalaf.org"
    - Each Experience entry's description: add "Case study: samkhalaf.org/
      projects/..." where one exists (Bosch and RoviSys → the Ignition one).
    - Licenses & certifications: for Ignition Gold, set the credential URL to
-     https://samkhalaf.org/credentials/#certs-ignition
+     https://samkhalaf.org/credentials.html#certs-ignition. Every other
+     certificate now has its own PDF at
+     https://samkhalaf.org/assets/docs/certificates/<file>.pdf (the file
+     names are on the credentials page: each card's "PDF" link), so each
+     LinkedIn certification entry can carry its own credential URL. The whole
+     set is at https://samkhalaf.org/assets/docs/Sam-Khalaf-certifications.pdf,
+     which is a good single link for a job application.
 
 2. YouTube (youtube.com/@samkhalaf7607)
    - Channel > Customization > Basic info > Links: add samkhalaf.org as the
@@ -57,7 +63,7 @@ to a site that is new to it.
         data center BMS/EMS. Projects and case studies: https://samkhalaf.org
    - On each of the three cell videos, edit the description to start with
      the case-study link:
-        https://samkhalaf.org/projects/siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/
+        https://samkhalaf.org/project-siemens-s7-1500-plc-oil-pan-fastening-traceability-cell.html
    - Rename the first video (its title is currently a date): suggested
         "Siemens S7-1500 oil pan fastening & traceability cell | PLC, HMI, SCADA demo"
 
@@ -105,7 +111,7 @@ shows):
 Cross-post ONE article to LinkedIn Articles (not a post, the long-form
 Article feature) two weeks later, pasting the full text of
 "Why a good HMI is mostly gray" and ending with:
-   Originally published at https://samkhalaf.org/articles/why-a-good-hmi-is-mostly-gray/
+   Originally published at https://samkhalaf.org/article-why-a-good-hmi-is-mostly-gray.html
 That line is what tells Google which copy is the original.
 
 

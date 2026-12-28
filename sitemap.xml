@@ -143,4 +143,16 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/net-ring-927.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://samkhalaf.org/assets/docs/Sam-Khalaf-certifications.pdf</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://samkhalaf.org/assets/docs/Sam_Khalaf_resume.pdf</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

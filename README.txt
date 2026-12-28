@@ -1,4 +1,4 @@
-SAM KHALAF — PORTFOLIO (samkhalaf.org), version 9 (flat layout for GitHub)
+SAM KHALAF — PORTFOLIO (samkhalaf.org), version 10 (flat layout for GitHub)
 =================================================
 
 This folder is flat on purpose: every page is one file at the top level and
@@ -113,7 +113,7 @@ AFTER YOU PUBLISH — DO THESE, IN ORDER
 1. Google Search Console (search.google.com/search-console): add the property
    "samkhalaf.org" (Domain type), verify with the DNS TXT record, then submit
    https://samkhalaf.org/sitemap.xml and run "URL inspection" > "Request
-   indexing" for https://samkhalaf.org/ and https://samkhalaf.org/resume/.
+   indexing" for https://samkhalaf.org/ and https://samkhalaf.org/resume.html.
 2. Bing Webmaster Tools (bing.com/webmasters): "Import from Google Search
    Console", then submit the sitemap.
 3. Put https://samkhalaf.org in the LinkedIn "Website" field (Contact info),
@@ -143,11 +143,27 @@ COMMON EDITS
 - Add a video:          copy one <div class="video"> block and change the
                         YouTube id in data-video and the two links.
 - Add a certificate:    put the image and its 360px "-thumb" version in
-                        assets/, copy one <a class="cert"> under its issuer in
-                        index.html, and update the counts (the issuer line,
-                        the "All 61" summary, the "61" in the facts strip).
-                        Certificates without an image use <div class="cert
-                        no-img"> (the Bluebeam group shows how).
+                        assets/, a PDF of it in assets/docs/certificates/
+                        (same file name, .pdf), copy one <div class="cert">
+                        under its issuer in index.html and credentials.html,
+                        and update the counts (the issuer line, the "All 61"
+                        summary, the "61" in the facts strip, "All 50
+                        certificates" on the download block). Certificates
+                        without an image use <div class="cert no-img"> (the
+                        Bluebeam group shows how). To refresh the bundle
+                        assets/docs/Sam-Khalaf-certifications.pdf, merge the
+                        single PDFs in the order of the page (any PDF tool).
+- Certificate wall:     the twelve cards in <div class="cert-wall"> on
+                        index.html are hand-picked; swap a file name and
+                        caption to feature a different certificate.
+- Career chart:         <div class="tl"> on index.html. Rows are listed top
+                        (newest) to bottom (degree). Each bar has --s and --e
+                        grid columns (column 1 = Sep 2019, 12 per year, 88 in
+                        all); the dashed step in a row runs from that bar's
+                        end (--s) to the start of the bar above (--e). A new
+                        role goes in as a new top row with class tl-l6 and
+                        tl-now; demote the old top row to tl-l5 and remove
+                        tl-now from it.
 - Add an article:       copy one article-<slug>.html file, rename it, change
                         the title, description, dates, body and canonical/
                         og:url in <head>; add a card to the home Articles
@@ -156,8 +172,9 @@ COMMON EDITS
                         author box; it is what ties the article to you.
 - Add a recommendation: copy one <figure class="quote"> block.
 - Replace an image:     export it as WebP with the same file name and width.
-- Portrait:             assets/sam-khalaf-headshot-400.webp and -800.webp
-                        (square). og-image.png carries the same photo.
+- Portrait:             assets/sam-khalaf-headshot-96/160/400/800.webp
+                        (square). og-image.png carries the same photo; the
+                        hero crops it slightly (styles.css, .portrait img).
 - Résumé:               replace assets/docs/Sam_Khalaf_resume.pdf, change the
                         ?v=20261228 version tag wherever the PDF is linked,
                         and update resume/index.html to match.
