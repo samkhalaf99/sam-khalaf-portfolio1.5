@@ -167,12 +167,7 @@ strong,b{font-weight:600;color:var(--ink)}
   .scroll-cue:hover{color:var(--ink)}
   @keyframes cue{0%{top:-100%}60%{top:100%}100%{top:100%}}
 }
-@supports (animation-timeline:scroll()){
-  @media(prefers-reduced-motion:no-preference){
-    .portrait-frame img{transform:scale(1.12) translateY(-3%);animation:drift linear both;animation-timeline:scroll(root);animation-range:0 90vh}
-    @keyframes drift{to{transform:scale(1.12) translateY(3%)}}
-  }
-}
+
 .hero-meta li img{width:1.35rem;height:1.35rem}
 .hero-meta li a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line-2)}
 .hero-meta li a:hover{color:var(--ink);border-color:var(--gold)}

@@ -91,14 +91,17 @@ WHAT IS IN PLACE FOR SEARCH
   WebPage + Person. All of them reference the same Person @id, so Google sees
   one entity across the site.
 - geo.region / geo.placename meta tags (US-AZ, Litchfield Park, West Valley).
-- Site icon: your photo (a tight crop of the headshot) in a rounded square
-  with a gold ring, as favicon.ico (16/32/48), assets/favicon.svg,
-  favicon-96/192.png and apple-touch-icon.png; the header avatar uses the
-  same crop (assets/sam-khalaf-avatar-96/192.webp). To change it, replace
-  those files with the same names and sizes; the ?v= tags on the links
-  refresh automatically only when the site is rebuilt, so change them by
-  hand after a manual swap. Google shows the icon next to the site name
-  in search results.
+- Site icon: a serif "S" in ivory on a charcoal rounded square with a thin
+  gold frame (the same gold hairline as the portrait frame), as favicon.ico
+  (16/32/48), assets/favicon.svg, favicon-96/192.png and
+  apple-touch-icon.png (square; iPhones round it). The source is
+  tools/icon.py in the build kit; to swap the mark, replace those files
+  with the same names and sizes. Google shows the icon next to the site
+  name in search results.
+- Photos: the portrait is served from sam-khalaf-headshot-400/800/864.webp
+  with srcset, so each screen gets the size it needs (864 is the full
+  resolution of the photo). Header avatar 96/160, author boxes and the
+  résumé card 160/400. Replace all of them together when the photo changes.
 - Case-study pages carry key-number highlights, a flow diagram (Ignition and
   the oil pan cell), an author box with published/updated dates, and the oil
   pan page carries VideoObject data for its three videos.
