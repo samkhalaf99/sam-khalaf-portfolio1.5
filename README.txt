@@ -1,53 +1,60 @@
-SAM KHALAF — PORTFOLIO (samkhalaf.org), version 8
+SAM KHALAF — PORTFOLIO (samkhalaf.org), version 9 (flat layout for GitHub)
 =================================================
 
-Upload the contents of this folder to the web root of samkhalaf.org, keeping
-the structure as it is:
+This folder is flat on purpose: every page is one file at the top level and
+assets/ is the only folder. That is what GitHub's web uploader can take in
+one go.
 
-    index.html             home: hero, about, experience, projects, demo,
-                           skills, credentials, education, recommendations,
-                           questions, contact
-    about/index.html       biography page (AboutPage + full Person schema)
-    projects/<slug>/       five case-study pages (one folder each, index.html)
-    resume/index.html      the résumé as a web page, with the PDF download
-    credentials/index.html all 61 credentials with an ItemList of
-                           EducationalOccupationalCredential records
-    projects/index.html    index of the five case studies
-    glossary/index.html    35 SCADA / BMS / PLC terms (DefinedTermSet schema)
-    west-valley-phoenix/   location page: where Sam is based and the data
-                           center controls work in the West Valley
-    articles/index.html    the articles index
-    articles/<slug>/       four technical articles (TechArticle schema, author
-                           Sam Khalaf, table of contents, share links)
-    feed.xml               RSS feed of the articles
-    SEO-PLAYBOOK.txt       the off-site work, in order, with text to paste
-    styles.css             all styling (design tokens are in section 2)
-    script.js              header, menu, scroll spy, reveal, image viewer,
-                           video players, copy email, counters, live tile,
-                           spotlight, HMI demo (section 7)
-    404.html               shown by the host when an address does not exist
-    robots.txt             tells search engines where the sitemap is
-    sitemap.xml            all seven pages with their key images
-    favicon.ico            48px icon for Google results (plus assets/favicon-*.png)
-    llms.txt               plain-text summary of the site for AI search engines
-    humans.txt             who made the site
-    .htaccess              Apache only: gzip + cache lifetimes (ignored elsewhere)
-    _headers               Netlify / Cloudflare Pages only: cache lifetimes (ignored elsewhere)
-    og-image.png           1200x630 link preview (LinkedIn, Slack, iMessage, X)
-    assets/                images, logos, certificates, icons
-    assets/docs/           résumé PDF and the original project documents
-    assets/fonts/          self-hosted fonts (Cormorant for headlines, Inter
-                           for text, JetBrains Mono for labels) and licences
+    index.html                  home
+    about.html                  biography (AboutPage + full Person schema)
+    resume.html                 résumé as a web page, with the PDF download
+    credentials.html            all 61 credentials with certificate records
+    projects.html               index of the five case studies
+    project-*.html              the five case-study pages
+    articles.html               articles index
+    article-*.html              the four technical articles
+    glossary.html               35 SCADA / BMS / PLC terms
+    west-valley-phoenix.html    location page
+    404.html                    shown by the host when an address does not exist
+    styles.css, script.js       all styling and behavior
+    robots.txt, sitemap.xml     for search engines (sitemap has pages, images, videos)
+    feed.xml                    RSS feed of the articles
+    llms.txt, humans.txt        plain-text site summary / credits
+    favicon.ico, og-image.png   search-result icon, link preview
+    _headers                    Netlify / Cloudflare Pages cache settings (ignored elsewhere)
+    README.txt, SEO-PLAYBOOK.txt
+    assets/                     images, logos, certificates, icons
+    assets/docs/                résumé PDF and the project documents
+    assets/fonts/               self-hosted fonts and licences
+
+UPLOADING TO GITHUB (samkhalaf99/sam-khalaf-portfolio1.5)
+1. In the repository, click "Add file" > "Upload files".
+2. In your unzipped folder, select ALL the files at the top level (Ctrl+A /
+   Cmd+A) and drag them onto the upload box. These replace the old copies
+   with the same names (index.html, styles.css, script.js, sitemap.xml ...).
+3. Then drag the assets FOLDER itself onto the same upload box (do not open
+   it and select the files inside; drag the folder). GitHub keeps the
+   folder structure, adds the new files (fonts, favicons, headshots, WebP
+   logos) and keeps everything already there, so the certificates are safe.
+4. Commit.
+5. One-time cleanup, in the repository (click a file > trash icon > commit),
+   delete these leftovers from the earlier upload; they are duplicates with
+   broken links and would be indexed as junk pages:
+      index (1).html through index (15).html
+      download, download (16)
+      Sam_Khalaf_resume.pdf at the top level (the résumé lives in assets/docs/)
+6. If the site is served by GitHub Pages: Settings > Pages > Custom domain
+   = samkhalaf.org and "Enforce HTTPS". Every address on the site (canonical
+   links, sitemap, structured data) is written as https://samkhalaf.org/...,
+   so the custom domain must be set for them to match.
 
 Static site: no build step, no dependencies, no third-party requests on load.
 The only outside requests are the YouTube previews and players in the oil pan
 cell project, created when a video is clicked.
 
 PREVIEWING LOCALLY
-Double-clicking index.html shows the home page. The case-study and résumé
-pages use clean addresses (/projects/<slug>/), which need a web server:
-  python3 -m http.server 8000      then open http://localhost:8000/
-(or VS Code's Live Server). The videos only play on the published site.
+Double-click index.html; every link works from the folder because all pages
+sit side by side. The videos only play on the published site.
 
 WHAT IS IN PLACE FOR SEARCH
 - Seventeen indexable pages, each with its own title, description, canonical
@@ -128,11 +135,11 @@ COMMON EDITS
                         Experience (newest first). The "Current" chip is
                         <span class="role-now">. Mirror it in resume/index.html.
 - Add a project:        copy one <article class="project"> block in index.html
-                        and one projects/<slug>/index.html folder (copy the
-                        nearest one and change the title, text, images and
-                        the canonical/og:url addresses in its <head>). Add the
-                        new address to sitemap.xml and a card to the
-                        "project-index" nav.
+                        and one project-<slug>.html file (copy the nearest
+                        one and change the title, text, images and the
+                        canonical/og:url addresses in its <head>). Add the
+                        new address to sitemap.xml, a card to projects.html
+                        and one to the "project-index" nav.
 - Add a video:          copy one <div class="video"> block and change the
                         YouTube id in data-video and the two links.
 - Add a certificate:    put the image and its 360px "-thumb" version in
@@ -141,11 +148,11 @@ COMMON EDITS
                         the "All 61" summary, the "61" in the facts strip).
                         Certificates without an image use <div class="cert
                         no-img"> (the Bluebeam group shows how).
-- Add an article:       copy one articles/<slug>/ folder, rename it, change
+- Add an article:       copy one article-<slug>.html file, rename it, change
                         the title, description, dates, body and canonical/
                         og:url in <head>; add a card to the home Articles
-                        section and the articles index, an <item> to
-                        feed.xml and a <url> to sitemap.xml. Keep the
+                        section and articles.html, an <item> to feed.xml and
+                        a <url> to sitemap.xml. Keep the
                         author box; it is what ties the article to you.
 - Add a recommendation: copy one <figure class="quote"> block.
 - Replace an image:     export it as WebP with the same file name and width.

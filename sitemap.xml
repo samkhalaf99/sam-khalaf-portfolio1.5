@@ -9,34 +9,34 @@
     <image:image><image:loc>https://samkhalaf.org/og-image.png</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/about/</loc>
+    <loc>https://samkhalaf.org/about.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-headshot-800.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/resume/</loc>
+    <loc>https://samkhalaf.org/resume.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credentials/</loc>
+    <loc>https://samkhalaf.org/credentials.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/cert-ignition-gold.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/</loc>
+    <loc>https://samkhalaf.org/project-ignition-scada-data-center-bms-ems.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/ignition-overview-full-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/projects/siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/</loc>
+    <loc>https://samkhalaf.org/project-siemens-s7-1500-plc-oil-pan-fastening-traceability-cell.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -70,74 +70,74 @@
     </video:video>
   </url>
   <url>
-    <loc>https://samkhalaf.org/projects/industrial-networking-vlan-switching-labs/</loc>
+    <loc>https://samkhalaf.org/project-industrial-networking-vlan-switching-labs.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/net-ring-927.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/projects/emc-testing-oscilloscope-vna-measurements/</loc>
+    <loc>https://samkhalaf.org/project-emc-testing-oscilloscope-vna-measurements.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/emc-scope-800.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/projects/connected-plant-iiot-concept/</loc>
+    <loc>https://samkhalaf.org/project-connected-plant-iiot-concept.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/iiot-three-steps-800.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/projects/</loc>
+    <loc>https://samkhalaf.org/projects.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://samkhalaf.org/glossary/</loc>
+    <loc>https://samkhalaf.org/glossary.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://samkhalaf.org/west-valley-phoenix/</loc>
+    <loc>https://samkhalaf.org/west-valley-phoenix.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-480.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/articles/</loc>
+    <loc>https://samkhalaf.org/articles.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://samkhalaf.org/articles/why-a-good-hmi-is-mostly-gray/</loc>
+    <loc>https://samkhalaf.org/article-why-a-good-hmi-is-mostly-gray.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/cell-dashboard-1600.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/articles/one-timer-script-per-subsystem-ignition-gateway-simulation/</loc>
+    <loc>https://samkhalaf.org/article-one-timer-script-per-subsystem-ignition-gateway-simulation.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/ignition-overview-full-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/articles/a-verification-table-for-every-project/</loc>
+    <loc>https://samkhalaf.org/article-a-verification-table-for-every-project.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/barcode-history-1500.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/articles/four-switched-topologies-one-vlan-packet-tracer-labs/</loc>
+    <loc>https://samkhalaf.org/article-four-switched-topologies-one-vlan-packet-tracer-labs.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
