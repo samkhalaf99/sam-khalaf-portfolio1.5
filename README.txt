@@ -1,4 +1,4 @@
-SAM KHALAF — PORTFOLIO (samkhalaf.org), version 15 (flat layout for GitHub)
+SAM KHALAF — PORTFOLIO (samkhalaf.org), version 16 (flat layout for GitHub)
 =================================================
 
 This folder is flat on purpose: every page is one file at the top level and
@@ -96,7 +96,13 @@ WHAT IS IN PLACE FOR SEARCH
   header, the footer and the share cards; assets/favicon.svg (no frame, it
   smears at tab size) is the browser-tab icon, with favicon.ico (16/32/48),
   favicon-96/192/512.png, apple-touch-icon.png and site.webmanifest for
-  Android. The source is tools/icon.py in the build kit; to swap the mark,
+  Android. The S fills the tile (cap height 72% of the square) so the
+  framed icon reads as large as the tab icon. favicon-maskable-192/512.png
+  are the Android home-screen icons: charcoal to the edges with the mark
+  inside the launcher's safe zone, so the phone cuts its own circle or
+  squircle out of the charcoal instead of floating the small tile on an
+  ivory square; the manifest's background_color is charcoal for the same
+  reason. The source is tools/icon.py in the build kit; to swap the mark,
   replace those files with the same names and sizes.
 - Photos: the portrait is served from sam-khalaf-headshot-400/800/864.webp
   with srcset, so each screen gets the size it needs (864 is the full
