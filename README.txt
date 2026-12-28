@@ -1,4 +1,4 @@
-SAM KHALAF — PORTFOLIO (samkhalaf.org), version 10 (flat layout for GitHub)
+SAM KHALAF — PORTFOLIO (samkhalaf.org), version 11 (flat layout for GitHub)
 =================================================
 
 This folder is flat on purpose: every page is one file at the top level and
@@ -156,6 +156,21 @@ COMMON EDITS
 - Certificate wall:     the twelve cards in <div class="cert-wall"> on
                         index.html are hand-picked; swap a file name and
                         caption to feature a different certificate.
+- Social cards:         every page has its own 1200x630 share image in
+                        assets/og/ (the home page uses og-image.png). When a
+                        page's title or picture changes, replace its card
+                        with a new 1200x630 JPEG of the same name; the
+                        <meta property="og:image"> in the page's <head>
+                        points at it.
+- Contact card:         assets/docs/Sam-Khalaf.vcf is the "Save contact"
+                        file (name, title, phone, email, site, photo). Edit
+                        it in any text editor; keep the PHOTO line intact.
+- Find boxes:           the credentials filter and the glossary have a
+                        search box (input[data-find]); nothing to maintain.
+- Recommendations:      each <figure class="quote"> shows its first
+                        paragraph and keeps the rest inside <details
+                        class="quote-more">. The first card is featured
+                        (wider, larger type); put the strongest quote first.
 - Career chart:         <div class="tl"> on index.html. Rows are listed top
                         (newest) to bottom (degree). Each bar has --s and --e
                         grid columns (column 1 = Sep 2019, 12 per year, 88 in

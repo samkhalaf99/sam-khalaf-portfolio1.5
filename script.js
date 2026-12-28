@@ -198,6 +198,32 @@
 
   $$('[data-print]').forEach(button => button.addEventListener('click', () => window.print()));
 
+  // Find boxes: filter the cards or entries on the page as you type.
+  $$('input[data-find]').forEach(input => {
+    const items = $$(input.dataset.find);
+    const groups = input.dataset.findGroup ? $$(input.dataset.findGroup) : [];
+    const count = input.parentElement.querySelector('.find-count');
+    const texts = items.map(el => el.textContent.replace(/\s+/g, ' ').toLowerCase());
+    const apply = () => {
+      const q = input.value.trim().toLowerCase();
+      if (!q) {
+        items.forEach(el => { el.hidden = false; });
+        const chip = $('.cert-filter .is-on');
+        if (chip) groups.forEach(g => { g.hidden = chip.dataset.filter !== 'all' && g.id !== chip.dataset.filter; });
+        else groups.forEach(g => { g.hidden = false; });
+        if (count) count.textContent = '';
+        return;
+      }
+      let n = 0;
+      items.forEach((el, i) => { const hit = texts[i].includes(q); el.hidden = !hit; if (hit) n++; });
+      groups.forEach(g => { g.hidden = !$$(input.dataset.find, g).some(el => !el.hidden); });
+      $$('.cert-filter [data-filter]').forEach(c => { const all = c.dataset.filter === 'all'; c.classList.toggle('is-on', all); c.setAttribute('aria-pressed', String(all)); });
+      if (count) count.textContent = n === 0 ? 'No matches' : `${n} match${n === 1 ? '' : 'es'}`;
+    };
+    input.addEventListener('input', apply);
+    input.addEventListener('keydown', event => { if (event.key === 'Escape') { input.value = ''; apply(); } });
+  });
+
   // Credential filter: one issuer at a time, or all of them.
   const filter = $('.cert-filter');
   if (filter) {
@@ -207,6 +233,8 @@
       if (!chip) return;
       $$('[data-filter]', filter).forEach(c => { c.classList.toggle('is-on', c === chip); c.setAttribute('aria-pressed', String(c === chip)); });
       groups.forEach(g => { g.hidden = chip.dataset.filter !== 'all' && g.id !== chip.dataset.filter; });
+      const find = $('input[data-find]', filter);
+      if (find && find.value) { find.value = ''; $$('.cert').forEach(el => { el.hidden = false; }); const c = filter.querySelector('.find-count'); if (c) c.textContent = ''; }
     });
   }
 
@@ -264,6 +292,18 @@
       });
     }
   }
+
+  // Signal path and layer cards: pointing at one highlights the other.
+  $$('.signal-node[href^="#layer-"]').forEach(node => {
+    const layer = document.getElementById(node.getAttribute('href').slice(1));
+    if (!layer) return;
+    const on = () => { node.classList.add('is-hot'); layer.classList.add('is-hot'); };
+    const off = () => { node.classList.remove('is-hot'); layer.classList.remove('is-hot'); };
+    ['pointerenter', 'focus'].forEach(e => node.addEventListener(e, on));
+    ['pointerleave', 'blur'].forEach(e => node.addEventListener(e, off));
+    layer.addEventListener('pointerenter', on);
+    layer.addEventListener('pointerleave', off);
+  });
 
   // A soft spotlight that follows the pointer over cards.
   if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {

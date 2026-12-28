@@ -54,6 +54,13 @@ to a site that is new to it.
      set is at https://samkhalaf.org/assets/docs/Sam-Khalaf-certifications.pdf,
      which is a good single link for a job application.
 
+   - Sharing links: every page now has its own preview card (title, one
+     line, and the page's own picture), so a LinkedIn post that links to a
+     case study or an article shows that project, not the generic home
+     card. Paste the page address and let LinkedIn fetch the preview; if it
+     shows an old preview, run the address through
+     https://www.linkedin.com/post-inspector/ once to refresh it.
+
 2. YouTube (youtube.com/@samkhalaf7607)
    - Channel > Customization > Basic info > Links: add samkhalaf.org as the
      first link (it then shows on the channel banner).
