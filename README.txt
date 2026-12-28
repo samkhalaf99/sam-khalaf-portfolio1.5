@@ -173,8 +173,11 @@ COMMON EDITS
 - Add a recommendation: copy one <figure class="quote"> block.
 - Replace an image:     export it as WebP with the same file name and width.
 - Portrait:             assets/sam-khalaf-headshot-96/160/400/800.webp
-                        (square). og-image.png carries the same photo; the
-                        hero crops it slightly (styles.css, .portrait img).
+                        (square). The hero and the About page show it in an
+                        arch (4:5 crop, styles.css .portrait-frame and
+                        .about-side .card img); og-image.png carries the same
+                        photo. Nothing overlays the photo; the caption sits
+                        under it (figcaption.portrait-cap).
 - Résumé:               replace assets/docs/Sam_Khalaf_resume.pdf, change the
                         ?v=20261228 version tag wherever the PDF is linked,
                         and update resume/index.html to match.
