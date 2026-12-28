@@ -1,4 +1,4 @@
-SAM KHALAF — PORTFOLIO (samkhalaf.org), version 11 (flat layout for GitHub)
+SAM KHALAF — PORTFOLIO (samkhalaf.org), version 12 (flat layout for GitHub)
 =================================================
 
 This folder is flat on purpose: every page is one file at the top level and
@@ -91,13 +91,13 @@ WHAT IS IN PLACE FOR SEARCH
   WebPage + Person. All of them reference the same Person @id, so Google sees
   one entity across the site.
 - geo.region / geo.placename meta tags (US-AZ, Litchfield Park, West Valley).
-- Site icon: a serif "S" in ivory on a charcoal rounded square with a thin
-  gold frame (the same gold hairline as the portrait frame), as favicon.ico
-  (16/32/48), assets/favicon.svg, favicon-96/192.png and
-  apple-touch-icon.png (square; iPhones round it). The source is
-  tools/icon.py in the build kit; to swap the mark, replace those files
-  with the same names and sizes. Google shows the icon next to the site
-  name in search results.
+- Site mark: a serif "S" in ivory with a gold dot on a charcoal rounded
+  square. assets/mark.svg (with the gold hairline frame) is the logo in the
+  header, the footer and the share cards; assets/favicon.svg (no frame, it
+  smears at tab size) is the browser-tab icon, with favicon.ico (16/32/48),
+  favicon-96/192/512.png, apple-touch-icon.png and site.webmanifest for
+  Android. The source is tools/icon.py in the build kit; to swap the mark,
+  replace those files with the same names and sizes.
 - Photos: the portrait is served from sam-khalaf-headshot-400/800/864.webp
   with srcset, so each screen gets the size it needs (864 is the full
   resolution of the photo). Header avatar 96/160, author boxes and the
