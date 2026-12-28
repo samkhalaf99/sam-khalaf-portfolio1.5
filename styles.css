@@ -887,6 +887,7 @@ body.lb-locked{overflow:hidden}
 .tl-name{grid-column:1/var(--e);justify-self:end;align-self:center;z-index:1;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:.1rem .6rem .1rem .3rem;background:#fff;font:450 .8rem/1.2 var(--sans);color:var(--ink-3);letter-spacing:0}
 .tl-name strong{font-weight:700;color:var(--ink);margin-left:.35rem}
 .tl-name b{font:700 .66rem/1 var(--mono);color:var(--accent-ink);margin-right:.5rem;vertical-align:.05rem}
+.tl-cap{display:inline-block;width:1rem;height:1rem;stroke:var(--accent-ink);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2rem;margin-right:.5rem}
 .tl-logo{display:inline-block;height:1.1rem;width:auto;max-width:2.75rem;object-fit:contain;border-radius:3px;vertical-align:-.28rem;margin-right:.45rem;background:#fff;filter:grayscale(1);opacity:.72;transition:filter .2s,opacity .2s}
 .tl-track:hover .tl-logo{filter:none;opacity:1}
 .tl-short{display:none}
