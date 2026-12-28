@@ -317,6 +317,110 @@
     });
   }
 
+
+  /* ------------------------------------------------------------------------
+     6c. Site search: Cmd/Ctrl+K or "/" opens a dialog that searches every
+     page, section, project, article, glossary term and certificate. The
+     index (search.json) is fetched the first time the dialog opens.
+     ------------------------------------------------------------------------ */
+  const headerInner = $('.header-inner');
+  if (headerInner && typeof HTMLDialogElement === 'function') {
+    const root = './';
+    const isMac = /Mac|iPhone|iPad/.test(navigator.platform || '');
+    const btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'search-btn'; btn.setAttribute('aria-label', 'Search'); btn.title = 'Search the site (' + (/Mac|iPhone|iPad/.test(navigator.platform || '') ? '⌘' : 'Ctrl') + ' K)';
+    btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd aria-hidden="true">' + (isMac ? '⌘' : 'Ctrl') + ' K</kbd>';
+    headerInner.appendChild(btn);
+
+    const dlg = document.createElement('dialog');
+    dlg.className = 'search'; dlg.setAttribute('aria-label', 'Search the site');
+    dlg.innerHTML = '<form class="search-box" method="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>' +
+      '<input type="search" placeholder="Search pages, projects, terms, certificates…" aria-label="Search" autocomplete="off" spellcheck="false">' +
+      '<button type="submit" class="search-close" aria-label="Close">Esc</button></form>' +
+      '<ul class="search-results" role="listbox" aria-label="Results"></ul>' +
+      '<p class="search-hint"><kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>↵</kbd> to open · <kbd>Esc</kbd> to close</p>';
+    document.body.appendChild(dlg);
+    const input = $('input', dlg), list = $('.search-results', dlg), hint = $('.search-hint', dlg);
+    let index = null, loading = null, active = -1, results = [];
+
+    const load = () => loading || (loading = fetch(root + 'search.json').then(r => r.json()).then(data => { index = data; return data; }).catch(() => { index = []; return index; }));
+    const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const score = (entry, tokens) => {
+      const t = norm(entry.t), s = norm(entry.s || ''), k = norm(entry.k || '');
+      let total = 0;
+      for (const tok of tokens) {
+        if (t === tok) total += 40;
+        else if (t.startsWith(tok)) total += 24;
+        else if (t.includes(tok)) total += 14;
+        else if (s.includes(tok)) total += 5;
+        else if (k.includes(tok)) total += 3;
+        else return 0;
+      }
+      return total + (entry.w || 0);
+    };
+    const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const mark = (text, tokens) => {
+      let out = esc(text);
+      tokens.forEach(tok => { if (tok.length > 1) out = out.replace(new RegExp('(' + tok.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig'), '<mark>$1</mark>'); });
+      return out;
+    };
+    const render = (q) => {
+      const tokens = norm(q).split(/\s+/).filter(Boolean);
+      list.innerHTML = ''; active = -1;
+      if (!index) return;
+      if (!tokens.length) {
+        results = index.filter(e => e.k === 'page').slice(0, 7);
+        hint.firstChild.textContent = '';
+      } else {
+        results = index.map(e => [score(e, tokens), e]).filter(([sc]) => sc > 0).sort((a, b) => b[0] - a[0]).slice(0, 9).map(([, e]) => e);
+      }
+      if (!results.length) { list.innerHTML = '<li class="search-empty">Nothing matches “' + esc(q) + '”. Try a product, a protocol, a certificate or a page name.</li>'; return; }
+      results.forEach((e, i) => {
+        const li = document.createElement('li'); li.setAttribute('role', 'option'); li.id = 'sr-' + i;
+        li.innerHTML = '<a href="' + root + e.u + '"><span class="sr-kind">' + esc(e.k) + '</span><span class="sr-main"><b>' + mark(e.t, tokens) + '</b>' + (e.s ? '<small>' + mark(e.s, tokens) + '</small>' : '') + '</span><span class="sr-go" aria-hidden="true">↵</span></a>';
+        list.appendChild(li);
+      });
+      setActive(0);
+    };
+    const setActive = (i) => {
+      const items = $$('li[role=option]', list); if (!items.length) return;
+      active = (i + items.length) % items.length;
+      items.forEach((li, n) => li.setAttribute('aria-selected', String(n === active)));
+      input.setAttribute('aria-activedescendant', items[active].id);
+      items[active].scrollIntoView({ block: 'nearest' });
+    };
+    const open = (q = '') => {
+      if (dlg.open) return;
+      dlg.showModal(); input.value = q; input.focus();
+      load().then(() => render(input.value));
+    };
+    btn.addEventListener('click', () => open());
+    input.addEventListener('input', () => render(input.value));
+    input.addEventListener('keydown', event => {
+      if (event.key === 'ArrowDown') { event.preventDefault(); setActive(active + 1); }
+      else if (event.key === 'ArrowUp') { event.preventDefault(); setActive(active - 1); }
+      else if (event.key === 'Escape') { event.preventDefault(); dlg.close(); }
+      else if (event.key === 'Enter') {
+        const a = $('li[aria-selected=true] a', list);
+        if (a) { event.preventDefault(); dlg.close(); window.location.href = a.href; }
+      }
+    });
+    list.addEventListener('click', event => { if (event.target.closest('a')) dlg.close(); });
+    dlg.addEventListener('click', event => { if (event.target === dlg) dlg.close(); });
+    document.addEventListener('keydown', event => {
+      const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '') || document.activeElement?.isContentEditable;
+      if ((event.key === 'k' || event.key === 'K') && (event.metaKey || event.ctrlKey)) { event.preventDefault(); dlg.open ? dlg.close() : open(); }
+      else if (event.key === '/' && !typing && !dlg.open) { event.preventDefault(); open(); }
+    });
+    const q = new URLSearchParams(location.search).get('q');
+    if (q) open(q);
+  }
+
+  // Heading anchors: hover an article heading to get a link straight to it.
+  $$('.article-body h2[id]').forEach(el => {
+    const a = document.createElement('a'); a.className = 'anchor'; a.href = '#' + el.id; a.setAttribute('aria-label', 'Link to this section'); a.textContent = '#';
+    el.appendChild(a);
+  });
   /* ------------------------------------------------------------------------
      7. HMI demo
      A small plant model with three displays (cooling, power, network) and

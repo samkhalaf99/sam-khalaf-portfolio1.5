@@ -61,6 +61,10 @@ to a site that is new to it.
      shows an old preview, run the address through
      https://www.linkedin.com/post-inspector/ once to refresh it.
 
+   - LinkedIn website slots (Contact info): Portfolio → samkhalaf.org,
+     Résumé (Other) → samkhalaf.org/resume.html, Certifications (Other) →
+     samkhalaf.org/credentials.html, Blog → samkhalaf.org/articles.html.
+
 2. YouTube (youtube.com/@samkhalaf7607)
    - Channel > Customization > Basic info > Links: add samkhalaf.org as the
      first link (it then shows on the channel banner).

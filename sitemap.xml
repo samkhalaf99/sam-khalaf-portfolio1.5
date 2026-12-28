@@ -27,6 +27,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/cert-ignition-gold.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/cert-ignition-core.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/cert-ignition-credential-83.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/cert-procore-admin-series.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/cert-procore-superintendent.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/cert-procore-pm-core-tools.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/cert-nachi-ax-plc-io.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/cert-nachi-fd-operation-programming.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/cert-osha-10-hour.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/project-ignition-scada-data-center-bms-ems.html</loc>

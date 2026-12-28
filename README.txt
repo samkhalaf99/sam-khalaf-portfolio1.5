@@ -1,4 +1,4 @@
-SAM KHALAF — PORTFOLIO (samkhalaf.org), version 13 (flat layout for GitHub)
+SAM KHALAF — PORTFOLIO (samkhalaf.org), version 14 (flat layout for GitHub)
 =================================================
 
 This folder is flat on purpose: every page is one file at the top level and
@@ -180,6 +180,15 @@ COMMON EDITS
                         paragraph and keeps the rest inside <details
                         class="quote-more">. The first card is featured
                         (wider, larger type); put the strongest quote first.
+- Site search:          Ctrl/Cmd+K or "/" opens a search over every page,
+                        home section, project, article, glossary term and
+                        certificate. The index is search.json, rebuilt by the
+                        build kit from the pages themselves; after a manual
+                        edit to a page the search still works, it just won't
+                        know the new text until the next build.
+- Arabic summary:       the About page ends with a short Arabic section
+                        (lang="ar", dir="rtl") and the Person schema carries
+                        the Arabic name; edit the text in about.html directly.
 - Recruiter panel:      <section class="quick"> on index.html, under the facts
                         strip: role, base, credentials, stack, and the four
                         buttons (résumé, certificates, vCard, email). Keep it
