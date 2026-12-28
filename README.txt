@@ -183,7 +183,13 @@ COMMON EDITS
                         appear in the visible page, the meta tags and the
                         JSON-LD blocks.
 - After an update:      change the date in sitemap.xml, the footer line, and
-                        "dateModified" in the JSON-LD blocks.
+                        "dateModified" in the JSON-LD blocks. If you change
+                        styles.css or script.js by hand, also change the
+                        ?v= tag where each page links them (any new value):
+                        GitHub Pages caches files for 10 minutes and a browser
+                        can otherwise show a new page with the old stylesheet.
+                        A hard refresh (Ctrl/Cmd + Shift + R) fixes a stale
+                        view on your own machine.
 - Colors and type:      section 2 of styles.css. The palette is ivory
                         (--bg), charcoal (--ink) and champagne gold
                         (--accent for rules and dots, --accent-ink for gold
