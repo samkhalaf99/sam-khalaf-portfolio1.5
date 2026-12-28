@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One timer script per subsystem: structuring a Gateway simulation in Ignition — Sam Khalaf</title>
+  <meta name="description" content="How Sam Khalaf structured the Ignition Gateway simulation behind a data center BMS/EMS prototype: seven timer scripts, one shared script library, batched tag writes, a domain-organized tag folder and per-group logging that makes failures visible.">
+  <meta name="author" content="Sam Khalaf">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://samkhalaf.org/articles/one-timer-script-per-subsystem-ignition-gateway-simulation/">
+  <link rel="me" href="https://www.linkedin.com/in/sam-khalaf-352b83169">
+  <link rel="me" href="https://www.youtube.com/@samkhalaf7607">
+  <meta name="geo.region" content="US-AZ">
+  <meta name="geo.placename" content="Litchfield Park, West Valley, Phoenix, Arizona">
+  <!-- Google Search Console verification tag and any analytics snippet go here, the same as on the home page. -->
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../../favicon.ico" sizes="48x48">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../assets/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="../../assets/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+  <script>document.documentElement.classList.replace('no-js','js');</script>
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/cormorant-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/cormorant-latin-wght-italic.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../script.js" defer></script>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Sam Khalaf">
+  <meta property="og:url" content="https://samkhalaf.org/articles/one-timer-script-per-subsystem-ignition-gateway-simulation/">
+  <meta property="og:title" content="One timer script per subsystem: structuring a Gateway simulation in Ignition — Sam Khalaf">
+  <meta property="og:description" content="How Sam Khalaf structured the Ignition Gateway simulation behind a data center BMS/EMS prototype: seven timer scripts, one shared script library, batched tag writes, a domain-organized tag folder and per-group logging that makes failures visible.">
+  <meta property="og:image" content="https://samkhalaf.org/assets/ignition-overview-full-1200.webp">
+  <meta property="og:image:alt" content="One timer script per subsystem: structuring a Gateway simulation in Ignition — Sam Khalaf">
+  <meta property="article:author" content="https://www.linkedin.com/in/sam-khalaf-352b83169">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="One timer script per subsystem: structuring a Gateway simulation in Ignition — Sam Khalaf">
+  <meta name="twitter:description" content="How Sam Khalaf structured the Ignition Gateway simulation behind a data center BMS/EMS prototype: seven timer scripts, one shared script library, batched tag writes, a domain-organized tag folder and per-group logging that makes failures visible.">
+  <meta name="twitter:image" content="https://samkhalaf.org/assets/ignition-overview-full-1200.webp">
+  <link rel="alternate" type="application/rss+xml" title="Articles by Sam Khalaf" href="https://samkhalaf.org/feed.xml">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://samkhalaf.org/articles/one-timer-script-per-subsystem-ignition-gateway-simulation/#article",
+      "headline": "One timer script per subsystem: structuring a Gateway simulation in Ignition",
+      "description": "How Sam Khalaf structured the Ignition Gateway simulation behind a data center BMS/EMS prototype: seven timer scripts, one shared script library, batched tag writes, a domain-organized tag folder and per-group logging that makes failures visible.",
+      "url": "https://samkhalaf.org/articles/one-timer-script-per-subsystem-ignition-gateway-simulation/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://samkhalaf.org/articles/one-timer-script-per-subsystem-ignition-gateway-simulation/"
+      },
+      "image": "https://samkhalaf.org/assets/ignition-overview-full-1200.webp",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "author": {
+        "@id": "https://samkhalaf.org/#person"
+      },
+      "publisher": {
+        "@id": "https://samkhalaf.org/#person"
+      },
+      "inLanguage": "en-US",
+      "keywords": "Ignition Gateway scripting, Ignition Perspective, Tag structure, Data center BMS/EMS, Python",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Ignition Gateway scripting"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ignition Perspective"
+        },
+        {
+          "@type": "Thing",
+          "name": "Tag structure"
+        },
+        {
+          "@type": "Thing",
+          "name": "Data center BMS/EMS"
+        },
+        {
+          "@type": "Thing",
+          "name": "Python"
+        }
+      ],
+      "wordCount": 643,
+      "isPartOf": {
+        "@id": "https://samkhalaf.org/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sam Khalaf",
+          "item": "https://samkhalaf.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://samkhalaf.org/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "One timer script per subsystem: structuring a Gateway simulation in Ignition"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://samkhalaf.org/#person",
+      "name": "Sam Khalaf",
+      "url": "https://samkhalaf.org/",
+      "jobTitle": "Controls & SCADA Engineer",
+      "image": "https://samkhalaf.org/assets/sam-khalaf-headshot-800.webp",
+      "sameAs": [
+        "https://www.linkedin.com/in/sam-khalaf-352b83169",
+        "https://www.youtube.com/@samkhalaf7607",
+        "https://www.instagram.com/samkhalaf99/"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Bosch Building Technologies North America"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Litchfield Park",
+        "addressRegion": "AZ",
+        "addressCountry": "US"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Sam Khalaf, home">
+        <img src="../../assets/sam-khalaf-headshot-96.webp" alt="" width="96" height="96" decoding="async">
+        <span>Sam Khalaf</span>
+      </a>
+      <button class="nav-toggle js-only" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+        <svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../../#about">About</a></li>
+          <li><a href="../../#experience">Experience</a></li>
+          <li><a href="../../#projects">Projects</a></li>
+          <li><a href="../../#demo">Demo</a></li>
+          <li><a href="../../#articles">Articles</a></li>
+          <li><a href="../../#credentials">Credentials</a></li>
+          <li><a href="../../#contact">Contact</a></li>
+          <li class="nav-cta"><a href="../../resume/">Résumé</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap">
+        <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li><a href="../../">Sam Khalaf</a></li><li><a href="../../articles/">Articles</a></li><li aria-current="page">One timer script per subsystem: structuring a Gateway simulation in Ignition</li></ol></nav>
+        <p class="eyebrow">Ignition · 5 min read</p>
+        <h1 id="page-title">One timer script per subsystem: structuring a Gateway simulation in <em>Ignition</em></h1>
+        <div class="page-meta">
+          <div><b>By</b><span>Sam Khalaf, Controls &amp; SCADA Engineer</span></div>
+          <div><b>Published</b><span><time datetime="2026-12-28">Dec 28, 2026</time></span></div>
+          <div><b>Related</b><span><a href="../../projects/ignition-scada-data-center-bms-ems/">the case study</a></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="article">
+      <div class="wrap article-grid">
+        <div class="article-body">
+<p class="lede">A SCADA prototype is only as convincing as the data behind it. For the <a href="../../projects/ignition-scada-data-center-bms-ems/">data center BMS/EMS prototype</a> I needed a few thousand tags to move in believable ways, with no field devices connected, and I needed to be able to prove afterwards that every part of the simulation had actually run. The structure that satisfied both needs was simple: one Gateway timer script per subsystem, all of them calling one shared script library.</p>
+
+<h2 id="why-not-one-big-script">Why not one big script?</h2>
+<p>The obvious design is a single timer script that walks every tag. It works until something stalls. If the airside group throws an exception halfway through, the electrical group never updates, and nothing in the Gateway log tells you which group failed. Splitting the work into seven scripts, named for what they update (SIM_01 through SIM_07, with SIM_07_SiteKPIs rolling up the site-level values), gives each group its own log line, its own update count and its own failure. A group that stops is visible on its own.</p>
+
+<h2 id="batch-the-writes">Batch the writes</h2>
+<p>Each script collects its tag paths and values into two lists and sends one write per pass rather than one write per tag. In the documented snapshot the seven groups log 2,680 tag updates per complete pass: 935 electrical, 621 central plant, 558 airside, 226 environmental, 200 support systems, 80 liquid cooling and 60 site KPIs. Written tag by tag that would be 2,680 calls into the tag system every five seconds; batched it is seven. The difference shows up as Gateway CPU headroom and as a log that is readable.</p>
+
+<h2 id="keep-the-library-out-of-the-timers">Keep the library out of the timers</h2>
+<p>The timer scripts are short. The functions that generate values, apply limits and build the write lists live in a project script library, so the same random-walk helper serves a chiller leaving-water temperature and a UPS battery percentage. When a behavior needs to change, it changes in one place. The timers only decide which group runs and when.</p>
+
+<h2 id="organize-tags-by-domain-not-by-screen">Organize tags by domain, not by screen</h2>
+<p>Everything sits under one DATACenter folder, split into thirteen domains: alarm metrics, BMS, EMS, electrical, environmental, fuel, KPI, life safety, mechanical, network, simulation, site and system. Screens are built on top of that structure with parameterized Perspective views and indirect bindings, so a view for a chiller works for any chiller by changing one path parameter. Organizing by domain also means that the day a real BACnet/IP device replaces a simulated one, the tag path the view binds to does not change.</p>
+
+<h2 id="say-what-the-numbers-are">Say what the numbers are</h2>
+<p>The 5,000 ms figure in the report is the configured timer delay, a fixed delay on a dedicated thread. It is not a measured execution time, and the report says so. The 2,680 figure is counted in tag updates for one pass, not tags per second. Numbers in a demonstration earn trust only when the reader can tell exactly what was counted and how.</p>
+
+<h2 id="verify-the-snapshot">Verify the snapshot</h2>
+<p>The verification record for the project is five rows: the seven scripts executing on each pass, the update counts logged, KPI values populated for every site, a status shown for every subsystem group, and zero active alarms with no fault injected. Each row points to its evidence, a Gateway log capture or an overview screenshot. One row is missing on purpose: a fault and its recovery have not been tested on this build, and the page says so rather than implying otherwise.</p>
+
+<h2 id="the-path-to-production">The path to production</h2>
+<p>A simulation like this is a training and design tool, not a deployment. The report lists what stands between the two: finalize the tag and UDT standards, add the alarm lifecycle (shelving, acknowledgement, pipelines), historize the critical points, integrate approved field data in place of the simulated groups, and harden the Gateway. Building the simulation around the same tag structure a production system would use is what makes that path short.</p>
+
+          <div class="article-nav"><span class="muted">More:</span><a href="../why-a-good-hmi-is-mostly-gray/">Why a good HMI is mostly gray</a><a href="../a-verification-table-for-every-project/">A verification table for every project</a></div>
+          <div class="author-box">
+            <img width="160" height="160" src="../../assets/sam-khalaf-headshot-160.webp" alt="Sam Khalaf" loading="lazy" decoding="async">
+            <div>
+              <b>Written by Sam Khalaf</b>
+              <p>Controls &amp; SCADA engineer at Bosch Building Technologies, Ignition Gold Certified, based in Litchfield Park in the West Valley of Phoenix, Arizona.</p>
+              <div class="links"><a href="../../about/">About Sam</a><a href="../../resume/">Résumé</a><a href="https://www.linkedin.com/in/sam-khalaf-352b83169" rel="me noopener" target="_blank">LinkedIn</a><a href="mailto:samkhalaf99@gmail.com">Email</a></div>
+              <div class="share"><span class="muted">Share:</span><a href="https://www.linkedin.com/sharing/share-offsite/?url=https://samkhalaf.org/articles/one-timer-script-per-subsystem-ignition-gateway-simulation/" rel="noopener" target="_blank">LinkedIn</a><a href="https://x.com/intent/post?url=https://samkhalaf.org/articles/one-timer-script-per-subsystem-ignition-gateway-simulation/&amp;text=One timer script per subsystem: structuring a Gateway simulation in Ignition" rel="noopener" target="_blank">X</a><button type="button" class="js-only" data-copy="url">Copy link</button></div>
+            </div>
+          </div>
+        </div>
+        <aside class="article-side">
+          <div class="card">
+            <p class="toc-h">In this article</p>
+            <nav class="toc" aria-label="In this article"><a href="#why-not-one-big-script">Why not one big script?</a><a href="#batch-the-writes">Batch the writes</a><a href="#keep-the-library-out-of-the-timers">Keep the library out of the timers</a><a href="#organize-tags-by-domain-not-by-screen">Organize tags by domain, not by screen</a><a href="#say-what-the-numbers-are">Say what the numbers are</a><a href="#verify-the-snapshot">Verify the snapshot</a><a href="#the-path-to-production">The path to production</a></nav>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-mark" aria-hidden="true" data-text="Sam Khalaf"></div>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <b>Sam Khalaf</b>
+          Controls &amp; SCADA engineer: Ignition SCADA/HMI, PLC programming and data center BMS/EMS. Litchfield Park, in the West Valley of Phoenix, Arizona.
+        </div>
+        <div>
+          <p class="footer-h">Pages</p>
+          <ul>
+            <li><a href="../../">Home</a></li>
+            <li><a href="../../about/">About Sam Khalaf</a></li>
+            <li><a href="../../resume/">Résumé</a></li>
+            <li><a href="../../credentials/">Credentials</a></li>
+            <li><a href="../../articles/">Articles</a></li>
+            <li><a href="../../glossary/">Glossary</a></li>
+            <li><a href="../../west-valley-phoenix/">West Valley, Arizona</a></li>
+            <li><a href="../../projects/">All projects</a></li>
+            <li><a href="../../projects/ignition-scada-data-center-bms-ems/">Ignition data center BMS/EMS</a></li>
+            <li><a href="../../projects/siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/">Siemens S7-1500 oil pan cell</a></li>
+            <li><a href="../../projects/industrial-networking-vlan-switching-labs/">VLAN &amp; switching labs</a></li>
+            <li><a href="../../projects/emc-testing-oscilloscope-vna-measurements/">EMC bench measurements</a></li>
+            <li><a href="../../projects/connected-plant-iiot-concept/">Connected plant concept</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-h">Sections</p>
+          <ul>
+            <li><a href="../../#about">About</a></li>
+            <li><a href="../../#experience">Experience</a></li>
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a href="../../#demo">Interactive demo</a></li>
+            <li><a href="../../#skills">Skills</a></li>
+            <li><a href="../../#credentials">Credentials</a></li>
+            <li><a href="../../#education">Education</a></li>
+            <li><a href="../../#recommendations">Recommendations</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-h">Contact</p>
+          <ul>
+            <li><a href="mailto:samkhalaf99@gmail.com">samkhalaf99@gmail.com</a></li>
+            <li><a href="tel:+15862243245">(586)&nbsp;224&#8209;3245</a></li>
+            <li><a href="https://www.linkedin.com/in/sam-khalaf-352b83169" rel="me noopener" target="_blank">LinkedIn</a></li>
+            <li><a href="https://www.youtube.com/@samkhalaf7607" rel="me noopener" target="_blank">YouTube</a></li>
+            <li><a href="https://www.instagram.com/samkhalaf99/" rel="me noopener" target="_blank">Instagram</a></li>
+            <li><a href="../../assets/docs/Sam_Khalaf_resume.pdf?v=20261228">Résumé PDF</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-inner">
+        <p class="footer-legal">© 2026 Sam Khalaf, Litchfield Park, Arizona. All rights reserved. Updated December 28, 2026.</p>
+        <a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0l-6 6m6-6l6 6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Image viewer -->
+  <div class="lightbox js-only" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <span class="lb-count" id="lb-count"></span>
+    <figure><img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt=""><figcaption id="lb-cap"></figcaption></figure>
+    <button type="button" class="lb-close" id="lb-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button type="button" class="lb-prev" id="lb-prev" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="lb-next" id="lb-next" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</body>
+</html>

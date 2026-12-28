@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why a good HMI is mostly gray — Sam Khalaf</title>
+  <meta name="description" content="High-performance HMI conventions explained by Sam Khalaf through his interactive data center demo: normal in gray, color only for alarms, three-way alarm coding, analog bars with a normal band, deadbands, stale-data marking and acknowledge behavior.">
+  <meta name="author" content="Sam Khalaf">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://samkhalaf.org/articles/why-a-good-hmi-is-mostly-gray/">
+  <link rel="me" href="https://www.linkedin.com/in/sam-khalaf-352b83169">
+  <link rel="me" href="https://www.youtube.com/@samkhalaf7607">
+  <meta name="geo.region" content="US-AZ">
+  <meta name="geo.placename" content="Litchfield Park, West Valley, Phoenix, Arizona">
+  <!-- Google Search Console verification tag and any analytics snippet go here, the same as on the home page. -->
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../../favicon.ico" sizes="48x48">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../assets/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="../../assets/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+  <script>document.documentElement.classList.replace('no-js','js');</script>
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/cormorant-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/cormorant-latin-wght-italic.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../script.js" defer></script>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Sam Khalaf">
+  <meta property="og:url" content="https://samkhalaf.org/articles/why-a-good-hmi-is-mostly-gray/">
+  <meta property="og:title" content="Why a good HMI is mostly gray — Sam Khalaf">
+  <meta property="og:description" content="High-performance HMI conventions explained by Sam Khalaf through his interactive data center demo: normal in gray, color only for alarms, three-way alarm coding, analog bars with a normal band, deadbands, stale-data marking and acknowledge behavior.">
+  <meta property="og:image" content="https://samkhalaf.org/assets/cell-dashboard-1600.webp">
+  <meta property="og:image:alt" content="Why a good HMI is mostly gray — Sam Khalaf">
+  <meta property="article:author" content="https://www.linkedin.com/in/sam-khalaf-352b83169">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Why a good HMI is mostly gray — Sam Khalaf">
+  <meta name="twitter:description" content="High-performance HMI conventions explained by Sam Khalaf through his interactive data center demo: normal in gray, color only for alarms, three-way alarm coding, analog bars with a normal band, deadbands, stale-data marking and acknowledge behavior.">
+  <meta name="twitter:image" content="https://samkhalaf.org/assets/cell-dashboard-1600.webp">
+  <link rel="alternate" type="application/rss+xml" title="Articles by Sam Khalaf" href="https://samkhalaf.org/feed.xml">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://samkhalaf.org/articles/why-a-good-hmi-is-mostly-gray/#article",
+      "headline": "Why a good HMI is mostly gray",
+      "description": "High-performance HMI conventions explained by Sam Khalaf through his interactive data center demo: normal in gray, color only for alarms, three-way alarm coding, analog bars with a normal band, deadbands, stale-data marking and acknowledge behavior.",
+      "url": "https://samkhalaf.org/articles/why-a-good-hmi-is-mostly-gray/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://samkhalaf.org/articles/why-a-good-hmi-is-mostly-gray/"
+      },
+      "image": "https://samkhalaf.org/assets/cell-dashboard-1600.webp",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "author": {
+        "@id": "https://samkhalaf.org/#person"
+      },
+      "publisher": {
+        "@id": "https://samkhalaf.org/#person"
+      },
+      "inLanguage": "en-US",
+      "keywords": "High-performance HMI, ISA-101, Alarm management, SCADA, Situational awareness",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "High-performance HMI"
+        },
+        {
+          "@type": "Thing",
+          "name": "ISA-101"
+        },
+        {
+          "@type": "Thing",
+          "name": "Alarm management"
+        },
+        {
+          "@type": "Thing",
+          "name": "SCADA"
+        },
+        {
+          "@type": "Thing",
+          "name": "Situational awareness"
+        }
+      ],
+      "wordCount": 763,
+      "isPartOf": {
+        "@id": "https://samkhalaf.org/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sam Khalaf",
+          "item": "https://samkhalaf.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://samkhalaf.org/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Why a good HMI is mostly gray"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://samkhalaf.org/#person",
+      "name": "Sam Khalaf",
+      "url": "https://samkhalaf.org/",
+      "jobTitle": "Controls & SCADA Engineer",
+      "image": "https://samkhalaf.org/assets/sam-khalaf-headshot-800.webp",
+      "sameAs": [
+        "https://www.linkedin.com/in/sam-khalaf-352b83169",
+        "https://www.youtube.com/@samkhalaf7607",
+        "https://www.instagram.com/samkhalaf99/"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Bosch Building Technologies North America"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Litchfield Park",
+        "addressRegion": "AZ",
+        "addressCountry": "US"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Sam Khalaf, home">
+        <img src="../../assets/sam-khalaf-headshot-96.webp" alt="" width="96" height="96" decoding="async">
+        <span>Sam Khalaf</span>
+      </a>
+      <button class="nav-toggle js-only" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+        <svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../../#about">About</a></li>
+          <li><a href="../../#experience">Experience</a></li>
+          <li><a href="../../#projects">Projects</a></li>
+          <li><a href="../../#demo">Demo</a></li>
+          <li><a href="../../#articles">Articles</a></li>
+          <li><a href="../../#credentials">Credentials</a></li>
+          <li><a href="../../#contact">Contact</a></li>
+          <li class="nav-cta"><a href="../../resume/">Résumé</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap">
+        <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li><a href="../../">Sam Khalaf</a></li><li><a href="../../articles/">Articles</a></li><li aria-current="page">Why a good HMI is mostly gray</li></ol></nav>
+        <p class="eyebrow">HMI design · 5 min read</p>
+        <h1 id="page-title">Why a good HMI is <em>mostly gray</em></h1>
+        <div class="page-meta">
+          <div><b>By</b><span>Sam Khalaf, Controls &amp; SCADA Engineer</span></div>
+          <div><b>Published</b><span><time datetime="2026-12-28">Dec 28, 2026</time></span></div>
+          <div><b>Related</b><span><a href="../../#demo">the interactive demo</a></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="article">
+      <div class="wrap article-grid">
+        <div class="article-body">
+<p class="lede">Open the <a href="../../#demo">interactive demo</a> on my home page and the first thing you notice is what it does not do: nothing is green, nothing spins, nothing is animated while the plant is healthy. That is deliberate. On a display an operator will stare at for twelve hours, color has to mean one thing only: something needs you.</p>
+
+<h2 id="normal-is-gray">Normal is gray</h2>
+<p>Traditional HMIs paint running pumps green, stopped pumps red and pipes in the color of the fluid they carry. It looks lively, and it buries the one alarm that matters under forty objects competing for attention. The high-performance approach (the one the ISA-101 standard and the "situational awareness" school of HMI design describe) inverts the rule. Equipment in its normal state is drawn in grays. A running pump is a filled dark shape, a stopped one is an outline, and that contrast is enough to read the plant at a glance. Saturated color appears only when a value is abnormal, so when red or yellow shows up on the screen, the operator's eye goes straight to it.</p>
+
+<h2 id="code-every-alarm-three-ways">Code every alarm three ways</h2>
+<p>About eight percent of men cannot reliably tell red from green, and every operator loses color discrimination in peripheral vision. So a priority-1 alarm in the demo is red, and it is also a square, and it also carries the numeral 1. Priority 2 is a yellow triangle with a 2; priority 3 is an orange inverted triangle with a 3. Any one of those cues is enough to identify the priority. The same symbols appear in the alarm banner, on the equipment that raised the alarm and on the process-value bar, so the operator never has to translate between displays.</p>
+
+<h2 id="put-analog-values-on-a-bar-with-a-normal-band">Put analog values on a bar with a normal band</h2>
+<p>A number on its own ("44.0 °F") forces the operator to remember whether that is good. A number sitting on a short horizontal bar, with the normal range shaded and the alarm limits marked, answers the question before it is asked. When the chilled-water supply temperature drifts toward its high limit in the demo, the pointer visibly leaves the band well before the alarm fires. That early warning is the whole point of trending the value at all.</p>
+
+<h2 id="flash-until-acknowledged-then-stop">Flash until acknowledged, then stop</h2>
+<p>An alarm that has not been acknowledged flashes; an acknowledged one holds steady; a cleared one stays in the list, grayed, until it is acknowledged too. Each state is distinguishable, and the flashing stops the moment the operator confirms they have seen it, because a screen that keeps flashing teaches people to ignore flashing. The acknowledge button is the only control on the alarm banner, and it is disabled when there is nothing to acknowledge.</p>
+
+<h2 id="a-deadband-so-the-alarm-cannot-chatter">A deadband so the alarm cannot chatter</h2>
+<p>The supply-temperature alarm in the demo raises at 46.0 °F and clears at 45.5 °F. Without that half-degree gap, a value hovering around the limit would raise and clear the alarm several times a minute and fill the log with noise. The gap is small enough not to delay the alarm and large enough that a single alarm means a single event.</p>
+
+<h2 id="stale-is-not-the-same-as-steady">Stale is not the same as steady</h2>
+<p>When the demo's communications scenario cuts the chiller-plant PLC off from the SCADA gateway, the temperature readings do not go blank and they do not freeze quietly. They are marked stale: the value stays visible (the last good reading is still useful), but the number turns gray, the trend line turns dashed, and a purple "no data" flag appears on the equipment. A value that stopped updating and looks live is the most dangerous thing a display can show.</p>
+
+<h2 id="pipes-and-wires-carry-state">Pipes and wires carry state</h2>
+<p>A pipe is drawn dark only while it carries flow; a wire only while it carries power. In the utility-loss scenario, the feeder from the utility goes light and dashed, the transfer switch swings to the generator side and the bus stays dark because the generator is now feeding it. The drawing tells the story without a single word of text changing.</p>
+
+<h2 id="why-this-matters-beyond-a-demo">Why this matters beyond a demo</h2>
+<p>These conventions came from control rooms where a missed alarm has consequences. They apply directly to the data center BMS/EMS screens I build in Ignition Perspective: one health status per subsystem group on the overview, gray while healthy, and navigation that takes the operator from the site card to the equipment in two clicks. The demo on my site is a browser simulation written for the page, not Ignition, but the design rules are the same ones I apply when the tags are real.</p>
+
+          <div class="article-nav"><span class="muted">More:</span><a href="../four-switched-topologies-one-vlan-packet-tracer-labs/">Four switched topologies, one VLAN: what the Packet Tracer labs showed</a><a href="../one-timer-script-per-subsystem-ignition-gateway-simulation/">One timer script per subsystem: structuring a Gateway simulation in Ignition</a></div>
+          <div class="author-box">
+            <img width="160" height="160" src="../../assets/sam-khalaf-headshot-160.webp" alt="Sam Khalaf" loading="lazy" decoding="async">
+            <div>
+              <b>Written by Sam Khalaf</b>
+              <p>Controls &amp; SCADA engineer at Bosch Building Technologies, Ignition Gold Certified, based in Litchfield Park in the West Valley of Phoenix, Arizona.</p>
+              <div class="links"><a href="../../about/">About Sam</a><a href="../../resume/">Résumé</a><a href="https://www.linkedin.com/in/sam-khalaf-352b83169" rel="me noopener" target="_blank">LinkedIn</a><a href="mailto:samkhalaf99@gmail.com">Email</a></div>
+              <div class="share"><span class="muted">Share:</span><a href="https://www.linkedin.com/sharing/share-offsite/?url=https://samkhalaf.org/articles/why-a-good-hmi-is-mostly-gray/" rel="noopener" target="_blank">LinkedIn</a><a href="https://x.com/intent/post?url=https://samkhalaf.org/articles/why-a-good-hmi-is-mostly-gray/&amp;text=Why a good HMI is mostly gray" rel="noopener" target="_blank">X</a><button type="button" class="js-only" data-copy="url">Copy link</button></div>
+            </div>
+          </div>
+        </div>
+        <aside class="article-side">
+          <div class="card">
+            <p class="toc-h">In this article</p>
+            <nav class="toc" aria-label="In this article"><a href="#normal-is-gray">Normal is gray</a><a href="#code-every-alarm-three-ways">Code every alarm three ways</a><a href="#put-analog-values-on-a-bar-with-a-normal-band">Put analog values on a bar with a normal band</a><a href="#flash-until-acknowledged-then-stop">Flash until acknowledged, then stop</a><a href="#a-deadband-so-the-alarm-cannot-chatter">A deadband so the alarm cannot chatter</a><a href="#stale-is-not-the-same-as-steady">Stale is not the same as steady</a><a href="#pipes-and-wires-carry-state">Pipes and wires carry state</a><a href="#why-this-matters-beyond-a-demo">Why this matters beyond a demo</a></nav>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-mark" aria-hidden="true" data-text="Sam Khalaf"></div>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <b>Sam Khalaf</b>
+          Controls &amp; SCADA engineer: Ignition SCADA/HMI, PLC programming and data center BMS/EMS. Litchfield Park, in the West Valley of Phoenix, Arizona.
+        </div>
+        <div>
+          <p class="footer-h">Pages</p>
+          <ul>
+            <li><a href="../../">Home</a></li>
+            <li><a href="../../about/">About Sam Khalaf</a></li>
+            <li><a href="../../resume/">Résumé</a></li>
+            <li><a href="../../credentials/">Credentials</a></li>
+            <li><a href="../../articles/">Articles</a></li>
+            <li><a href="../../glossary/">Glossary</a></li>
+            <li><a href="../../west-valley-phoenix/">West Valley, Arizona</a></li>
+            <li><a href="../../projects/">All projects</a></li>
+            <li><a href="../../projects/ignition-scada-data-center-bms-ems/">Ignition data center BMS/EMS</a></li>
+            <li><a href="../../projects/siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/">Siemens S7-1500 oil pan cell</a></li>
+            <li><a href="../../projects/industrial-networking-vlan-switching-labs/">VLAN &amp; switching labs</a></li>
+            <li><a href="../../projects/emc-testing-oscilloscope-vna-measurements/">EMC bench measurements</a></li>
+            <li><a href="../../projects/connected-plant-iiot-concept/">Connected plant concept</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-h">Sections</p>
+          <ul>
+            <li><a href="../../#about">About</a></li>
+            <li><a href="../../#experience">Experience</a></li>
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a href="../../#demo">Interactive demo</a></li>
+            <li><a href="../../#skills">Skills</a></li>
+            <li><a href="../../#credentials">Credentials</a></li>
+            <li><a href="../../#education">Education</a></li>
+            <li><a href="../../#recommendations">Recommendations</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-h">Contact</p>
+          <ul>
+            <li><a href="mailto:samkhalaf99@gmail.com">samkhalaf99@gmail.com</a></li>
+            <li><a href="tel:+15862243245">(586)&nbsp;224&#8209;3245</a></li>
+            <li><a href="https://www.linkedin.com/in/sam-khalaf-352b83169" rel="me noopener" target="_blank">LinkedIn</a></li>
+            <li><a href="https://www.youtube.com/@samkhalaf7607" rel="me noopener" target="_blank">YouTube</a></li>
+            <li><a href="https://www.instagram.com/samkhalaf99/" rel="me noopener" target="_blank">Instagram</a></li>
+            <li><a href="../../assets/docs/Sam_Khalaf_resume.pdf?v=20261228">Résumé PDF</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-inner">
+        <p class="footer-legal">© 2026 Sam Khalaf, Litchfield Park, Arizona. All rights reserved. Updated December 28, 2026.</p>
+        <a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0l-6 6m6-6l6 6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Image viewer -->
+  <div class="lightbox js-only" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <span class="lb-count" id="lb-count"></span>
+    <figure><img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt=""><figcaption id="lb-cap"></figcaption></figure>
+    <button type="button" class="lb-close" id="lb-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button type="button" class="lb-prev" id="lb-prev" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="lb-next" id="lb-next" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</body>
+</html>

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ignition SCADA for Data Center BMS/EMS — Case Study by Sam Khalaf</title>
+  <meta name="description" content="Case study by Sam Khalaf: an Ignition Perspective data center BMS/EMS prototype with a multi-site overview, a domain-structured tag model and seven Gateway timer scripts logging 2,680 tag updates per pass. Simulated data, with a verification record.">
+  <meta name="author" content="Sam Khalaf">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/">
+  <link rel="me" href="https://www.linkedin.com/in/sam-khalaf-352b83169">
+  <link rel="me" href="https://www.youtube.com/@samkhalaf7607">
+  <meta name="geo.region" content="US-AZ">
+  <meta name="geo.placename" content="Litchfield Park, West Valley, Phoenix, Arizona">
+  <!-- Google Search Console verification tag and any analytics snippet go here, the same as on the home page. -->
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../../favicon.ico" sizes="48x48">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../assets/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="../../assets/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+  <script>document.documentElement.classList.replace('no-js','js');</script>
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/cormorant-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/cormorant-latin-wght-italic.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../script.js" defer></script>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Sam Khalaf">
+  <meta property="og:url" content="https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/">
+  <meta property="og:title" content="Ignition SCADA for Data Center BMS/EMS — Case Study by Sam Khalaf">
+  <meta property="og:description" content="Case study by Sam Khalaf: an Ignition Perspective data center BMS/EMS prototype with a multi-site overview, a domain-structured tag model and seven Gateway timer scripts logging 2,680 tag updates per pass. Simulated data, with a verification record.">
+  <meta property="og:image" content="https://samkhalaf.org/assets/ignition-overview-full-1200.webp">
+  <meta property="og:image:alt" content="Ignition SCADA for Data Center BMS/EMS — Case Study by Sam Khalaf">
+  <meta property="article:author" content="https://www.linkedin.com/in/sam-khalaf-352b83169">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ignition SCADA for Data Center BMS/EMS — Case Study by Sam Khalaf">
+  <meta name="twitter:description" content="Case study by Sam Khalaf: an Ignition Perspective data center BMS/EMS prototype with a multi-site overview, a domain-structured tag model and seven Gateway timer scripts logging 2,680 tag updates per pass. Simulated data, with a verification record.">
+  <meta name="twitter:image" content="https://samkhalaf.org/assets/ignition-overview-full-1200.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/#webpage",
+      "url": "https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/",
+      "name": "Ignition SCADA for Data Center BMS/EMS — Case Study by Sam Khalaf",
+      "description": "Case study by Sam Khalaf: an Ignition Perspective data center BMS/EMS prototype with a multi-site overview, a domain-structured tag model and seven Gateway timer scripts logging 2,680 tag updates per pass. Simulated data, with a verification record.",
+      "isPartOf": {
+        "@id": "https://samkhalaf.org/#website"
+      },
+      "about": {
+        "@id": "https://samkhalaf.org/#person"
+      },
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-28T09:00:00-07:00",
+      "primaryImageOfPage": "https://samkhalaf.org/assets/ignition-overview-full-1200.webp",
+      "breadcrumb": {
+        "@id": "https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sam Khalaf",
+          "item": "https://samkhalaf.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://samkhalaf.org/#projects"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ignition Perspective data center BMS/EMS"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://samkhalaf.org/#project-ignition",
+      "headline": "Ignition Perspective data center BMS/EMS",
+      "description": "Case study by Sam Khalaf: an Ignition Perspective data center BMS/EMS prototype with a multi-site overview, a domain-structured tag model and seven Gateway timer scripts logging 2,680 tag updates per pass. Simulated data, with a verification record.",
+      "url": "https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/",
+      "mainEntityOfPage": {
+        "@id": "https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/#webpage"
+      },
+      "author": {
+        "@id": "https://samkhalaf.org/#person"
+      },
+      "creator": {
+        "@id": "https://samkhalaf.org/#person"
+      },
+      "publisher": {
+        "@id": "https://samkhalaf.org/#person"
+      },
+      "image": "https://samkhalaf.org/assets/ignition-overview-full-1200.webp",
+      "inLanguage": "en-US",
+      "datePublished": "2026-11-14",
+      "dateModified": "2026-12-28",
+      "keywords": "Ignition Perspective, Data center BMS/EMS, SCADA simulation, Gateway timer scripts",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Ignition Perspective"
+        },
+        {
+          "@type": "Thing",
+          "name": "Data center BMS/EMS"
+        },
+        {
+          "@type": "Thing",
+          "name": "SCADA simulation"
+        },
+        {
+          "@type": "Thing",
+          "name": "Gateway timer scripts"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://samkhalaf.org/#person",
+      "name": "Sam Khalaf",
+      "url": "https://samkhalaf.org/",
+      "jobTitle": "Controls & SCADA Engineer",
+      "sameAs": [
+        "https://www.linkedin.com/in/sam-khalaf-352b83169",
+        "https://www.youtube.com/@samkhalaf7607",
+        "https://www.instagram.com/samkhalaf99/"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Bosch Building Technologies North America"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Litchfield Park",
+        "addressRegion": "AZ",
+        "addressCountry": "US"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Sam Khalaf, home">
+        <img src="../../assets/sam-khalaf-headshot-96.webp" alt="" width="96" height="96" decoding="async">
+        <span>Sam Khalaf</span>
+      </a>
+      <button class="nav-toggle js-only" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+        <svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../../#about">About</a></li>
+          <li><a href="../../#experience">Experience</a></li>
+          <li><a href="../../#projects">Projects</a></li>
+          <li><a href="../../#demo">Demo</a></li>
+          <li><a href="../../#articles">Articles</a></li>
+          <li><a href="../../#credentials">Credentials</a></li>
+          <li><a href="../../#contact">Contact</a></li>
+          <li class="nav-cta"><a href="../../resume/">Résumé</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap">
+        <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li><a href="../../">Sam Khalaf</a></li><li><a href="../../#projects">Projects</a></li><li aria-current="page">Ignition data center BMS/EMS</li></ol></nav>
+        <p class="eyebrow">Case study 01 — Ignition Perspective · SCADA prototype · simulated data</p>
+        <h1 id="page-title">Ignition Perspective data center <em>BMS/EMS</em></h1>
+        <p class="lede">A multi-site data center operator needs one screen that shows which site needs attention, and in which subsystem. This prototype answers that with a Perspective overview, a tag model organized by domain and a Gateway simulation that feeds it.</p>
+        <div class="page-meta">
+          <div><b>Engineer</b><span>Sam Khalaf</span></div>
+          <div><b>Tools</b><span>Ignition Perspective, Gateway scripting (Python), UDTs, SQL</span></div>
+          <div><b>Status</b><span>Prototype, simulated data</span></div>
+          <div><b>Year</b><span>2026</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case">
+      <div class="wrap">
+
+          <article class="project" id="project-ignition">
+            <div class="project-media">
+              <figure>
+                <a class="shot frame" href="../../assets/ignition-overview-full-2016.webp" data-zoom="ignition" data-caption="Ignition Perspective overview: three sites with PUE, facility, IT and cooling load, active alarms and subsystem status. Simulated data.">
+                  <img width="1200" height="552" src="../../assets/ignition-overview-full-1200.webp" alt="The Ignition Perspective overview: a header with system status and navigation, and three site cards, each with PUE, facility load, IT load, cooling load, active alarms and a row of subsystem statuses." loading="lazy" decoding="async">
+                  <span class="frame-title">Ignition Perspective · Overview</span><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>View full size</span>
+                </a>
+                <figcaption>The Perspective overview: site KPIs against a PUE target of 1.40, one health status per subsystem group, and navigation to the HVAC, electrical and analytics views. All values are simulated.</figcaption>
+              </figure>
+              <div class="thumbs" aria-label="More screenshots">
+                <a href="../../assets/ignition-gateway-logs-2048.webp" data-zoom="ignition" data-caption="Gateway logs: all seven simulation script groups executing and logging their update counts."><img width="2048" height="940" src="../../assets/ignition-gateway-logs-2048.webp" alt="" loading="lazy" decoding="async">Gateway logs</a>
+                <a href="../../assets/ignition-timer-scripts-728.webp" data-zoom="ignition" data-caption="Seven Gateway timer scripts, one per subsystem group."><img width="728" height="707" src="../../assets/ignition-timer-scripts-728.webp" alt="" loading="lazy" decoding="async">Timer scripts</a>
+                <a href="../../assets/ignition-script-library-778.webp" data-zoom="ignition" data-caption="The shared script library behind the simulation."><img width="778" height="454" src="../../assets/ignition-script-library-778.webp" alt="" loading="lazy" decoding="async">Script library</a>
+                <a href="../../assets/ignition-tag-browser-618.webp" data-zoom="ignition" data-caption="The tag browser: one DATACenter folder split by domain."><img width="618" height="782" src="../../assets/ignition-tag-browser-618.webp" alt="" loading="lazy" decoding="async">Tag browser</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-kind">Ignition Perspective · SCADA prototype · simulated data</p>
+              <h3>Ignition Perspective data center BMS/EMS</h3>
+              <p class="project-intro">A multi-site data center operator needs one screen that shows which site needs attention, and in which subsystem. This prototype answers that with a Perspective overview, a tag model organized by domain and a Gateway simulation that feeds it.</p>
+              <dl class="pbw">
+                <div><dt>Problem</dt><dd>One screen for three sites: where is the problem, and in which subsystem?</dd></div>
+                <div><dt>What I built</dt><dd>Perspective views for a multi-site overview, a domain-structured tag model and seven Gateway timer scripts sharing one script library.</dd></div>
+                <div><dt>What I verified</dt><dd>One documented snapshot: all seven script groups executing and logging, KPIs populated, status indicators visible and no errors in the Gateway log.</dd></div>
+              </dl>
+              <ul class="highlights" aria-label="Key numbers"><li><b>2,680</b><span>tag updates logged per complete pass</span></li><li><b>7</b><span>Gateway timer scripts, one per subsystem</span></li><li><b>3</b><span>sites on one overview, 60 KPI tags</span></li></ul>
+              <div class="docs">
+                <a href="../../assets/docs/ignition-bms-ems-demonstration-report.pdf"><img width="300" height="424" src="../../assets/doc-ignition-report-cover.webp" alt="" loading="lazy" decoding="async"><span><b>Engineering demonstration report</b><span>PDF · 3 pages · 1.2 MB</span></span></a>
+              </div>
+              <details class="disclosure verify">
+                <summary>Verification record</summary>
+                <div class="table-scroll">
+                  <table>
+                    <caption class="visually-hidden">Ignition data center SCADA demonstration verification results</caption>
+                    <thead><tr><th scope="col">Test condition</th><th scope="col">Expected</th><th scope="col">Observed</th><th scope="col">Evidence</th></tr></thead>
+                    <tbody>
+                      <tr><td>Gateway running the seven simulation timer scripts</td><td>Every group executes on each pass</td><td><span class="pass">Pass</span>All seven groups executing</td><td><a href="../../assets/ignition-gateway-logs-2048.webp" data-zoom="ignition-v">Gateway log</a></td></tr>
+                      <tr><td>One complete refresh</td><td>Each group logs the number of tags it updated</td><td><span class="pass">Pass</span>2,680 updates logged across the seven groups</td><td><a href="../../assets/ignition-gateway-logs-2048.webp" data-zoom="ignition-v">Gateway log</a></td></tr>
+                      <tr><td>Overview open in a Perspective session</td><td>KPI values populated for every site</td><td><span class="pass">Pass</span>PUE 1.17 to 1.19; facility load 48.2 to 51.3 MW</td><td><a href="../../assets/ignition-overview-full-2016.webp" data-zoom="ignition-v">Overview screenshot</a></td></tr>
+                      <tr><td>Same session</td><td>A status shown for each subsystem group</td><td><span class="pass">Pass</span>All six shown as Normal on every site</td><td><a href="../../assets/ignition-overview-full-2016.webp" data-zoom="ignition-v">Overview screenshot</a></td></tr>
+                      <tr><td>No fault injected</td><td>No critical alarms</td><td><span class="pass">Pass</span>0 active</td><td><a href="../../assets/docs/ignition-bms-ems-demonstration-report.pdf">Report, page 3</a></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="verify-note">One captured snapshot. A fault and its recovery have not been tested on this build.</p>
+              </details>
+              <details class="disclosure">
+                <summary>How the Gateway simulation is organized</summary>
+                <div>
+                  <h4>Design decision</h4>
+                  <p>One timer script per subsystem instead of a single simulation script. Each group then appears by name in the Gateway log with its own update count, so a group that stalls or fails is visible on its own. Tag writes are collected and sent as one batch per pass, not tag by tag.</p>
+                  <h4>Tag structure and rollups</h4>
+                  <p>Tags sit under one DATACenter folder, split by domain: alarm metrics, BMS, EMS, electrical, environmental, fuel, KPI, life safety, mechanical, network, simulation, site and system. A seventh script, SIM_07_SiteKPIs, updates the 60 site-overview tags that the cards display.</p>
+                  <h4>The numbers in context</h4>
+                  <p>2,680 is the total the seven groups log for one complete pass, counted in tag updates: 935 electrical, 621 central plant, 558 airside, 226 environmental, 200 support systems, 80 liquid cooling and 60 site KPIs. The 5,000 ms timer delay is a fixed delay on a dedicated thread, not a measured execution time.</p>
+                  <h4>Limits and next steps</h4>
+                  <p>Everything is simulated; no field device is connected. The report sets out the path to production: finalize tag and UDT standards, add the alarm lifecycle, historize critical points, integrate approved field data and harden the deployment.</p>
+                </div>
+              </details>
+            </div>
+          </article>
+
+        <div class="flow-wrap">
+          <h2>How the simulation feeds the screen</h2>
+          <p>Seven Gateway timer scripts write batches of tags through one shared library; the Perspective overview reads the rollups.</p>
+          <div class="flow"><div class="flow-step"><small>Gateway</small><b>7 timer scripts</b><span>SIM_01 to SIM_07, one per subsystem, fixed 5,000 ms delay on a dedicated thread</span></div><div class="flow-arrow" aria-hidden="true">→</div><div class="flow-step"><small>Shared</small><b>Script library</b><span>One batch write per pass, not tag by tag; each group logs its own count</span></div><div class="flow-arrow" aria-hidden="true">→</div><div class="flow-step is-key"><small>Tags</small><b>DATACenter folder</b><span>13 domains: alarm metrics, BMS, EMS, electrical, environmental, fuel, KPI, life safety, mechanical, network, simulation, site, system</span></div><div class="flow-arrow" aria-hidden="true">→</div><div class="flow-step"><small>Rollup</small><b>60 site KPI tags</b><span>SIM_07_SiteKPIs updates the values the site cards display</span></div><div class="flow-arrow" aria-hidden="true">→</div><div class="flow-step is-key"><small>Perspective</small><b>Overview view</b><span>3 site cards: PUE, loads, active alarms, one status per subsystem group</span></div></div>
+          <div class="flow-note"><span><b>2,680</b> updates per pass</span><span><b>935</b> electrical</span><span><b>621</b> central plant</span><span><b>558</b> airside</span><span><b>226</b> environmental</span><span><b>200</b> support</span><span><b>80</b> liquid cooling</span><span><b>60</b> site KPIs</span></div>
+        </div>
+        <div class="author-box">
+          <img width="160" height="160" src="../../assets/sam-khalaf-headshot-160.webp" alt="Sam Khalaf" loading="lazy" decoding="async">
+          <div>
+            <b>Written by Sam Khalaf</b>
+            <p>Controls &amp; SCADA engineer at Bosch Building Technologies, Ignition Gold Certified, based in Litchfield Park in the West Valley of Phoenix, Arizona. <time datetime="2026-11-14">Published Nov 14, 2026</time> · <time datetime="2026-12-28">Updated Dec 28, 2026</time></p>
+            <div class="links"><a href="../../">About Sam</a><a href="../../resume/">Résumé</a><a href="https://www.linkedin.com/in/sam-khalaf-352b83169" rel="me noopener" target="_blank">LinkedIn</a><a href="mailto:samkhalaf99@gmail.com">Email</a></div>
+            <div class="share"><span class="muted">Share:</span><a href="https://www.linkedin.com/sharing/share-offsite/?url=https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/" rel="noopener" target="_blank">LinkedIn</a><a href="https://x.com/intent/post?url=https://samkhalaf.org/projects/ignition-scada-data-center-bms-ems/&amp;text=Ignition SCADA for Data Center BMS/EMS — Case Study by Sam Khalaf" rel="noopener" target="_blank">X</a><button type="button" class="js-only" data-copy="url">Copy link</button></div>
+          </div>
+        </div>
+        <p class="small" style="margin-top:1.5rem"><span class="muted">Related article:</span> <a class="link-arrow" href="../../articles/one-timer-script-per-subsystem-ignition-gateway-simulation/">One timer script per subsystem: structuring a Gateway simulation in Ignition</a></p>
+        <nav class="pager" aria-label="Previous and next project">
+          <a href="../connected-plant-iiot-concept/"><span>Previous</span><b>Connected plant concept</b></a>
+          <a href="../siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/"><span>Next</span><b>Siemens S7-1500 oil pan cell</b></a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="more-projects section-tint" aria-labelledby="more-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow">More work</p>
+          <h2 id="more-title">Other projects by <em>Sam Khalaf</em></h2>
+        </header>
+        <div class="more-grid"><a href="../siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/"><img width="800" height="460" src="../../assets/cell-tia-main-800.webp" alt="" loading="lazy" decoding="async"><span><b>02 · Siemens S7-1500 oil pan cell</b><span>Siemens TIA Portal · S7-1500 · PLCSIM</span></span><span class="arrow">→</span></a><a href="../industrial-networking-vlan-switching-labs/"><img width="927" height="607" src="../../assets/net-ring-927.webp" alt="" loading="lazy" decoding="async"><span><b>03 · VLAN &amp; switching labs</b><span>Cisco Packet Tracer · Catalyst 2960</span></span><span class="arrow">→</span></a><a href="../emc-testing-oscilloscope-vna-measurements/"><img width="800" height="600" src="../../assets/emc-scope-800.webp" alt="" loading="lazy" decoding="async"><span><b>04 · EMC bench measurements</b><span>Side project · EMC test bench</span></span><span class="arrow">→</span></a><a href="../connected-plant-iiot-concept/"><img width="800" height="450" src="../../assets/iiot-three-steps-800.webp" alt="" loading="lazy" decoding="async"><span><b>05 · Connected plant concept</b><span>Independent concept · Industry 4.0</span></span><span class="arrow">→</span></a></div>
+        <div class="project-cta"><a class="btn" href="../../#contact">Discuss a SCADA or controls project</a><a class="btn btn-ghost" href="../../resume/">View the résumé</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-mark" aria-hidden="true" data-text="Sam Khalaf"></div>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <b>Sam Khalaf</b>
+          Controls &amp; SCADA engineer: Ignition SCADA/HMI, PLC programming and data center BMS/EMS. Litchfield Park, in the West Valley of Phoenix, Arizona.
+        </div>
+        <div>
+          <p class="footer-h">Pages</p>
+          <ul>
+            <li><a href="../../">Home</a></li>
+            <li><a href="../../about/">About Sam Khalaf</a></li>
+            <li><a href="../../resume/">Résumé</a></li>
+            <li><a href="../../credentials/">Credentials</a></li>
+            <li><a href="../../articles/">Articles</a></li>
+            <li><a href="../../glossary/">Glossary</a></li>
+            <li><a href="../../west-valley-phoenix/">West Valley, Arizona</a></li>
+            <li><a href="../../projects/">All projects</a></li>
+            <li><a href="../../projects/ignition-scada-data-center-bms-ems/">Ignition data center BMS/EMS</a></li>
+            <li><a href="../../projects/siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/">Siemens S7-1500 oil pan cell</a></li>
+            <li><a href="../../projects/industrial-networking-vlan-switching-labs/">VLAN &amp; switching labs</a></li>
+            <li><a href="../../projects/emc-testing-oscilloscope-vna-measurements/">EMC bench measurements</a></li>
+            <li><a href="../../projects/connected-plant-iiot-concept/">Connected plant concept</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-h">Sections</p>
+          <ul>
+            <li><a href="../../#about">About</a></li>
+            <li><a href="../../#experience">Experience</a></li>
+            <li><a href="../../#projects">Projects</a></li>
+            <li><a href="../../#demo">Interactive demo</a></li>
+            <li><a href="../../#skills">Skills</a></li>
+            <li><a href="../../#credentials">Credentials</a></li>
+            <li><a href="../../#education">Education</a></li>
+            <li><a href="../../#recommendations">Recommendations</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-h">Contact</p>
+          <ul>
+            <li><a href="mailto:samkhalaf99@gmail.com">samkhalaf99@gmail.com</a></li>
+            <li><a href="tel:+15862243245">(586)&nbsp;224&#8209;3245</a></li>
+            <li><a href="https://www.linkedin.com/in/sam-khalaf-352b83169" rel="me noopener" target="_blank">LinkedIn</a></li>
+            <li><a href="https://www.youtube.com/@samkhalaf7607" rel="me noopener" target="_blank">YouTube</a></li>
+            <li><a href="https://www.instagram.com/samkhalaf99/" rel="me noopener" target="_blank">Instagram</a></li>
+            <li><a href="../../assets/docs/Sam_Khalaf_resume.pdf?v=20261228">Résumé PDF</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-inner">
+        <p class="footer-legal">© 2026 Sam Khalaf, Litchfield Park, Arizona. All rights reserved. Updated December 28, 2026.</p>
+        <a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0l-6 6m6-6l6 6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Image viewer -->
+  <div class="lightbox js-only" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <span class="lb-count" id="lb-count"></span>
+    <figure><img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt=""><figcaption id="lb-cap"></figcaption></figure>
+    <button type="button" class="lb-close" id="lb-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button type="button" class="lb-prev" id="lb-prev" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="lb-next" id="lb-next" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</body>
+</html>

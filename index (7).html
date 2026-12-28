@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SCADA, BMS/EMS and PLC glossary — by Sam Khalaf</title>
+  <meta name="description" content="35 terms from data center controls and industrial automation, defined in plain language by Sam Khalaf, controls and SCADA engineer: SCADA, HMI, PLC, BMS, EMS, PUE, UDT, BACnet/IP, Modbus TCP, OPC UA, MQTT, VLAN, FAT/SAT, commissioning and more.">
+  <meta name="author" content="Sam Khalaf">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://samkhalaf.org/glossary/">
+  <link rel="me" href="https://www.linkedin.com/in/sam-khalaf-352b83169">
+  <link rel="me" href="https://www.youtube.com/@samkhalaf7607">
+  <meta name="geo.region" content="US-AZ">
+  <meta name="geo.placename" content="Litchfield Park, West Valley, Phoenix, Arizona">
+  <!-- Google Search Console verification tag and any analytics snippet go here, the same as on the home page. -->
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="../assets/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+  <script>document.documentElement.classList.replace('no-js','js');</script>
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/cormorant-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/cormorant-latin-wght-italic.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Sam Khalaf">
+  <meta property="og:url" content="https://samkhalaf.org/glossary/">
+  <meta property="og:title" content="SCADA, BMS/EMS and PLC glossary — by Sam Khalaf">
+  <meta property="og:description" content="35 terms from data center controls and industrial automation, defined in plain language by Sam Khalaf, controls and SCADA engineer: SCADA, HMI, PLC, BMS, EMS, PUE, UDT, BACnet/IP, Modbus TCP, OPC UA, MQTT, VLAN, FAT/SAT, commissioning and more.">
+  <meta property="og:image" content="https://samkhalaf.org/og-image.png">
+  <meta property="og:image:alt" content="SCADA, BMS/EMS and PLC glossary — by Sam Khalaf">
+  <meta property="article:author" content="https://www.linkedin.com/in/sam-khalaf-352b83169">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SCADA, BMS/EMS and PLC glossary — by Sam Khalaf">
+  <meta name="twitter:description" content="35 terms from data center controls and industrial automation, defined in plain language by Sam Khalaf, controls and SCADA engineer: SCADA, HMI, PLC, BMS, EMS, PUE, UDT, BACnet/IP, Modbus TCP, OPC UA, MQTT, VLAN, FAT/SAT, commissioning and more.">
+  <meta name="twitter:image" content="https://samkhalaf.org/og-image.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://samkhalaf.org/glossary/#webpage",
+      "url": "https://samkhalaf.org/glossary/",
+      "name": "SCADA, BMS/EMS and PLC glossary — by Sam Khalaf",
+      "description": "35 terms from data center controls and industrial automation, defined in plain language by Sam Khalaf, controls and SCADA engineer: SCADA, HMI, PLC, BMS, EMS, PUE, UDT, BACnet/IP, Modbus TCP, OPC UA, MQTT, VLAN, FAT/SAT, commissioning and more.",
+      "isPartOf": {
+        "@id": "https://samkhalaf.org/#website"
+      },
+      "author": {
+        "@id": "https://samkhalaf.org/#person"
+      },
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-28T09:00:00-07:00",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Sam Khalaf",
+            "item": "https://samkhalaf.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Glossary"
+          }
+        ]
+      },
+      "mainEntity": {
+        "@type": "DefinedTermSet",
+        "@id": "https://samkhalaf.org/glossary/#terms",
+        "name": "SCADA, BMS/EMS and PLC glossary",
+        "hasDefinedTerm": [
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-scada",
+            "name": "SCADA",
+            "description": "Supervisory control and data acquisition: the software layer that collects data from controllers across a site, shows it to operators, raises alarms and sends setpoints and commands back down. Ignition is the SCADA platform used throughout this site.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-hmi",
+            "name": "HMI",
+            "description": "Human-machine interface: the operator's screen for a machine or process. A high-performance HMI shows normal operation in grays and uses color only for abnormal states, so an alarm is the most visible thing on the display.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-plc",
+            "name": "PLC",
+            "description": "Programmable logic controller: the industrial computer that reads field inputs, runs the control logic (ladder, structured text, function blocks) and drives outputs, scan after scan. Allen-Bradley (Studio 5000) and Siemens (TIA Portal) are the two families used in these projects.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-bms",
+            "name": "BMS",
+            "description": "Building management system: the controls that run a facility's HVAC, chilled-water plant, lighting and related equipment. In a data center the BMS keeps the IT load within temperature and humidity limits and raises alarms when it cannot.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-ems",
+            "name": "EMS",
+            "description": "Energy management system (in the data center sense): monitoring and reporting of the electrical system from utility feed to rack, usually alongside or inside the BMS. Together they are written BMS/EMS on this site.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-epms",
+            "name": "EPMS",
+            "description": "Electrical power monitoring system: the meters, relays and software that track the electrical distribution of a facility in real time, including power quality and the events that led to an outage.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-pue",
+            "name": "PUE",
+            "description": "Power usage effectiveness: total facility power divided by IT equipment power. A PUE of 1.00 would mean every watt went to IT; the overview in the Ignition prototype shows each site's PUE against a 1.40 target.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-ignition",
+            "name": "Ignition",
+            "description": "A SCADA, HMI and IIoT platform from Inductive Automation, built around a Gateway server, a tag system, scripting in Python and two visualization modules, Perspective and Vision. The Gold, Core and 8.3 credentials on this site are issued by Inductive Automation.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-ignition-gateway",
+            "name": "Ignition Gateway",
+            "description": "The server process at the center of Ignition: it hosts the tag providers, drivers, database connections, alarm pipelines, scripts and projects, and serves Perspective sessions and Vision clients.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-perspective",
+            "name": "Perspective",
+            "description": "Ignition's web-based visualization module. Views are built from components and bindings, run in any browser or mobile app, and can be parameterized so one view serves any instance of a piece of equipment.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-vision",
+            "name": "Vision",
+            "description": "Ignition's original desktop client visualization module, used for fixed operator workstations. Windows are built from components and bindings and launched through a Java client.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-tag",
+            "name": "Tag",
+            "description": "A named value in the SCADA tag system: a point read from a PLC or device, a calculated value, or a memory value. Tags carry a value, a quality and a timestamp, and screens, alarms and history all bind to them.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-udt",
+            "name": "UDT",
+            "description": "User-defined type: a reusable tag structure in Ignition that bundles the tags of one kind of equipment (a chiller, a UPS) with their alarms and metadata, so every instance is identical and a change to the type reaches every instance.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-indirect-binding",
+            "name": "Indirect binding",
+            "description": "A binding whose tag path is built from a parameter at run time, so a single Perspective view or Vision template can display any equipment instance by changing the path it points at.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-tag-history",
+            "name": "Tag history",
+            "description": "The historian function that records tag values to a database on change or on a schedule, so that trends, reports and analytics can be built from them later.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-alarm-pipeline",
+            "name": "Alarm pipeline",
+            "description": "In Ignition, the configurable sequence that an alarm event passes through for notification: delays, escalation, acknowledgement checks and delivery by email, SMS or voice.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-deadband",
+            "name": "Deadband",
+            "description": "The gap between the value at which an alarm raises and the value at which it clears. Without a deadband a value hovering at the limit raises and clears the alarm repeatedly, which is called chatter.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-stale-data",
+            "name": "Stale data",
+            "description": "A value that has stopped updating, whether because a device went offline or a connection failed. A good display marks it as stale rather than showing the last reading as if it were live.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-bacnet-ip",
+            "name": "BACnet/IP",
+            "description": "The building-automation protocol (ASHRAE 135) carried over Ethernet and IP. It is the common language between a BMS and field controllers for air handlers, chillers and similar equipment; BACnet MS/TP is the serial version.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-modbus-tcp",
+            "name": "Modbus TCP",
+            "description": "A simple, widely supported register-based protocol over TCP/IP, used by power meters, drives and many devices to expose values that a SCADA system polls.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-opc-ua",
+            "name": "OPC UA",
+            "description": "Open Platform Communications Unified Architecture: a vendor-neutral, secure protocol for exchanging structured data between controllers, SCADA and enterprise systems, with a built-in information model.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-mqtt",
+            "name": "MQTT",
+            "description": "A lightweight publish/subscribe messaging protocol used in IIoT, where devices publish to topics on a broker and subscribers receive only what they ask for. Sparkplug B is the specification that gives MQTT an industrial payload and state model.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-ethernet-ip",
+            "name": "EtherNet/IP",
+            "description": "The industrial Ethernet protocol used by Allen-Bradley (Rockwell Automation) controllers, I/O and drives; it carries CIP (Common Industrial Protocol) over standard Ethernet.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-profinet",
+            "name": "PROFINET",
+            "description": "The industrial Ethernet protocol used by Siemens controllers, I/O and HMIs, with real-time classes for deterministic I/O exchange.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-vlan",
+            "name": "VLAN",
+            "description": "Virtual LAN: a logical network segment on a switch. Putting controls equipment on its own VLAN separates it from office traffic; 802.1Q trunks carry several VLANs between switches, and a mismatch on a trunk is a classic cause of devices that \"stopped talking\".",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-spanning-tree",
+            "name": "Spanning tree",
+            "description": "The switching protocol (STP, RSTP, Rapid PVST+) that prevents loops in redundant networks by blocking ports. Where the root bridge sits decides which links carry traffic, so it should be chosen rather than left to default.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-sequence-of-operations",
+            "name": "Sequence of operations",
+            "description": "The written description of how a system is meant to behave: what starts, stops and modulates under which conditions. The SOO is what commissioning tests against, and what the PLC logic and the HMI are built from.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-p-id",
+            "name": "P&ID",
+            "description": "Piping and instrumentation diagram: the drawing that shows process equipment, piping, instruments and their tags. For a chilled-water plant it is the map that the SCADA screens and the I/O list follow.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-interlock",
+            "name": "Interlock",
+            "description": "A condition that must be true for equipment to run or a step to proceed, enforced in the controller: a pump cannot start without flow proven, a cycle cannot begin without a part clamped. Permissives are the conditions checked before a start; interlocks keep being checked while running.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-vfd",
+            "name": "VFD",
+            "description": "Variable frequency drive: the power electronics that control a motor's speed by varying the frequency and voltage supplied to it. Pumps and fans on VFDs are the main energy lever in a chilled-water plant.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-oee",
+            "name": "OEE",
+            "description": "Overall equipment effectiveness: availability × performance × quality, a single figure for how much of a machine's potential output it actually delivered. The oil pan cell's SCL function block calculates it, together with first-pass yield.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-fat-and-sat",
+            "name": "FAT and SAT",
+            "description": "Factory acceptance test and site acceptance test: the scripted tests that prove a control system does what the specification says, first at the integrator's shop and then installed on site. Every test has a condition, an expected result, an observed result and a witness.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-commissioning",
+            "name": "Commissioning",
+            "description": "The process of taking an installed system from \"powered\" to \"proven\": point-to-point I/O checks, loop checks, interlock and permissive verification, functional tests against the sequence of operations, and the documentation that shows each was done.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-chilled-water-plant",
+            "name": "Chilled-water plant",
+            "description": "The chillers, pumps, cooling towers or dry coolers and piping that produce the chilled water a data center's air handlers or liquid-cooling loops use to remove heat. Lead/lag chiller staging and supply-temperature control are its core sequences.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          },
+          {
+            "@type": "DefinedTerm",
+            "@id": "https://samkhalaf.org/glossary/#term-data-hall",
+            "name": "Data hall",
+            "description": "The room in a data center that houses the IT equipment. Its IT load, in megawatts, is the denominator of PUE and the thing every other system in the building exists to support.",
+            "inDefinedTermSet": "https://samkhalaf.org/glossary/#terms"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://samkhalaf.org/#person",
+      "name": "Sam Khalaf",
+      "url": "https://samkhalaf.org/",
+      "jobTitle": "Controls & SCADA Engineer",
+      "sameAs": [
+        "https://www.linkedin.com/in/sam-khalaf-352b83169",
+        "https://www.youtube.com/@samkhalaf7607",
+        "https://www.instagram.com/samkhalaf99/"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Sam Khalaf, home">
+        <img src="../assets/sam-khalaf-headshot-96.webp" alt="" width="96" height="96" decoding="async">
+        <span>Sam Khalaf</span>
+      </a>
+      <button class="nav-toggle js-only" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+        <svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../#about">About</a></li>
+          <li><a href="../#experience">Experience</a></li>
+          <li><a href="../#projects">Projects</a></li>
+          <li><a href="../#demo">Demo</a></li>
+          <li><a href="../#articles">Articles</a></li>
+          <li><a href="../#credentials">Credentials</a></li>
+          <li><a href="../#contact">Contact</a></li>
+          <li class="nav-cta"><a href="../resume/">Résumé</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap">
+        <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li><a href="../">Sam Khalaf</a></li><li aria-current="page">Glossary</li></ol></nav>
+        <p class="eyebrow">Glossary · 35 terms</p>
+        <h1 id="page-title">SCADA, BMS/EMS and PLC terms, <em>defined</em></h1>
+        <p class="lede">The vocabulary of data center controls and industrial automation as it is used on this site, in plain language, with a link to where each term shows up in the work. Written by Sam Khalaf.</p>
+        <nav class="gl-index" aria-label="Terms"><a href="#term-scada">SCADA</a><a href="#term-hmi">HMI</a><a href="#term-plc">PLC</a><a href="#term-bms">BMS</a><a href="#term-ems">EMS</a><a href="#term-epms">EPMS</a><a href="#term-pue">PUE</a><a href="#term-ignition">Ignition</a><a href="#term-ignition-gateway">Ignition Gateway</a><a href="#term-perspective">Perspective</a><a href="#term-vision">Vision</a><a href="#term-tag">Tag</a><a href="#term-udt">UDT</a><a href="#term-indirect-binding">Indirect binding</a><a href="#term-tag-history">Tag history</a><a href="#term-alarm-pipeline">Alarm pipeline</a><a href="#term-deadband">Deadband</a><a href="#term-stale-data">Stale data</a><a href="#term-bacnet-ip">BACnet/IP</a><a href="#term-modbus-tcp">Modbus TCP</a><a href="#term-opc-ua">OPC UA</a><a href="#term-mqtt">MQTT</a><a href="#term-ethernet-ip">EtherNet/IP</a><a href="#term-profinet">PROFINET</a><a href="#term-vlan">VLAN</a><a href="#term-spanning-tree">Spanning tree</a><a href="#term-sequence-of-operations">Sequence of operations</a><a href="#term-p-id">P&amp;ID</a><a href="#term-interlock">Interlock</a><a href="#term-vfd">VFD</a><a href="#term-oee">OEE</a><a href="#term-fat-and-sat">FAT and SAT</a><a href="#term-commissioning">Commissioning</a><a href="#term-chilled-water-plant">Chilled-water plant</a><a href="#term-data-hall">Data hall</a></nav>
+      </div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <dl class="glossary">
+<div class="gl-entry" id="term-scada"><dt><a href="#term-scada">SCADA</a></dt><dd>Supervisory control and data acquisition: the software layer that collects data from controllers across a site, shows it to operators, raises alarms and sends setpoints and commands back down. Ignition is the SCADA platform used throughout this site. <span class="gl-link">See <a href="../projects/ignition-scada-data-center-bms-ems/">the Ignition data center BMS/EMS case study</a>.</span></dd></div>
+<div class="gl-entry" id="term-hmi"><dt><a href="#term-hmi">HMI</a></dt><dd>Human-machine interface: the operator&#x27;s screen for a machine or process. A high-performance HMI shows normal operation in grays and uses color only for abnormal states, so an alarm is the most visible thing on the display. <span class="gl-link">See <a href="../articles/why-a-good-hmi-is-mostly-gray/">Why a good HMI is mostly gray</a>.</span></dd></div>
+<div class="gl-entry" id="term-plc"><dt><a href="#term-plc">PLC</a></dt><dd>Programmable logic controller: the industrial computer that reads field inputs, runs the control logic (ladder, structured text, function blocks) and drives outputs, scan after scan. Allen-Bradley (Studio 5000) and Siemens (TIA Portal) are the two families used in these projects. <span class="gl-link">See <a href="../projects/siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/">the Siemens S7-1500 oil pan cell</a>.</span></dd></div>
+<div class="gl-entry" id="term-bms"><dt><a href="#term-bms">BMS</a></dt><dd>Building management system: the controls that run a facility&#x27;s HVAC, chilled-water plant, lighting and related equipment. In a data center the BMS keeps the IT load within temperature and humidity limits and raises alarms when it cannot.</dd></div>
+<div class="gl-entry" id="term-ems"><dt><a href="#term-ems">EMS</a></dt><dd>Energy management system (in the data center sense): monitoring and reporting of the electrical system from utility feed to rack, usually alongside or inside the BMS. Together they are written BMS/EMS on this site.</dd></div>
+<div class="gl-entry" id="term-epms"><dt><a href="#term-epms">EPMS</a></dt><dd>Electrical power monitoring system: the meters, relays and software that track the electrical distribution of a facility in real time, including power quality and the events that led to an outage.</dd></div>
+<div class="gl-entry" id="term-pue"><dt><a href="#term-pue">PUE</a></dt><dd>Power usage effectiveness: total facility power divided by IT equipment power. A PUE of 1.00 would mean every watt went to IT; the overview in the Ignition prototype shows each site&#x27;s PUE against a 1.40 target. <span class="gl-link">See <a href="../projects/ignition-scada-data-center-bms-ems/">the Perspective overview</a>.</span></dd></div>
+<div class="gl-entry" id="term-ignition"><dt><a href="#term-ignition">Ignition</a></dt><dd>A SCADA, HMI and IIoT platform from Inductive Automation, built around a Gateway server, a tag system, scripting in Python and two visualization modules, Perspective and Vision. The Gold, Core and 8.3 credentials on this site are issued by Inductive Automation. <span class="gl-link">See <a href="../credentials/">the credentials page</a>.</span></dd></div>
+<div class="gl-entry" id="term-ignition-gateway"><dt><a href="#term-ignition-gateway">Ignition Gateway</a></dt><dd>The server process at the center of Ignition: it hosts the tag providers, drivers, database connections, alarm pipelines, scripts and projects, and serves Perspective sessions and Vision clients.</dd></div>
+<div class="gl-entry" id="term-perspective"><dt><a href="#term-perspective">Perspective</a></dt><dd>Ignition&#x27;s web-based visualization module. Views are built from components and bindings, run in any browser or mobile app, and can be parameterized so one view serves any instance of a piece of equipment.</dd></div>
+<div class="gl-entry" id="term-vision"><dt><a href="#term-vision">Vision</a></dt><dd>Ignition&#x27;s original desktop client visualization module, used for fixed operator workstations. Windows are built from components and bindings and launched through a Java client.</dd></div>
+<div class="gl-entry" id="term-tag"><dt><a href="#term-tag">Tag</a></dt><dd>A named value in the SCADA tag system: a point read from a PLC or device, a calculated value, or a memory value. Tags carry a value, a quality and a timestamp, and screens, alarms and history all bind to them.</dd></div>
+<div class="gl-entry" id="term-udt"><dt><a href="#term-udt">UDT</a></dt><dd>User-defined type: a reusable tag structure in Ignition that bundles the tags of one kind of equipment (a chiller, a UPS) with their alarms and metadata, so every instance is identical and a change to the type reaches every instance.</dd></div>
+<div class="gl-entry" id="term-indirect-binding"><dt><a href="#term-indirect-binding">Indirect binding</a></dt><dd>A binding whose tag path is built from a parameter at run time, so a single Perspective view or Vision template can display any equipment instance by changing the path it points at.</dd></div>
+<div class="gl-entry" id="term-tag-history"><dt><a href="#term-tag-history">Tag history</a></dt><dd>The historian function that records tag values to a database on change or on a schedule, so that trends, reports and analytics can be built from them later.</dd></div>
+<div class="gl-entry" id="term-alarm-pipeline"><dt><a href="#term-alarm-pipeline">Alarm pipeline</a></dt><dd>In Ignition, the configurable sequence that an alarm event passes through for notification: delays, escalation, acknowledgement checks and delivery by email, SMS or voice.</dd></div>
+<div class="gl-entry" id="term-deadband"><dt><a href="#term-deadband">Deadband</a></dt><dd>The gap between the value at which an alarm raises and the value at which it clears. Without a deadband a value hovering at the limit raises and clears the alarm repeatedly, which is called chatter. <span class="gl-link">See <a href="../#demo">the deadband in the interactive demo</a>.</span></dd></div>
+<div class="gl-entry" id="term-stale-data"><dt><a href="#term-stale-data">Stale data</a></dt><dd>A value that has stopped updating, whether because a device went offline or a connection failed. A good display marks it as stale rather than showing the last reading as if it were live. <span class="gl-link">See <a href="../articles/why-a-good-hmi-is-mostly-gray/">Why a good HMI is mostly gray</a>.</span></dd></div>
+<div class="gl-entry" id="term-bacnet-ip"><dt><a href="#term-bacnet-ip">BACnet/IP</a></dt><dd>The building-automation protocol (ASHRAE 135) carried over Ethernet and IP. It is the common language between a BMS and field controllers for air handlers, chillers and similar equipment; BACnet MS/TP is the serial version. <span class="gl-link">See <a href="../projects/industrial-networking-vlan-switching-labs/">the switched network labs</a>.</span></dd></div>
+<div class="gl-entry" id="term-modbus-tcp"><dt><a href="#term-modbus-tcp">Modbus TCP</a></dt><dd>A simple, widely supported register-based protocol over TCP/IP, used by power meters, drives and many devices to expose values that a SCADA system polls.</dd></div>
+<div class="gl-entry" id="term-opc-ua"><dt><a href="#term-opc-ua">OPC UA</a></dt><dd>Open Platform Communications Unified Architecture: a vendor-neutral, secure protocol for exchanging structured data between controllers, SCADA and enterprise systems, with a built-in information model.</dd></div>
+<div class="gl-entry" id="term-mqtt"><dt><a href="#term-mqtt">MQTT</a></dt><dd>A lightweight publish/subscribe messaging protocol used in IIoT, where devices publish to topics on a broker and subscribers receive only what they ask for. Sparkplug B is the specification that gives MQTT an industrial payload and state model.</dd></div>
+<div class="gl-entry" id="term-ethernet-ip"><dt><a href="#term-ethernet-ip">EtherNet/IP</a></dt><dd>The industrial Ethernet protocol used by Allen-Bradley (Rockwell Automation) controllers, I/O and drives; it carries CIP (Common Industrial Protocol) over standard Ethernet.</dd></div>
+<div class="gl-entry" id="term-profinet"><dt><a href="#term-profinet">PROFINET</a></dt><dd>The industrial Ethernet protocol used by Siemens controllers, I/O and HMIs, with real-time classes for deterministic I/O exchange.</dd></div>
+<div class="gl-entry" id="term-vlan"><dt><a href="#term-vlan">VLAN</a></dt><dd>Virtual LAN: a logical network segment on a switch. Putting controls equipment on its own VLAN separates it from office traffic; 802.1Q trunks carry several VLANs between switches, and a mismatch on a trunk is a classic cause of devices that &quot;stopped talking&quot;. <span class="gl-link">See <a href="../articles/four-switched-topologies-one-vlan-packet-tracer-labs/">the Packet Tracer labs article</a>.</span></dd></div>
+<div class="gl-entry" id="term-spanning-tree"><dt><a href="#term-spanning-tree">Spanning tree</a></dt><dd>The switching protocol (STP, RSTP, Rapid PVST+) that prevents loops in redundant networks by blocking ports. Where the root bridge sits decides which links carry traffic, so it should be chosen rather than left to default.</dd></div>
+<div class="gl-entry" id="term-sequence-of-operations"><dt><a href="#term-sequence-of-operations">Sequence of operations</a></dt><dd>The written description of how a system is meant to behave: what starts, stops and modulates under which conditions. The SOO is what commissioning tests against, and what the PLC logic and the HMI are built from.</dd></div>
+<div class="gl-entry" id="term-p-id"><dt><a href="#term-p-id">P&amp;ID</a></dt><dd>Piping and instrumentation diagram: the drawing that shows process equipment, piping, instruments and their tags. For a chilled-water plant it is the map that the SCADA screens and the I/O list follow.</dd></div>
+<div class="gl-entry" id="term-interlock"><dt><a href="#term-interlock">Interlock</a></dt><dd>A condition that must be true for equipment to run or a step to proceed, enforced in the controller: a pump cannot start without flow proven, a cycle cannot begin without a part clamped. Permissives are the conditions checked before a start; interlocks keep being checked while running. <span class="gl-link">See <a href="../projects/siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/">the oil pan cell sequence</a>.</span></dd></div>
+<div class="gl-entry" id="term-vfd"><dt><a href="#term-vfd">VFD</a></dt><dd>Variable frequency drive: the power electronics that control a motor&#x27;s speed by varying the frequency and voltage supplied to it. Pumps and fans on VFDs are the main energy lever in a chilled-water plant.</dd></div>
+<div class="gl-entry" id="term-oee"><dt><a href="#term-oee">OEE</a></dt><dd>Overall equipment effectiveness: availability × performance × quality, a single figure for how much of a machine&#x27;s potential output it actually delivered. The oil pan cell&#x27;s SCL function block calculates it, together with first-pass yield. <span class="gl-link">See <a href="../projects/siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/">the oil pan cell</a>.</span></dd></div>
+<div class="gl-entry" id="term-fat-and-sat"><dt><a href="#term-fat-and-sat">FAT and SAT</a></dt><dd>Factory acceptance test and site acceptance test: the scripted tests that prove a control system does what the specification says, first at the integrator&#x27;s shop and then installed on site. Every test has a condition, an expected result, an observed result and a witness. <span class="gl-link">See <a href="../articles/a-verification-table-for-every-project/">A verification table for every project</a>.</span></dd></div>
+<div class="gl-entry" id="term-commissioning"><dt><a href="#term-commissioning">Commissioning</a></dt><dd>The process of taking an installed system from &quot;powered&quot; to &quot;proven&quot;: point-to-point I/O checks, loop checks, interlock and permissive verification, functional tests against the sequence of operations, and the documentation that shows each was done.</dd></div>
+<div class="gl-entry" id="term-chilled-water-plant"><dt><a href="#term-chilled-water-plant">Chilled-water plant</a></dt><dd>The chillers, pumps, cooling towers or dry coolers and piping that produce the chilled water a data center&#x27;s air handlers or liquid-cooling loops use to remove heat. Lead/lag chiller staging and supply-temperature control are its core sequences. <span class="gl-link">See <a href="../#demo">the cooling display in the interactive demo</a>.</span></dd></div>
+<div class="gl-entry" id="term-data-hall"><dt><a href="#term-data-hall">Data hall</a></dt><dd>The room in a data center that houses the IT equipment. Its IT load, in megawatts, is the denominator of PUE and the thing every other system in the building exists to support.</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-mark" aria-hidden="true" data-text="Sam Khalaf"></div>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <b>Sam Khalaf</b>
+          Controls &amp; SCADA engineer: Ignition SCADA/HMI, PLC programming and data center BMS/EMS. Litchfield Park, in the West Valley of Phoenix, Arizona.
+        </div>
+        <div>
+          <p class="footer-h">Pages</p>
+          <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="../about/">About Sam Khalaf</a></li>
+            <li><a href="../resume/">Résumé</a></li>
+            <li><a href="../credentials/">Credentials</a></li>
+            <li><a href="../articles/">Articles</a></li>
+            <li><a href="../glossary/">Glossary</a></li>
+            <li><a href="../west-valley-phoenix/">West Valley, Arizona</a></li>
+            <li><a href="../projects/">All projects</a></li>
+            <li><a href="../projects/ignition-scada-data-center-bms-ems/">Ignition data center BMS/EMS</a></li>
+            <li><a href="../projects/siemens-s7-1500-plc-oil-pan-fastening-traceability-cell/">Siemens S7-1500 oil pan cell</a></li>
+            <li><a href="../projects/industrial-networking-vlan-switching-labs/">VLAN &amp; switching labs</a></li>
+            <li><a href="../projects/emc-testing-oscilloscope-vna-measurements/">EMC bench measurements</a></li>
+            <li><a href="../projects/connected-plant-iiot-concept/">Connected plant concept</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-h">Sections</p>
+          <ul>
+            <li><a href="../#about">About</a></li>
+            <li><a href="../#experience">Experience</a></li>
+            <li><a href="../#projects">Projects</a></li>
+            <li><a href="../#demo">Interactive demo</a></li>
+            <li><a href="../#skills">Skills</a></li>
+            <li><a href="../#credentials">Credentials</a></li>
+            <li><a href="../#education">Education</a></li>
+            <li><a href="../#recommendations">Recommendations</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-h">Contact</p>
+          <ul>
+            <li><a href="mailto:samkhalaf99@gmail.com">samkhalaf99@gmail.com</a></li>
+            <li><a href="tel:+15862243245">(586)&nbsp;224&#8209;3245</a></li>
+            <li><a href="https://www.linkedin.com/in/sam-khalaf-352b83169" rel="me noopener" target="_blank">LinkedIn</a></li>
+            <li><a href="https://www.youtube.com/@samkhalaf7607" rel="me noopener" target="_blank">YouTube</a></li>
+            <li><a href="https://www.instagram.com/samkhalaf99/" rel="me noopener" target="_blank">Instagram</a></li>
+            <li><a href="../assets/docs/Sam_Khalaf_resume.pdf?v=20261228">Résumé PDF</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-inner">
+        <p class="footer-legal">© 2026 Sam Khalaf, Litchfield Park, Arizona. All rights reserved. Updated December 28, 2026.</p>
+        <a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0l-6 6m6-6l6 6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Image viewer -->
+  <div class="lightbox js-only" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <span class="lb-count" id="lb-count"></span>
+    <figure><img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt=""><figcaption id="lb-cap"></figcaption></figure>
+    <button type="button" class="lb-close" id="lb-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button type="button" class="lb-prev" id="lb-prev" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="lb-next" id="lb-next" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</body>
+</html>
