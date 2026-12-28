@@ -45,14 +45,17 @@ to a site that is new to it.
    - About: end it with "Portfolio and case studies: samkhalaf.org"
    - Each Experience entry's description: add "Case study: samkhalaf.org/
      projects/..." where one exists (Bosch and RoviSys → the Ignition one).
-   - Licenses & certifications: for Ignition Gold, set the credential URL to
-     https://samkhalaf.org/credentials.html#certs-ignition. Every other
-     certificate now has its own PDF at
-     https://samkhalaf.org/assets/docs/certificates/<file>.pdf (the file
-     names are on the credentials page: each card's "PDF" link), so each
-     LinkedIn certification entry can carry its own credential URL. The whole
-     set is at https://samkhalaf.org/assets/docs/Sam-Khalaf-certifications.pdf,
-     which is a good single link for a job application.
+   - Licenses & certifications: every certificate now has its own page, and
+     that page is the credential URL to paste into LinkedIn, for example
+     https://samkhalaf.org/credential-ignition-gold.html
+     https://samkhalaf.org/credential-ignition-core.html
+     https://samkhalaf.org/credential-procore-superintendent.html
+     (open the credentials page, click a certificate's title, copy the
+     address). Each page shows the certificate, its PDF and the issuer, so a
+     recruiter who clicks lands on proof rather than a download. Those pages
+     are also what let Google index each certification under your name; the
+     links from LinkedIn are what tell Google they matter. The whole set is
+     still at https://samkhalaf.org/assets/docs/Sam-Khalaf-certifications.pdf.
 
    - Sharing links: every page now has its own preview card (title, one
      line, and the page's own picture), so a LinkedIn post that links to a

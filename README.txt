@@ -1,4 +1,4 @@
-SAM KHALAF — PORTFOLIO (samkhalaf.org), version 14 (flat layout for GitHub)
+SAM KHALAF — PORTFOLIO (samkhalaf.org), version 15 (flat layout for GitHub)
 =================================================
 
 This folder is flat on purpose: every page is one file at the top level and
@@ -180,6 +180,15 @@ COMMON EDITS
                         paragraph and keeps the rest inside <details
                         class="quote-more">. The first card is featured
                         (wider, larger type); put the strongest quote first.
+- Credential pages:     every one of the 61 credentials has its own page,
+                        credential-<name>.html (61 files), with the
+                        certificate image, its PDF, issuer, date, what it
+                        covers and links to the work that uses it. They are
+                        generated from the same list as the credentials page,
+                        so a new certificate added there (see "Add a
+                        certificate") gets a page on the next build; by hand,
+                        copy the nearest credential-*.html, change the texts,
+                        image and PDF names, and add it to sitemap.xml.
 - Site search:          Ctrl/Cmd+K or "/" opens a search over every page,
                         home section, project, article, glossary term and
                         certificate. The index is search.json, rebuilt by the

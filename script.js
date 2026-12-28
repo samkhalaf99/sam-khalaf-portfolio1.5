@@ -328,8 +328,8 @@
     const root = './';
     const isMac = /Mac|iPhone|iPad/.test(navigator.platform || '');
     const btn = document.createElement('button');
-    btn.type = 'button'; btn.className = 'search-btn'; btn.setAttribute('aria-label', 'Search'); btn.title = 'Search the site (' + (/Mac|iPhone|iPad/.test(navigator.platform || '') ? '⌘' : 'Ctrl') + ' K)';
-    btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd aria-hidden="true">' + (isMac ? '⌘' : 'Ctrl') + ' K</kbd>';
+    btn.type = 'button'; btn.className = 'search-btn'; btn.title = 'Search the site';
+    btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd>' + (isMac ? '⌘' : 'Ctrl') + ' K</kbd>';
     headerInner.appendChild(btn);
 
     const dlg = document.createElement('dialog');
