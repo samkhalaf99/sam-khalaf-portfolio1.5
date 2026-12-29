@@ -83,7 +83,7 @@ WHAT IS IN PLACE FOR SEARCH
   channel's "About" links too; profile links in both directions are what
   Google uses to connect a person to a site.
 - JSON-LD on the home page: WebSite, ProfilePage, Person (sameAs to LinkedIn,
-  YouTube and Instagram, home location Litchfield Park / West Valley with
+  Wikipedia, YouTube, Instagram and GitHub, home location Litchfield Park / West Valley with
   coordinates, a disambiguatingDescription separating you from other people
   named Sam Khalaf), every credential group, the five projects, the videos and
   a six-question FAQ including "Where is Sam Khalaf based?".
