@@ -33,6 +33,61 @@ WEEK 1 — INDEXING (30 minutes)
    LinkedIn post (text below).
 
 
+GOOGLE IMAGES — THE CERTIFICATES UNDER YOUR NAME
+-------------------------------------------------
+Google Images ranks a picture by the page it sits on and by the words
+attached to it: file name, alt text, caption, the text around it, the page
+title, and the ImageObject record. All of that now says "Sam Khalaf" for
+every one of the 61 credentials:
+  - assets/sam-khalaf-<slug>-certificate.webp, 1600 px wide (the earlier
+    cert-*.webp files were 480-800 px and had no name in the file name);
+  - the ten Bluebeam credentials and the LinkedIn Learning Industrial
+    Automation course, which had no certificate picture, now have a record
+    card image (assets/sam-khalaf-<slug>-credential.webp) with the issuer,
+    date and certificate number, so their pages have something to index;
+  - alt text "Sam Khalaf's <name> certificate (<issuer>, <date>)" on every
+    thumbnail and page image, captions that name you, an ImageObject per page
+    with name, caption, size, thumbnail and creator, and IPTC/XMP metadata
+    inside each file (creator, credit, copyright, web statement = the page);
+  - sitemap.xml lists each credential page's image and all 61 images on
+    credentials.html (135 image entries in all).
+
+What to do, in Search Console (search.google.com/search-console):
+1. Sitemaps: open the samkhalaf.org sitemap entry and submit
+   https://samkhalaf.org/sitemap.xml again, so Google sees the new lastmod
+   dates and image entries.
+2. URL Inspection > "Request indexing" for https://samkhalaf.org/credentials.html
+   first, then the credential pages you care about most, a few per day
+   (Google allows roughly ten requests a day):
+      https://samkhalaf.org/credential-ignition-gold.html
+      https://samkhalaf.org/credential-ignition-core.html
+      https://samkhalaf.org/credential-procore-superintendent.html
+      https://samkhalaf.org/credential-procore-admin-series.html
+      https://samkhalaf.org/credential-osha-10-hour.html
+   The rest are reached through the sitemap and the links on the
+   credentials page; they do not all need a manual request.
+3. After two to four weeks: Performance > Search type: Image shows which
+   certificate pictures are appearing and for which queries; Indexing >
+   Pages shows how many of the 61 pages are in. New image URLs usually take
+   two to eight weeks to show up in Google Images, and a picture shows for
+   the query "Sam Khalaf" only once its page is indexed and associated with
+   the name, so the profile links below matter here as much as on the site.
+4. Bing Webmaster Tools: resubmit the sitemap there too (Bing Images, and
+   DuckDuckGo, read the same file).
+
+Two things that would raise the quality of what Google shows:
+- Original certificate files for the eleven whose only source was a small
+  550 px picture (the nine Coursera certificates from Google, IBM and
+  Starweaver; Procore Project Manager: Resource Tracking; Udemy Networking
+  Fundamentals). Coursera, Udemy, LinkedIn Learning and Procore all let you
+  download the certificate as a PDF with real text in it; from those the
+  1600 px images come out sharp instead of upscaled. Keep the same file
+  names when you replace them.
+- The real Bluebeam University certificates (Bluebeam University > My
+  Transcript > the certificate link for each course) and the LinkedIn
+  Learning certificate for Industrial Automation. They can replace the
+  record cards, same file names, and the record cards stay a fallback.
+
 WEEK 1 — PROFILE LINKS (the ones that matter most)
 --------------------------------------------------
 Do these in order of weight. Each is a link from a site Google already trusts

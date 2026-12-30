@@ -62,6 +62,13 @@ WHAT IS IN PLACE FOR SEARCH
   Khalaf" is in every title, in the home page H1, the About heading, the
   questions heading, the footer and the image alt text; the case-study pages
   carry "by Sam Khalaf" in their titles and headings.
+- Image search: all 61 credentials have an image under the name
+  (assets/sam-khalaf-<slug>-certificate.webp, 1600 px wide; 11 digital-only
+  credentials have a record card, ...-credential.webp). Every grid thumbnail
+  and page image has alt text that starts with "Sam Khalaf's", the lightbox
+  captions and figure captions name him too, and sitemap.xml lists the image
+  of each credential page plus all 61 on credentials.html. See "GOOGLE
+  IMAGES" in SEO-PLAYBOOK.txt for the Search Console steps.
 - sitemap.xml now carries video entries for the three YouTube videos on the
   oil pan cell page (thumbnail, title, description, player, uploader), which
   is what video rich results are built from.
@@ -157,17 +164,29 @@ COMMON EDITS
                         and one to the "project-index" nav.
 - Add a video:          copy one <div class="video"> block and change the
                         YouTube id in data-video and the two links.
-- Add a certificate:    put the image and its 360px "-thumb" version in
-                        assets/, a PDF of it in assets/docs/certificates/
-                        (same file name, .pdf), copy one <div class="cert">
-                        under its issuer in index.html and credentials.html,
-                        and update the counts (the issuer line, the "All 61"
-                        summary, the "61" in the facts strip, "All 50
-                        certificates" on the download block). Certificates
-                        without an image use <div class="cert no-img"> (the
-                        Bluebeam group shows how). To refresh the bundle
-                        assets/docs/Sam-Khalaf-certifications.pdf, merge the
-                        single PDFs in the order of the page (any PDF tool).
+- Add a certificate:    export the certificate as WebP, 1600 px wide, named
+                        assets/sam-khalaf-<slug>-certificate.webp, plus a
+                        360 px copy named ...-certificate-thumb.webp (the
+                        "sam-khalaf" in the file name is deliberate: Google
+                        Images reads file names). Put a PDF of it in
+                        assets/docs/certificates/cert-<slug>.pdf, copy one
+                        <div class="cert"> under its issuer in index.html and
+                        credentials.html, write the alt text in the same
+                        form as its neighbours ("Sam Khalaf's <name>
+                        certificate (<issuer>, <Mon YYYY>)"), and update the
+                        counts (the issuer line, the "All 61" summary, the
+                        "61" in the facts strip, "All 50 certificates" on the
+                        download block). A credential that was issued
+                        digitally with no certificate picture gets a record
+                        card instead (assets/sam-khalaf-<slug>-credential.webp,
+                        drawn in the site's style with the issuer, date and
+                        certificate number; the Bluebeam group shows how), so
+                        that every credential page has an image to index. To
+                        refresh the bundle assets/docs/Sam-Khalaf-
+                        certifications.pdf, merge the single PDFs in the
+                        order of the page (any PDF tool). The earlier
+                        assets/cert-*.webp files are not used by any page any
+                        more and can be deleted.
 - Certificate wall:     the twelve cards in <div class="cert-wall"> on
                         index.html are hand-picked; swap a file name and
                         caption to feature a different certificate.
@@ -188,13 +207,18 @@ COMMON EDITS
                         (wider, larger type); put the strongest quote first.
 - Credential pages:     every one of the 61 credentials has its own page,
                         credential-<name>.html (61 files), with the
-                        certificate image, its PDF, issuer, date, what it
-                        covers and links to the work that uses it. They are
-                        generated from the same list as the credentials page,
-                        so a new certificate added there (see "Add a
-                        certificate") gets a page on the next build; by hand,
-                        copy the nearest credential-*.html, change the texts,
-                        image and PDF names, and add it to sitemap.xml.
+                        certificate image (or record card), its PDF, issuer,
+                        date, what it covers and links to the work that uses
+                        it. Each page's image is its primaryImageOfPage, with
+                        an ImageObject record (name, caption, size, thumbnail,
+                        creator) that names Sam Khalaf, and the image file
+                        itself carries IPTC/XMP credit metadata (creator,
+                        credit line, copyright, web statement = the page). A
+                        new certificate added to the credentials page (see
+                        "Add a certificate") needs a page too: copy the
+                        nearest credential-*.html, change the texts, image and
+                        PDF names, and add it to sitemap.xml with an
+                        <image:image> entry.
 - Site search:          Ctrl/Cmd+K or "/" opens a search over every page,
                         home section, project, article, glossary term and
                         certificate. The index is search.json, rebuilt by the
