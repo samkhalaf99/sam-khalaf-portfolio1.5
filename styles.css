@@ -102,6 +102,7 @@ strong,b{font-weight:600;color:var(--ink)}
 .eyebrow.no-rule::before{display:none}
 .lede{font-size:clamp(1.1rem,1.6vw,1.3rem);line-height:1.55;color:var(--ink-2);max-width:40rem}
 .lede-gap{margin-top:1.25rem}
+.disambiguation{margin-top:.9rem;max-width:40rem;font-size:.92rem;line-height:1.5;color:var(--ink-3)}
 .eyebrow-light{color:var(--gold)}
 .muted{color:var(--ink-3)}
 .small{font-size:.92rem}

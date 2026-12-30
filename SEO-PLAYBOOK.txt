@@ -9,7 +9,7 @@ and time. This file is the order to do things in and the text to paste.
 
 Three rules that apply to everything below
 - Use exactly the same name, title and city everywhere:
-      Sam Khalaf · Controls & SCADA Engineer · Litchfield Park, Arizona
+      Sam Khalaf · SCADA & Controls Engineer · West Valley of Phoenix, Arizona · samkhalaf.org
 - Link to https://samkhalaf.org (with https, no www) every time.
 - Where a profile has a "website" field, use it. A website field is a
   followed link on most networks; a URL in a bio paragraph often is not.
@@ -258,7 +258,7 @@ to a site that is new to it.
    - Channel > Customization > Basic info > Links: add samkhalaf.org as the
      first link (it then shows on the channel banner).
    - Channel description (paste):
-        Sam Khalaf, controls & SCADA engineer in Litchfield Park, Arizona.
+        Sam Khalaf, SCADA & controls engineer in the West Valley of Phoenix, Arizona.
         Ignition SCADA/HMI, PLC programming (Studio 5000, TIA Portal) and
         data center BMS/EMS. Projects and case studies: https://samkhalaf.org
    - On each of the three cell videos, edit the description to start with
@@ -356,7 +356,7 @@ ONGOING — CADENCE (the only thing that keeps working)
 READY-TO-PASTE BIOS (same facts, three lengths)
 -----------------------------------------------
 Short (bios with a character limit, GitHub, Gravatar):
-   Controls & SCADA engineer — Ignition SCADA/HMI, PLCs, data center
+   SCADA & Controls engineer — Ignition SCADA/HMI, PLCs, data center
    BMS/EMS. Ignition Gold Certified. Litchfield Park, AZ. samkhalaf.org
 
 Medium (YouTube, forum profiles):
