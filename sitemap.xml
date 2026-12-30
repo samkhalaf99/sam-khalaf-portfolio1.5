@@ -10,11 +10,23 @@
   </url>
   <url>
     <loc>https://samkhalaf.org/about.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-headshot-800.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-on-site-portrait.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://samkhalaf.org/photos.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-headshot-1600.jpg</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-headshot-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-on-site-portrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-on-site-portrait.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-on-site-portrait-square.jpg</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-on-site-portrait-square.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/resume.html</loc>
