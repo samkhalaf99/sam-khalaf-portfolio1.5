@@ -69,6 +69,12 @@ WHAT IS IN PLACE FOR SEARCH
   captions and figure captions name him too, and sitemap.xml lists the image
   of each credential page plus all 61 on credentials.html. See "GOOGLE
   IMAGES" in SEO-PLAYBOOK.txt for the Search Console steps.
+- www: https://www.samkhalaf.org/ currently serves the site as a second copy
+  instead of redirecting. The canonical tags already point to samkhalaf.org,
+  so nothing breaks, but one address is cleaner for Google. On Netlify the
+  _redirects file now sends www to the apex (301). On Cloudflare Pages that
+  file cannot do host-level redirects: add a Redirect Rule in the Cloudflare
+  dashboard (Rules > Redirect Rules > "Redirect from WWW to root").
 - IndexNow: the file 64bb84f9eed84e8bd36e1db7686f3cb6.txt at the site root is the IndexNow key
   (Bing, DuckDuckGo, Yandex, Naver read it). Keep it. To tell those engines
   about a changed page immediately, open in a browser:
