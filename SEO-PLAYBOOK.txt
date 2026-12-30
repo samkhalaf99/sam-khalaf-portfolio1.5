@@ -215,7 +215,7 @@ GitHub profile README (repository samkhalaf99/samkhalaf99, file README.md):
 
    - Portfolio and case studies: https://samkhalaf.org
    - Credentials (61): https://samkhalaf.org/credentials.html
-   - LinkedIn: https://www.linkedin.com/in/sam-khalaf-352b83169
+   - LinkedIn: https://www.linkedin.com/in/samkhalaf99
    - YouTube: https://www.youtube.com/@samkhalaf7607
 
 
@@ -224,7 +224,7 @@ WEEK 1 — PROFILE LINKS (the ones that matter most)
 Do these in order of weight. Each is a link from a site Google already trusts
 to a site that is new to it.
 
-1. LinkedIn (linkedin.com/in/sam-khalaf-352b83169)
+1. LinkedIn (linkedin.com/in/samkhalaf99)
    - Contact info > Website: https://samkhalaf.org  (type: Portfolio)
    - Featured: add a link card for https://samkhalaf.org and one for
      https://samkhalaf.org/project-ignition-scada-data-center-bms-ems.html
