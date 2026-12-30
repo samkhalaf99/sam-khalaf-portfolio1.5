@@ -216,7 +216,7 @@ GitHub profile README (repository samkhalaf99/samkhalaf99, file README.md):
    - Portfolio and case studies: https://samkhalaf.org
    - Credentials (61): https://samkhalaf.org/credentials.html
    - LinkedIn: https://www.linkedin.com/in/samkhalaf99
-   - YouTube: https://www.youtube.com/@samkhalaf7607
+   - YouTube: https://www.youtube.com/@samkhalaf99
 
 
 WEEK 1 — PROFILE LINKS (the ones that matter most)
@@ -254,7 +254,7 @@ to a site that is new to it.
      Résumé (Other) → samkhalaf.org/resume.html, Certifications (Other) →
      samkhalaf.org/credentials.html, Blog → samkhalaf.org/articles.html.
 
-2. YouTube (youtube.com/@samkhalaf7607)
+2. YouTube (youtube.com/@samkhalaf99)
    - Channel > Customization > Basic info > Links: add samkhalaf.org as the
      first link (it then shows on the channel banner).
    - Channel description (paste):

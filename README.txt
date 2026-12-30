@@ -95,7 +95,7 @@ WHAT IS IN PLACE FOR SEARCH
   MQTT, Robert Bosch GmbH, University of Michigan-Dearborn, Litchfield Park,
   Phoenix metro). That is how search engines connect "Sam Khalaf" to the
   right topics and places instead of guessing.
-- Your YouTube channel (youtube.com/@samkhalaf7607, which hosts the oil pan
+- Your YouTube channel (youtube.com/@samkhalaf99, which hosts the oil pan
   cell videos) is now in every Person sameAs list, in rel="me" links, on the
   contact card, in the footer and on the About page. Put samkhalaf.org in the
   channel's "About" links too; profile links in both directions are what
