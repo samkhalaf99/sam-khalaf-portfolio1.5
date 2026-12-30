@@ -69,6 +69,11 @@ WHAT IS IN PLACE FOR SEARCH
   captions and figure captions name him too, and sitemap.xml lists the image
   of each credential page plus all 61 on credentials.html. See "GOOGLE
   IMAGES" in SEO-PLAYBOOK.txt for the Search Console steps.
+- IndexNow: the file 64bb84f9eed84e8bd36e1db7686f3cb6.txt at the site root is the IndexNow key
+  (Bing, DuckDuckGo, Yandex, Naver read it). Keep it. To tell those engines
+  about a changed page immediately, open in a browser:
+  https://api.indexnow.org/indexnow?url=https://samkhalaf.org/PAGE.html&key=64bb84f9eed84e8bd36e1db7686f3cb6
+  Google does not use IndexNow; it needs Search Console.
 - sitemap.xml now carries video entries for the three YouTube videos on the
   oil pan cell page (thumbnail, title, description, player, uploader), which
   is what video rich results are built from.
