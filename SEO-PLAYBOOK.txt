@@ -88,6 +88,137 @@ Two things that would raise the quality of what Google shows:
   Learning certificate for Industrial Automation. They can replace the
   record cards, same file names, and the record cards stay a fallback.
 
+SOURCE CARDS IN GOOGLE'S AI ANSWER — HOW TO GET MANY OF THEM
+-------------------------------------------------------------
+Each card under Google's AI answer (the boxes with a site name, title and
+picture) is one indexed page that Google used as a source. For a name
+query Google runs several hidden searches — name + city, name +
+profession, name + linkedin, name + instagram, and so on — and cites the
+pages that rank for them. More cards for you means more pages, on more
+different trusted sites, that (a) carry your name in the title, (b) say
+the same profession and city, (c) have a picture and (d) link back to
+samkhalaf.org. The AI also quotes bios word for word (the "pharmacist and
+author" line in the answer for the other Sam Khalaf came straight from an
+Instagram bio), so every bio has to say what you do and where.
+
+The words to use everywhere, so the pages agree with each other:
+
+  One line (bio / tagline fields):
+    SCADA & Controls Engineer · Ignition Gold Certified · PLC/HMI and data
+    center BMS/EMS · Phoenix, Arizona · samkhalaf.org
+
+  Short paragraph (about fields):
+    Sam Khalaf is a SCADA and controls engineer in the West Valley of
+    Phoenix, Arizona: Ignition SCADA/HMI, Allen-Bradley and Siemens PLCs,
+    industrial networks and data center BMS/EMS. Ignition Gold Certified;
+    dual B.S.E. in electrical and computer engineering, University of
+    Michigan-Dearborn. Portfolio and case studies: https://samkhalaf.org
+
+  Same display name "Sam Khalaf", the same headshot
+  (assets/sam-khalaf-headshot-800.webp), the handle samkhalaf99 wherever
+  it is free, and no employer name in the bios (they outlive a job).
+
+Tier 1 — pages you already have; make each one a card (one evening)
+1. LinkedIn: public profile visibility on (Settings > Visibility > Edit
+   your public profile: visible to everyone, all sections). Headline with
+   the profession and city; the website slots, About line and credential
+   URLs from WEEK 1 below.
+2. Instagram @samkhalaf99: account public, the Name field "Sam Khalaf"
+   (not only the handle), bio = the one line, link samkhalaf.org. Turn on
+   Threads with the same handle; the bio copies over and
+   threads.net/@samkhalaf99 is a second card.
+3. YouTube: channel name "Sam Khalaf" (not the default), description = the
+   paragraph, links; each video title ends "| Sam Khalaf", the first line
+   of each description is the case-study link, and at least one video
+   gets a custom thumbnail with your face. Video cards carry a picture
+   and a date, which Google likes to show.
+4. GitHub samkhalaf99: name, bio = the one line, location, website,
+   headshot as avatar. Create the profile README repository
+   samkhalaf99/samkhalaf99 with the text at the end of this section, and
+   give the portfolio repository the description "Portfolio of Sam
+   Khalaf, SCADA & controls engineer — samkhalaf.org" plus its website
+   field. GitHub profile and repository pages rank on their own.
+5. Wikipedia user page: done. Add the headshot through Wikimedia Commons
+   (upload as your own work, file name "Sam Khalaf, SCADA engineer
+   (2026).jpg", description = the paragraph). The Commons file page is a
+   card with a picture in its own right.
+
+Tier 2 — profiles worth creating (same name, headshot, one line, link;
+about ten minutes each)
+6. X: @samkhalaf99, even with three posts (the site, the Ignition case
+   study, the oil pan video). X profiles are cited often; the answer you
+   screenshotted showed one for another Sam Khalaf.
+7. Gravatar (gravatar.com/samkhalaf99): the cleanest "about" card there
+   is, and it feeds the avatar on hundreds of other sites.
+8. Linktree or About.me (linktr.ee/samkhalaf99): one page with all the
+   links; Google shows these as cards for name queries.
+9. Inductive Automation forum (forum.inductiveautomation.com): real name,
+   headshot and website in the profile, then ask or answer questions under
+   your name. It is the vendor's own domain — exactly what Google reaches
+   for when it searches "Sam Khalaf Ignition".
+10. Speaker Deck or SlideShare: upload the consulting carousel
+    (carousel-v2.pdf) as "Sam Khalaf — remote PLC/SCADA/HMI services" and
+    the Ignition case study as a short deck. Decks are cards with a
+    picture.
+11. Medium (medium.com/@samkhalaf99): republish the site's articles
+    through Medium's import tool, which sets the canonical link back to
+    samkhalaf.org, with "Originally published at samkhalaf.org" at the
+    end. Each is a dated card with your byline. LinkedIn Articles work
+    the same way.
+12. Crunchbase, Credly, ORCID: skip unless there is a reason (no company
+    page, no badges issued there, no publications).
+
+Tier 3 — the certificate pages on the issuers' own sites (33 cards'
+worth, and they already exist)
+Coursera (9), Udemy (12), LinkedIn Learning (11) and Microsoft/LinkedIn (1)
+each publish a public verification page for your certificate, with your
+name in the title, on their own domain. They only need to be linked:
+  - Coursera: Accomplishments > the certificate > the verify link
+    (coursera.org/verify/…)
+  - Udemy: My learning > the course > Certificate > "Certificate url"
+    (ude.my/UC-…)
+  - LinkedIn Learning: Me > Learning history > the certificate
+    (linkedin.com/learning/certificates/…)
+Send the links and they get: a "Verify with the issuer" link on each
+credential page here, the credential URL field in LinkedIn's Licenses &
+certifications, and an entry in the page's structured data, so Google
+crawls them and attributes them to you.
+
+Tier 4 — pages other people write about you (the strongest cards; ask)
+13. UM-Dearborn alumni spotlight (CECS alumni relations): Ignition Gold
+    two years out, data center BMS/EMS, the move to Arizona.
+14. United Way: a "meet our volunteer webmaster" post, or a line on the
+    volunteer page that links to samkhalaf.org.
+15. A team page or bio wherever you work, with the site linked.
+16. A podcast or community talk (Manufacturing Hub, Automation Ladies, an
+    ICC lightning talk): the episode page is a dated card with a picture.
+17. Phoenix Business Journal "People on the Move" or AZ Big Media people
+    news when you start a new role.
+
+Wire-up on the site: every new profile goes into the Person record's
+sameAs list (home page and About page) and into humans.txt, so Google
+sees one entity behind all of them. Send the URLs as you create them.
+
+What to expect: existing profiles refresh in days; new accounts take a
+few weeks to be trusted; the AI answer re-forms once five to ten pages
+agree on "Sam Khalaf, SCADA and controls engineer, Phoenix". A Knowledge
+Panel can follow from the same consistency — if one appears, claim it
+from its "Claim this knowledge panel" link.
+
+GitHub profile README (repository samkhalaf99/samkhalaf99, file README.md):
+
+   # Sam Khalaf
+
+   SCADA & Controls Engineer in the West Valley of Phoenix, Arizona:
+   Ignition SCADA/HMI, Allen-Bradley and Siemens PLCs, industrial networks
+   and data center BMS/EMS. Ignition Gold Certified.
+
+   - Portfolio and case studies: https://samkhalaf.org
+   - Credentials (61): https://samkhalaf.org/credentials.html
+   - LinkedIn: https://www.linkedin.com/in/sam-khalaf-352b83169
+   - YouTube: https://www.youtube.com/@samkhalaf7607
+
+
 WEEK 1 — PROFILE LINKS (the ones that matter most)
 --------------------------------------------------
 Do these in order of weight. Each is a link from a site Google already trusts
