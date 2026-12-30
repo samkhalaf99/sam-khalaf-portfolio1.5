@@ -1,6 +1,11 @@
 SEO PLAYBOOK FOR SAMKHALAF.ORG
 ==============================
 
+URL NOTE (Dec 30, 2026): every address on the site is extensionless
+(https://samkhalaf.org/about, /resume, /credentials, /credential-<name>).
+Use these forms in every profile link, post and Search Console request; the
+old .html addresses 301 to them. Details: README.txt, URL CONVENTION.
+
 Everything on the site itself is done: seventeen indexable pages, structured
 data on every one, Lighthouse 100s, sitemaps for pages, images and videos.
 What decides whether "Sam Khalaf" shows samkhalaf.org first is now OFF the
@@ -21,10 +26,10 @@ WEEK 1 — INDEXING (30 minutes)
    with the DNS TXT record. Submit https://samkhalaf.org/sitemap.xml. Then
    URL Inspection > Request indexing for these, in this order:
       https://samkhalaf.org/
-      https://samkhalaf.org/about.html
-      https://samkhalaf.org/resume.html
-      https://samkhalaf.org/credentials.html
-      https://samkhalaf.org/articles.html
+      https://samkhalaf.org/about
+      https://samkhalaf.org/resume
+      https://samkhalaf.org/credentials
+      https://samkhalaf.org/articles
    (Google limits requests per day; do the rest the next day.)
 2. Bing Webmaster Tools: "Import from Google Search Console", then submit the
    sitemap. Bing also feeds DuckDuckGo and ChatGPT search.
@@ -50,20 +55,20 @@ every one of the 61 credentials:
     with name, caption, size, thumbnail and creator, and IPTC/XMP metadata
     inside each file (creator, credit, copyright, web statement = the page);
   - sitemap.xml lists each credential page's image and all 61 images on
-    credentials.html (135 image entries in all).
+    credentials.html, served at /credentials (135 image entries in all).
 
 What to do, in Search Console (search.google.com/search-console):
 1. Sitemaps: open the samkhalaf.org sitemap entry and submit
    https://samkhalaf.org/sitemap.xml again, so Google sees the new lastmod
    dates and image entries.
-2. URL Inspection > "Request indexing" for https://samkhalaf.org/credentials.html
+2. URL Inspection > "Request indexing" for https://samkhalaf.org/credentials
    first, then the credential pages you care about most, a few per day
    (Google allows roughly ten requests a day):
-      https://samkhalaf.org/credential-ignition-gold.html
-      https://samkhalaf.org/credential-ignition-core.html
-      https://samkhalaf.org/credential-procore-superintendent.html
-      https://samkhalaf.org/credential-procore-admin-series.html
-      https://samkhalaf.org/credential-osha-10-hour.html
+      https://samkhalaf.org/credential-ignition-gold
+      https://samkhalaf.org/credential-ignition-core
+      https://samkhalaf.org/credential-procore-superintendent
+      https://samkhalaf.org/credential-procore-admin-series
+      https://samkhalaf.org/credential-osha-10-hour
    The rest are reached through the sitemap and the links on the
    credentials page; they do not all need a manual request.
 3. After two to four weeks: Performance > Search type: Image shows which
@@ -214,7 +219,7 @@ GitHub profile README (repository samkhalaf99/samkhalaf99, file README.md):
    and data center BMS/EMS. Ignition Gold Certified.
 
    - Portfolio and case studies: https://samkhalaf.org
-   - Credentials (61): https://samkhalaf.org/credentials.html
+   - Credentials (61): https://samkhalaf.org/credentials
    - LinkedIn: https://www.linkedin.com/in/samkhalaf99
    - YouTube: https://www.youtube.com/@samkhalaf99
 
@@ -227,15 +232,15 @@ to a site that is new to it.
 1. LinkedIn (linkedin.com/in/samkhalaf99)
    - Contact info > Website: https://samkhalaf.org  (type: Portfolio)
    - Featured: add a link card for https://samkhalaf.org and one for
-     https://samkhalaf.org/project-ignition-scada-data-center-bms-ems.html
+     https://samkhalaf.org/project-ignition-scada-data-center-bms-ems
    - About: end it with "Portfolio and case studies: samkhalaf.org"
    - Each Experience entry's description: add "Case study: samkhalaf.org/
      projects/..." where one exists (Bosch and RoviSys → the Ignition one).
    - Licenses & certifications: every certificate now has its own page, and
      that page is the credential URL to paste into LinkedIn, for example
-     https://samkhalaf.org/credential-ignition-gold.html
-     https://samkhalaf.org/credential-ignition-core.html
-     https://samkhalaf.org/credential-procore-superintendent.html
+     https://samkhalaf.org/credential-ignition-gold
+     https://samkhalaf.org/credential-ignition-core
+     https://samkhalaf.org/credential-procore-superintendent
      (open the credentials page, click a certificate's title, copy the
      address). Each page shows the certificate, its PDF and the issuer, so a
      recruiter who clicks lands on proof rather than a download. Those pages
@@ -251,8 +256,8 @@ to a site that is new to it.
      https://www.linkedin.com/post-inspector/ once to refresh it.
 
    - LinkedIn website slots (Contact info): Portfolio → samkhalaf.org,
-     Résumé (Other) → samkhalaf.org/resume.html, Certifications (Other) →
-     samkhalaf.org/credentials.html, Blog → samkhalaf.org/articles.html.
+     Résumé (Other) → samkhalaf.org/resume, Certifications (Other) →
+     samkhalaf.org/credentials, Blog → samkhalaf.org/articles.
 
 2. YouTube (youtube.com/@samkhalaf99)
    - Channel > Customization > Basic info > Links: add samkhalaf.org as the
@@ -263,7 +268,7 @@ to a site that is new to it.
         data center BMS/EMS. Projects and case studies: https://samkhalaf.org
    - On each of the three cell videos, edit the description to start with
      the case-study link:
-        https://samkhalaf.org/project-siemens-s7-1500-plc-oil-pan-fastening-traceability-cell.html
+        https://samkhalaf.org/project-siemens-s7-1500-plc-oil-pan-fastening-traceability-cell
    - Rename the first video (its title is currently a date): suggested
         "Siemens S7-1500 oil pan fastening & traceability cell | PLC, HMI, SCADA demo"
 
@@ -311,7 +316,7 @@ shows):
 Cross-post ONE article to LinkedIn Articles (not a post, the long-form
 Article feature) two weeks later, pasting the full text of
 "Why a good HMI is mostly gray" and ending with:
-   Originally published at https://samkhalaf.org/article-why-a-good-hmi-is-mostly-gray.html
+   Originally published at https://samkhalaf.org/article-why-a-good-hmi-is-mostly-gray
 That line is what tells Google which copy is the original.
 
 

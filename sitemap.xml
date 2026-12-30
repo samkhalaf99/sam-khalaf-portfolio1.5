@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://samkhalaf.org/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-headshot-800.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/og-image.png</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/about.html</loc>
+    <loc>https://samkhalaf.org/about</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -17,7 +17,7 @@
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-on-site-portrait.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/photos.html</loc>
+    <loc>https://samkhalaf.org/photos</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -29,14 +29,14 @@
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-on-site-portrait-square.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/resume.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/resume</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credentials.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credentials</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ignition-gold-certificate.webp</image:loc></image:image>
@@ -102,15 +102,15 @@
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-starweaver-matlab-simulink-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/project-ignition-scada-data-center-bms-ems.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/project-ignition-scada-data-center-bms-ems</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/ignition-overview-full-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/project-siemens-s7-1500-plc-oil-pan-fastening-traceability-cell.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/project-siemens-s7-1500-plc-oil-pan-fastening-traceability-cell</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/cell-tia-main-800.webp</image:loc></image:image>
@@ -143,502 +143,502 @@
     </video:video>
   </url>
   <url>
-    <loc>https://samkhalaf.org/project-industrial-networking-vlan-switching-labs.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/project-industrial-networking-vlan-switching-labs</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/net-ring-927.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/project-emc-testing-oscilloscope-vna-measurements.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/project-emc-testing-oscilloscope-vna-measurements</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/emc-scope-800.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/project-connected-plant-iiot-concept.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/project-connected-plant-iiot-concept</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/iiot-three-steps-800.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/projects.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/projects</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://samkhalaf.org/glossary.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/glossary</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://samkhalaf.org/west-valley-phoenix.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/west-valley-phoenix</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-480.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/articles.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/articles</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://samkhalaf.org/article-why-a-good-hmi-is-mostly-gray.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/article-why-a-good-hmi-is-mostly-gray</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/cell-dashboard-1600.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/article-one-timer-script-per-subsystem-ignition-gateway-simulation.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/article-one-timer-script-per-subsystem-ignition-gateway-simulation</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/ignition-overview-full-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/article-a-verification-table-for-every-project.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/article-a-verification-table-for-every-project</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/barcode-history-1500.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/article-four-switched-topologies-one-vlan-packet-tracer-labs.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://samkhalaf.org/article-four-switched-topologies-one-vlan-packet-tracer-labs</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/net-ring-927.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-ignition-gold.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-ignition-gold</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ignition-gold-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-ignition-core.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-ignition-core</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ignition-core-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-ignition-credential-83.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-ignition-credential-83</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ignition-credential-83-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-procore-pm-core-tools.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-procore-pm-core-tools</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-pm-core-tools-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-procore-pm-project-management.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-procore-pm-project-management</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-pm-project-management-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-procore-pm-financial-management.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-procore-pm-financial-management</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-pm-financial-management-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-procore-pm-quality-safety.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-procore-pm-quality-safety</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-pm-quality-safety-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-procore-pm-resource-planning.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-procore-pm-resource-planning</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-pm-resource-planning-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-procore-pm-resource-tracking.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-procore-pm-resource-tracking</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-pm-resource-tracking-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-procore-superintendent.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-procore-superintendent</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-superintendent-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-procore-admin-1.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-procore-admin-1</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-admin-1-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-procore-admin-2.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-procore-admin-2</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-admin-2-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-procore-admin-3.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-procore-admin-3</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-admin-3-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-procore-admin-series.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-procore-admin-series</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-admin-series-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-bluebeam-revu-essentials.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-bluebeam-revu-essentials</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-revu-essentials-credential.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-engineers.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-engineers</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-engineers-credential.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-1.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-1</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-1-credential.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-2.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-2</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-2-credential.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-3.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-3</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-3-credential.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-estimators.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-estimators</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-estimators-credential.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-bluebeam-studio-sessions-for-administrators.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-bluebeam-studio-sessions-for-administrators</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-studio-sessions-for-administrators-credential.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-bluebeam-document-editing-and-manipulation.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-bluebeam-document-editing-and-manipulation</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-document-editing-and-manipulation-credential.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-bluebeam-processing-document-content.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-bluebeam-processing-document-content</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-processing-document-content-credential.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-bluebeam-form-editing-and-creation.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-bluebeam-form-editing-and-creation</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-form-editing-and-creation-credential.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-nachi-fd-operation-programming.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-nachi-fd-operation-programming</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-nachi-fd-operation-programming-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-nachi-ax-plc-io.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-nachi-ax-plc-io</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-nachi-ax-plc-io-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-osha-10-hour.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-osha-10-hour</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-osha-10-hour-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-networking-fundamentals.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-networking-fundamentals</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-networking-fundamentals-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-rslogix-5000.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-rslogix-5000</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-rslogix-5000-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-bacnet.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-bacnet</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-bacnet-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-chilled-water-piping.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-chilled-water-piping</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-chilled-water-piping-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-plcopen-motion.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-plcopen-motion</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-plcopen-motion-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-studio-5000-basic.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-studio-5000-basic</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-studio-5000-basic-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-studio-5000-advanced.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-studio-5000-advanced</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-studio-5000-advanced-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-vfd-wire-program.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-vfd-wire-program</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-vfd-wire-program-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-powerflex-525.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-powerflex-525</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-powerflex-525-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-wincc-scada.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-wincc-scada</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-wincc-scada-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-g120-vfd.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-g120-vfd</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-g120-vfd-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-udemy-s7-1200-hmi.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-udemy-s7-1200-hmi</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-s7-1200-hmi-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-linkedin-electronics-foundations.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-linkedin-electronics-foundations</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-linkedin-electronics-foundations-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-linkedin-plc-memory.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-linkedin-plc-memory</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-linkedin-plc-memory-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-linkedin-plc-sequencer.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-linkedin-plc-sequencer</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-linkedin-plc-sequencer-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-linkedin-plc-ladder-1.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-linkedin-plc-ladder-1</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-linkedin-plc-ladder-1-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-linkedin-plc-ladder-2.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-linkedin-plc-ladder-2</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-linkedin-plc-ladder-2-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-linkedin-learning-industrial-automation.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-linkedin-learning-industrial-automation</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-linkedin-learning-industrial-automation-credential.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-linkedin-android-kotlin.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-linkedin-android-kotlin</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-linkedin-android-kotlin-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-linkedin-it-automation.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-linkedin-it-automation</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-linkedin-it-automation-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-linkedin-software-architecture-foundations.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-linkedin-software-architecture-foundations</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-linkedin-software-architecture-foundations-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-linkedin-developer-to-architect.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-linkedin-developer-to-architect</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-linkedin-developer-to-architect-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-linkedin-assembly-language.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-linkedin-assembly-language</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-linkedin-assembly-language-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-ibm-machine-learning-python.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-ibm-machine-learning-python</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ibm-machine-learning-python-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-ibm-software-engineering.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-ibm-software-engineering</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ibm-software-engineering-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-ibm-python-data-science.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-ibm-python-data-science</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ibm-python-data-science-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-ibm-intro-ai.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-ibm-intro-ai</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ibm-intro-ai-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-ibm-prompt-engineering.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-ibm-prompt-engineering</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ibm-prompt-engineering-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-ibm-ai-chatbots.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-ibm-ai-chatbots</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ibm-ai-chatbots-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-ibm-what-is-data-science.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-ibm-what-is-data-science</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ibm-what-is-data-science-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-google-data-everywhere.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-google-data-everywhere</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-google-data-everywhere-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-google-data-driven-decisions.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-google-data-driven-decisions</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-google-data-driven-decisions-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-microsoft-career-essentials.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-microsoft-career-essentials</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-microsoft-career-essentials-certificate.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://samkhalaf.org/credential-starweaver-matlab-simulink.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://samkhalaf.org/credential-starweaver-matlab-simulink</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-starweaver-matlab-simulink-certificate.webp</image:loc></image:image>

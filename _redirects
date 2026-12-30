@@ -1,2 +1,87 @@
-# Netlify: send www to the apex domain (Cloudflare Pages ignores host-level lines here; use a Redirect Rule there).
+# Netlify redirect rules. First match wins; `!` forces the rule even though the .html file exists.
+#
+# 1. www -> apex (Cloudflare Pages ignores host-level lines here; use a Redirect Rule there).
 https://www.samkhalaf.org/*  https://samkhalaf.org/:splat  301!
+
+# 2. Canonical URLs are extensionless (/about, not /about.html). Every page's old .html
+#    address 301s to the clean one so Google sees a single URL per page.
+#    ADD A LINE HERE FOR EVERY NEW PAGE (see README.txt, "URL CONVENTION").
+/index.html  /  301!
+/about.html  /about  301!
+/article-a-verification-table-for-every-project.html  /article-a-verification-table-for-every-project  301!
+/article-four-switched-topologies-one-vlan-packet-tracer-labs.html  /article-four-switched-topologies-one-vlan-packet-tracer-labs  301!
+/article-one-timer-script-per-subsystem-ignition-gateway-simulation.html  /article-one-timer-script-per-subsystem-ignition-gateway-simulation  301!
+/article-why-a-good-hmi-is-mostly-gray.html  /article-why-a-good-hmi-is-mostly-gray  301!
+/articles.html  /articles  301!
+/credential-bluebeam-document-editing-and-manipulation.html  /credential-bluebeam-document-editing-and-manipulation  301!
+/credential-bluebeam-form-editing-and-creation.html  /credential-bluebeam-form-editing-and-creation  301!
+/credential-bluebeam-processing-document-content.html  /credential-bluebeam-processing-document-content  301!
+/credential-bluebeam-revu-essentials.html  /credential-bluebeam-revu-essentials  301!
+/credential-bluebeam-start-using-bluebeam-for-engineers.html  /credential-bluebeam-start-using-bluebeam-for-engineers  301!
+/credential-bluebeam-start-using-bluebeam-for-estimators.html  /credential-bluebeam-start-using-bluebeam-for-estimators  301!
+/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-1.html  /credential-bluebeam-start-using-bluebeam-for-project-managers-tier-1  301!
+/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-2.html  /credential-bluebeam-start-using-bluebeam-for-project-managers-tier-2  301!
+/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-3.html  /credential-bluebeam-start-using-bluebeam-for-project-managers-tier-3  301!
+/credential-bluebeam-studio-sessions-for-administrators.html  /credential-bluebeam-studio-sessions-for-administrators  301!
+/credential-google-data-driven-decisions.html  /credential-google-data-driven-decisions  301!
+/credential-google-data-everywhere.html  /credential-google-data-everywhere  301!
+/credential-ibm-ai-chatbots.html  /credential-ibm-ai-chatbots  301!
+/credential-ibm-intro-ai.html  /credential-ibm-intro-ai  301!
+/credential-ibm-machine-learning-python.html  /credential-ibm-machine-learning-python  301!
+/credential-ibm-prompt-engineering.html  /credential-ibm-prompt-engineering  301!
+/credential-ibm-python-data-science.html  /credential-ibm-python-data-science  301!
+/credential-ibm-software-engineering.html  /credential-ibm-software-engineering  301!
+/credential-ibm-what-is-data-science.html  /credential-ibm-what-is-data-science  301!
+/credential-ignition-core.html  /credential-ignition-core  301!
+/credential-ignition-credential-83.html  /credential-ignition-credential-83  301!
+/credential-ignition-gold.html  /credential-ignition-gold  301!
+/credential-linkedin-android-kotlin.html  /credential-linkedin-android-kotlin  301!
+/credential-linkedin-assembly-language.html  /credential-linkedin-assembly-language  301!
+/credential-linkedin-developer-to-architect.html  /credential-linkedin-developer-to-architect  301!
+/credential-linkedin-electronics-foundations.html  /credential-linkedin-electronics-foundations  301!
+/credential-linkedin-it-automation.html  /credential-linkedin-it-automation  301!
+/credential-linkedin-learning-industrial-automation.html  /credential-linkedin-learning-industrial-automation  301!
+/credential-linkedin-plc-ladder-1.html  /credential-linkedin-plc-ladder-1  301!
+/credential-linkedin-plc-ladder-2.html  /credential-linkedin-plc-ladder-2  301!
+/credential-linkedin-plc-memory.html  /credential-linkedin-plc-memory  301!
+/credential-linkedin-plc-sequencer.html  /credential-linkedin-plc-sequencer  301!
+/credential-linkedin-software-architecture-foundations.html  /credential-linkedin-software-architecture-foundations  301!
+/credential-microsoft-career-essentials.html  /credential-microsoft-career-essentials  301!
+/credential-nachi-ax-plc-io.html  /credential-nachi-ax-plc-io  301!
+/credential-nachi-fd-operation-programming.html  /credential-nachi-fd-operation-programming  301!
+/credential-osha-10-hour.html  /credential-osha-10-hour  301!
+/credential-procore-admin-1.html  /credential-procore-admin-1  301!
+/credential-procore-admin-2.html  /credential-procore-admin-2  301!
+/credential-procore-admin-3.html  /credential-procore-admin-3  301!
+/credential-procore-admin-series.html  /credential-procore-admin-series  301!
+/credential-procore-pm-core-tools.html  /credential-procore-pm-core-tools  301!
+/credential-procore-pm-financial-management.html  /credential-procore-pm-financial-management  301!
+/credential-procore-pm-project-management.html  /credential-procore-pm-project-management  301!
+/credential-procore-pm-quality-safety.html  /credential-procore-pm-quality-safety  301!
+/credential-procore-pm-resource-planning.html  /credential-procore-pm-resource-planning  301!
+/credential-procore-pm-resource-tracking.html  /credential-procore-pm-resource-tracking  301!
+/credential-procore-superintendent.html  /credential-procore-superintendent  301!
+/credential-starweaver-matlab-simulink.html  /credential-starweaver-matlab-simulink  301!
+/credential-udemy-bacnet.html  /credential-udemy-bacnet  301!
+/credential-udemy-chilled-water-piping.html  /credential-udemy-chilled-water-piping  301!
+/credential-udemy-g120-vfd.html  /credential-udemy-g120-vfd  301!
+/credential-udemy-networking-fundamentals.html  /credential-udemy-networking-fundamentals  301!
+/credential-udemy-plcopen-motion.html  /credential-udemy-plcopen-motion  301!
+/credential-udemy-powerflex-525.html  /credential-udemy-powerflex-525  301!
+/credential-udemy-rslogix-5000.html  /credential-udemy-rslogix-5000  301!
+/credential-udemy-s7-1200-hmi.html  /credential-udemy-s7-1200-hmi  301!
+/credential-udemy-studio-5000-advanced.html  /credential-udemy-studio-5000-advanced  301!
+/credential-udemy-studio-5000-basic.html  /credential-udemy-studio-5000-basic  301!
+/credential-udemy-vfd-wire-program.html  /credential-udemy-vfd-wire-program  301!
+/credential-udemy-wincc-scada.html  /credential-udemy-wincc-scada  301!
+/credentials.html  /credentials  301!
+/glossary.html  /glossary  301!
+/photos.html  /photos  301!
+/project-connected-plant-iiot-concept.html  /project-connected-plant-iiot-concept  301!
+/project-emc-testing-oscilloscope-vna-measurements.html  /project-emc-testing-oscilloscope-vna-measurements  301!
+/project-ignition-scada-data-center-bms-ems.html  /project-ignition-scada-data-center-bms-ems  301!
+/project-industrial-networking-vlan-switching-labs.html  /project-industrial-networking-vlan-switching-labs  301!
+/project-siemens-s7-1500-plc-oil-pan-fastening-traceability-cell.html  /project-siemens-s7-1500-plc-oil-pan-fastening-traceability-cell  301!
+/projects.html  /projects  301!
+/resume.html  /resume  301!
+/west-valley-phoenix.html  /west-valley-phoenix  301!

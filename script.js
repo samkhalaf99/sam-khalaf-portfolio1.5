@@ -325,7 +325,7 @@
      ------------------------------------------------------------------------ */
   const headerInner = $('.header-inner');
   if (headerInner && typeof HTMLDialogElement === 'function') {
-    const root = './';
+    const root = '';  // search.json paths are root-relative (/about, /#demo)
     const isMac = /Mac|iPhone|iPad/.test(navigator.platform || '');
     const btn = document.createElement('button');
     btn.type = 'button'; btn.className = 'search-btn'; btn.title = 'Search the site';
@@ -343,7 +343,7 @@
     const input = $('input', dlg), list = $('.search-results', dlg), hint = $('.search-hint', dlg);
     let index = null, loading = null, active = -1, results = [];
 
-    const load = () => loading || (loading = fetch(root + 'search.json').then(r => r.json()).then(data => { index = data; return data; }).catch(() => { index = []; return index; }));
+    const load = () => loading || (loading = fetch('/search.json').then(r => r.json()).then(data => { index = data; return data; }).catch(() => { index = []; return index; }));
     const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     const score = (entry, tokens) => {
       const t = norm(entry.t), s = norm(entry.s || ''), k = norm(entry.k || '');

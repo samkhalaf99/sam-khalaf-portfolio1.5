@@ -2,39 +2,39 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Articles by Sam Khalaf</title>
-    <link>https://samkhalaf.org/articles.html</link>
+    <link>https://samkhalaf.org/articles</link>
     <atom:link href="https://samkhalaf.org/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Technical articles by Sam Khalaf, SCADA and controls engineer in the West Valley of Phoenix, Arizona: HMI design, Ignition, commissioning, industrial networking.</description>
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Dec 2026 09:00:00 -0700</lastBuildDate>
     <item>
       <title>Why a good HMI is mostly gray</title>
-      <link>https://samkhalaf.org/article-why-a-good-hmi-is-mostly-gray.html</link>
-      <guid isPermaLink="true">https://samkhalaf.org/article-why-a-good-hmi-is-mostly-gray.html</guid>
+      <link>https://samkhalaf.org/article-why-a-good-hmi-is-mostly-gray</link>
+      <guid isPermaLink="true">https://samkhalaf.org/article-why-a-good-hmi-is-mostly-gray</guid>
       <pubDate>Mon, 28 Dec 2026 09:00:00 -0700</pubDate>
       <description>High-performance HMI conventions explained by Sam Khalaf through his interactive data center demo: normal in gray, color only for alarms, three-way alarm coding, analog bars with a normal band, deadbands, stale-data marking and acknowledge behavior.</description>
       <author>samkhalaf99@gmail.com (Sam Khalaf)</author>
     </item>
     <item>
       <title>One timer script per subsystem: structuring a Gateway simulation in Ignition</title>
-      <link>https://samkhalaf.org/article-one-timer-script-per-subsystem-ignition-gateway-simulation.html</link>
-      <guid isPermaLink="true">https://samkhalaf.org/article-one-timer-script-per-subsystem-ignition-gateway-simulation.html</guid>
+      <link>https://samkhalaf.org/article-one-timer-script-per-subsystem-ignition-gateway-simulation</link>
+      <guid isPermaLink="true">https://samkhalaf.org/article-one-timer-script-per-subsystem-ignition-gateway-simulation</guid>
       <pubDate>Mon, 28 Dec 2026 09:00:00 -0700</pubDate>
       <description>How Sam Khalaf structured the Ignition Gateway simulation behind a data center BMS/EMS prototype: seven timer scripts, one shared script library, batched tag writes, a domain-organized tag folder and per-group logging that makes failures visible.</description>
       <author>samkhalaf99@gmail.com (Sam Khalaf)</author>
     </item>
     <item>
       <title>A verification table for every project</title>
-      <link>https://samkhalaf.org/article-a-verification-table-for-every-project.html</link>
-      <guid isPermaLink="true">https://samkhalaf.org/article-a-verification-table-for-every-project.html</guid>
+      <link>https://samkhalaf.org/article-a-verification-table-for-every-project</link>
+      <guid isPermaLink="true">https://samkhalaf.org/article-a-verification-table-for-every-project</guid>
       <pubDate>Mon, 28 Dec 2026 09:00:00 -0700</pubDate>
       <description>Why every engineering project on samkhalaf.org ends with a test condition / expected / observed / evidence table, how the limits are stated next to the evidence, and why simulation results are labelled as such. By Sam Khalaf.</description>
       <author>samkhalaf99@gmail.com (Sam Khalaf)</author>
     </item>
     <item>
       <title>Four switched topologies, one VLAN: what the Packet Tracer labs showed</title>
-      <link>https://samkhalaf.org/article-four-switched-topologies-one-vlan-packet-tracer-labs.html</link>
-      <guid isPermaLink="true">https://samkhalaf.org/article-four-switched-topologies-one-vlan-packet-tracer-labs.html</guid>
+      <link>https://samkhalaf.org/article-four-switched-topologies-one-vlan-packet-tracer-labs</link>
+      <guid isPermaLink="true">https://samkhalaf.org/article-four-switched-topologies-one-vlan-packet-tracer-labs</guid>
       <pubDate>Mon, 28 Dec 2026 09:00:00 -0700</pubDate>
       <description>Ring, partial mesh, linear and star topologies on Catalyst 2960 switches with VLAN 10 and 802.1Q trunks: root-bridge placement, Rapid PVST+ blocking ports, a native VLAN mismatch and why layer 2 matters for BACnet/IP and Modbus TCP. By Sam Khalaf.</description>
       <author>samkhalaf99@gmail.com (Sam Khalaf)</author>
