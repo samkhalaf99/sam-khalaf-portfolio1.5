@@ -1,0 +1,2 @@
+# Netlify: send www to the apex domain (Cloudflare Pages ignores host-level lines here; use a Redirect Rule there).
+https://www.samkhalaf.org/*  https://samkhalaf.org/:splat  301!
