@@ -242,12 +242,12 @@ dialog.search::backdrop{background:rgba(22,21,19,.42);-webkit-backdrop-filter:bl
 /* logo strip */
 .logos{padding:1.75rem 0 0}
 .logos p{text-align:center;font:500 .72rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4);margin-bottom:1.5rem}
-.logos ul{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1.25rem 2.75rem}
+.logos ul{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1.25rem clamp(1.1rem,2.2vw,2.75rem)}
 .logos a{display:inline-flex;align-items:center;gap:.5rem;opacity:.55;filter:grayscale(1);transition:opacity .25s,filter .25s;text-decoration:none;color:var(--ink)}
 .logos a:hover{opacity:1;filter:none}
-.logos img{height:1.6rem;width:auto;max-width:8rem;object-fit:contain}
+.logos img{height:clamp(1.2rem,1.9vw,1.6rem);width:auto;max-width:8rem;object-fit:contain}
 .logos .logo-text{font-weight:600;font-size:.95rem;letter-spacing:-.01em}
-.logos img.tall{height:2.1rem}
+.logos img.tall{height:clamp(1.6rem,2.5vw,2.1rem)}
 
 /* ---------- 7. Sections and shared components ---------- */
 .section{padding:clamp(4rem,9vw,7.5rem) 0}
@@ -1174,3 +1174,4 @@ h3,h4{color:var(--ink)}
 @media(max-width:47.99rem){.tl-years span.tl-move{display:block}.tl-years .tl-move em{font-size:.54rem;letter-spacing:.06em}.tl-years .tl-move .tl-long{display:none}.tl-years .tl-move .tl-short{display:inline}}
 @media(min-width:48rem){.tl-years .tl-move .tl-long{display:inline}.tl-years .tl-move .tl-short{display:none}}
 @media(max-width:47.99rem){.tl-years .tl-move::before{display:none}}
+@media(max-width:65.6rem){.logos ul{max-width:38rem;margin-inline:auto}}

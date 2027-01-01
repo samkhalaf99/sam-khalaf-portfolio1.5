@@ -11,7 +11,7 @@ CHANGES IN VERSION 18 (January 1, 2027)
 - New issuer group "Bosch" (certs-bosch) with two training certificates from
   December 7, 2026: Oracle Primavera P6 PPM Professional Advanced Features and
   Oracle Database XE 11gR2 Jump Start Guide. Square issuer logo:
-  assets/logo-bosch-mark.webp. Counts are now 63 credentials / 60 in the PDF
+  assets/logo-bosch-mark.webp. Counts are now 63 credentials / 61 in the PDF
   bundle, whose cover sheet was rebuilt (two columns, Bluebeam and Bosch listed).
 - Form Editing and Creation, and the two Bosch certificates, come from
   484 px screenshots upscaled to 1600 px; replace them from PDFs when available
@@ -243,7 +243,7 @@ COMMON EDITS
                         form as its neighbours ("Sam Khalaf's <name>
                         certificate (<issuer>, <Mon YYYY>)"), and update the
                         counts (the issuer line, the "All 63" summary, the
-                        "63" in the facts strip, "All 60 certificates" on the
+                        "63" in the facts strip, "All 61 certificates" on the
                         download block). A credential that was issued
                         digitally with no certificate picture gets a record
                         card instead (assets/sam-khalaf-<slug>-credential.webp,
