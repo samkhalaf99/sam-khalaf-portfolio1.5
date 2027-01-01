@@ -49,6 +49,8 @@ https://www.samkhalaf.org/*  https://samkhalaf.org/:splat  301!
 /credential-microsoft-career-essentials.html  /credential-microsoft-career-essentials  301!
 /credential-nachi-ax-plc-io.html  /credential-nachi-ax-plc-io  301!
 /credential-nachi-fd-operation-programming.html  /credential-nachi-fd-operation-programming  301!
+/credential-bosch-oracle-primavera-p6-ppm-advanced-features.html  /credential-bosch-oracle-primavera-p6-ppm-advanced-features  301!
+/credential-bosch-oracle-database-xe-11gr2-jump-start.html  /credential-bosch-oracle-database-xe-11gr2-jump-start  301!
 /credential-osha-10-hour.html  /credential-osha-10-hour  301!
 /credential-procore-admin-1.html  /credential-procore-admin-1  301!
 /credential-procore-admin-2.html  /credential-procore-admin-2  301!
@@ -85,3 +87,21 @@ https://www.samkhalaf.org/*  https://samkhalaf.org/:splat  301!
 /projects.html  /projects  301!
 /resume.html  /resume  301!
 /west-valley-phoenix.html  /west-valley-phoenix  301!
+
+# 3. Jan 1, 2027: the eight Bluebeam record cards were replaced by the real stamps of completion; old image addresses move to the new files.
+/assets/sam-khalaf-bluebeam-revu-essentials-credential.webp  /assets/sam-khalaf-bluebeam-revu-essentials-certificate.webp  301!
+/assets/sam-khalaf-bluebeam-revu-essentials-credential-thumb.webp  /assets/sam-khalaf-bluebeam-revu-essentials-certificate-thumb.webp  301!
+/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-engineers-credential.webp  /assets/sam-khalaf-bluebeam-start-using-bluebeam-for-engineers-certificate.webp  301!
+/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-engineers-credential-thumb.webp  /assets/sam-khalaf-bluebeam-start-using-bluebeam-for-engineers-certificate-thumb.webp  301!
+/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-1-credential.webp  /assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-1-certificate.webp  301!
+/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-1-credential-thumb.webp  /assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-1-certificate-thumb.webp  301!
+/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-2-credential.webp  /assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-2-certificate.webp  301!
+/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-2-credential-thumb.webp  /assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-2-certificate-thumb.webp  301!
+/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-3-credential.webp  /assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-3-certificate.webp  301!
+/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-3-credential-thumb.webp  /assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-3-certificate-thumb.webp  301!
+/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-estimators-credential.webp  /assets/sam-khalaf-bluebeam-start-using-bluebeam-for-estimators-certificate.webp  301!
+/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-estimators-credential-thumb.webp  /assets/sam-khalaf-bluebeam-start-using-bluebeam-for-estimators-certificate-thumb.webp  301!
+/assets/sam-khalaf-bluebeam-studio-sessions-for-administrators-credential.webp  /assets/sam-khalaf-bluebeam-studio-sessions-for-administrators-certificate.webp  301!
+/assets/sam-khalaf-bluebeam-studio-sessions-for-administrators-credential-thumb.webp  /assets/sam-khalaf-bluebeam-studio-sessions-for-administrators-certificate-thumb.webp  301!
+/assets/sam-khalaf-bluebeam-form-editing-and-creation-credential.webp  /assets/sam-khalaf-bluebeam-form-editing-and-creation-certificate.webp  301!
+/assets/sam-khalaf-bluebeam-form-editing-and-creation-credential-thumb.webp  /assets/sam-khalaf-bluebeam-form-editing-and-creation-certificate-thumb.webp  301!

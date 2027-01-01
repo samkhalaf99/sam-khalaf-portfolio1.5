@@ -1,5 +1,21 @@
-SAM KHALAF — PORTFOLIO (samkhalaf.org), version 17 (clean URLs)
+SAM KHALAF — PORTFOLIO (samkhalaf.org), version 18 (Jan 1, 2027)
 =================================================
+
+CHANGES IN VERSION 18 (January 1, 2027)
+- Eight of the ten Bluebeam University credentials now show the real stamp of
+  completion (assets/sam-khalaf-bluebeam-<slug>-certificate.webp, with the PDF
+  in assets/docs/certificates/cert-bluebeam-<slug>.pdf and a Verify link to
+  verify.skilljar.com). Their old record-card addresses 301 to the new files
+  (_redirects, section 3). Document Editing and Manipulation and Processing
+  Document Content still show record cards until their PDFs are sent.
+- New issuer group "Bosch" (certs-bosch) with two training certificates from
+  December 7, 2026: Oracle Primavera P6 PPM Professional Advanced Features and
+  Oracle Database XE 11gR2 Jump Start Guide. Square issuer logo:
+  assets/logo-bosch-mark.webp. Counts are now 63 credentials / 60 in the PDF
+  bundle, whose cover sheet was rebuilt (two columns, Bluebeam and Bosch listed).
+- Form Editing and Creation, and the two Bosch certificates, come from
+  484 px screenshots upscaled to 1600 px; replace them from PDFs when available
+  (same file names).
 
 This folder is flat on purpose: every page is one file at the top level and
 assets/ is the only folder. That is what GitHub's web uploader can take in
@@ -39,7 +55,7 @@ problem this convention fixed.
     index.html                  home
     about.html                  biography (AboutPage + full Person schema)
     resume.html                 résumé as a web page, with the PDF download
-    credentials.html            all 61 credentials with certificate records
+    credentials.html            all 63 credentials with certificate records
     projects.html               index of the five case studies
     project-*.html              the five case-study pages
     articles.html               articles index
@@ -98,12 +114,12 @@ WHAT IS IN PLACE FOR SEARCH
   Khalaf" is in every title, in the home page H1, the About heading, the
   questions heading, the footer and the image alt text; the case-study pages
   carry "by Sam Khalaf" in their titles and headings.
-- Image search: all 61 credentials have an image under the name
-  (assets/sam-khalaf-<slug>-certificate.webp, 1600 px wide; 11 digital-only
+- Image search: all 63 credentials have an image under the name
+  (assets/sam-khalaf-<slug>-certificate.webp, 1600 px wide; 3 digital-only
   credentials have a record card, ...-credential.webp). Every grid thumbnail
   and page image has alt text that starts with "Sam Khalaf's", the lightbox
   captions and figure captions name him too, and sitemap.xml lists the image
-  of each credential page plus all 61 on credentials.html. See "GOOGLE
+  of each credential page plus all 63 on credentials.html. See "GOOGLE
   IMAGES" in SEO-PLAYBOOK.txt for the Search Console steps.
 - One address per page: _redirects sends www to the apex (301) and every
   /<page>.html to /<page> (301), and the canonical tags, sitemap, feeds and
@@ -226,13 +242,14 @@ COMMON EDITS
                         credentials.html, write the alt text in the same
                         form as its neighbours ("Sam Khalaf's <name>
                         certificate (<issuer>, <Mon YYYY>)"), and update the
-                        counts (the issuer line, the "All 61" summary, the
-                        "61" in the facts strip, "All 50 certificates" on the
+                        counts (the issuer line, the "All 63" summary, the
+                        "63" in the facts strip, "All 60 certificates" on the
                         download block). A credential that was issued
                         digitally with no certificate picture gets a record
                         card instead (assets/sam-khalaf-<slug>-credential.webp,
                         drawn in the site's style with the issuer, date and
-                        certificate number; the Bluebeam group shows how), so
+                        certificate number; the two remaining Bluebeam record
+                        cards show how), so
                         that every credential page has an image to index. To
                         refresh the bundle assets/docs/Sam-Khalaf-
                         certifications.pdf, merge the single PDFs in the
@@ -257,8 +274,8 @@ COMMON EDITS
                         paragraph and keeps the rest inside <details
                         class="quote-more">. The first card is featured
                         (wider, larger type); put the strongest quote first.
-- Credential pages:     every one of the 61 credentials has its own page,
-                        credential-<name>.html (61 files), with the
+- Credential pages:     every one of the 63 credentials has its own page,
+                        credential-<name>.html (63 files), with the
                         certificate image (or record card), its PDF, issuer,
                         date, what it covers and links to the work that uses
                         it. Each page's image is its primaryImageOfPage, with

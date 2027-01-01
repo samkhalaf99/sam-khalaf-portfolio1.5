@@ -6,12 +6,12 @@ Sam Khalaf designs, integrates and commissions Ignition SCADA/HMI, PLC (Allen-Br
 
 ## Pages
 
-- [Home](https://samkhalaf.org/): about, experience, projects, interactive HMI demo, skills, 61 credentials, education, recommendations, contact
+- [Home](https://samkhalaf.org/): about, experience, projects, interactive HMI demo, skills, 63 credentials, education, recommendations, contact
 - [About Sam Khalaf](https://samkhalaf.org/about): biography, quick facts, where he is based, how to reach him
 - [Résumé](https://samkhalaf.org/resume): the résumé as a web page, with the PDF
-- [Credentials](https://samkhalaf.org/credentials): all 61 certifications, trainings and courses with certificate images
-- [All certificates, one PDF](https://samkhalaf.org/assets/docs/Sam-Khalaf-certifications.pdf): the 50 issued certificates with a cover sheet; each is also at /assets/docs/certificates/<name>.pdf
-- Each of the 61 credentials has its own page at https://samkhalaf.org/credential-<name>, for example https://samkhalaf.org/credential-ignition-gold, with the certificate image, PDF, issuer, date and what it covers
+- [Credentials](https://samkhalaf.org/credentials): all 63 certifications, trainings and courses with certificate images
+- [All certificates, one PDF](https://samkhalaf.org/assets/docs/Sam-Khalaf-certifications.pdf): the 60 issued certificates with a cover sheet; each is also at /assets/docs/certificates/<name>.pdf
+- Each of the 63 credentials has its own page at https://samkhalaf.org/credential-<name>, for example https://samkhalaf.org/credential-ignition-gold, with the certificate image, PDF, issuer, date and what it covers
 - [Projects](https://samkhalaf.org/projects): index of the five case studies
 - [Glossary](https://samkhalaf.org/glossary): SCADA, BMS/EMS and PLC terms defined in plain language
 - [West Valley, Phoenix](https://samkhalaf.org/west-valley-phoenix): where Sam Khalaf is based and the data center controls work in the region

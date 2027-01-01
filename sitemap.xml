@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://samkhalaf.org/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-headshot-800.webp</image:loc></image:image>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://samkhalaf.org/about</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-headshot-800.webp</image:loc></image:image>
@@ -30,13 +30,13 @@
   </url>
   <url>
     <loc>https://samkhalaf.org/resume</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://samkhalaf.org/credentials</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-ignition-gold-certificate.webp</image:loc></image:image>
@@ -53,18 +53,20 @@
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-admin-2-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-admin-3-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-procore-admin-series-certificate.webp</image:loc></image:image>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-revu-essentials-credential.webp</image:loc></image:image>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-engineers-credential.webp</image:loc></image:image>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-1-credential.webp</image:loc></image:image>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-2-credential.webp</image:loc></image:image>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-3-credential.webp</image:loc></image:image>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-estimators-credential.webp</image:loc></image:image>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-studio-sessions-for-administrators-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-revu-essentials-certificate.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-engineers-certificate.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-1-certificate.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-2-certificate.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-3-certificate.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-estimators-certificate.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-studio-sessions-for-administrators-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-document-editing-and-manipulation-credential.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-processing-document-content-credential.webp</image:loc></image:image>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-form-editing-and-creation-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-form-editing-and-creation-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-nachi-fd-operation-programming-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-nachi-ax-plc-io-certificate.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bosch-oracle-primavera-p6-ppm-advanced-features-certificate.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bosch-oracle-database-xe-11gr2-jump-start-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-osha-10-hour-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-networking-fundamentals-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-udemy-rslogix-5000-certificate.webp</image:loc></image:image>
@@ -316,52 +318,52 @@
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-bluebeam-revu-essentials</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-revu-essentials-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-revu-essentials-certificate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-engineers</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-engineers-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-engineers-certificate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-1</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-1-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-1-certificate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-2</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-2-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-2-certificate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-project-managers-tier-3</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-3-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-3-certificate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-bluebeam-start-using-bluebeam-for-estimators</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-estimators-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-estimators-certificate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-bluebeam-studio-sessions-for-administrators</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-studio-sessions-for-administrators-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-studio-sessions-for-administrators-certificate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-bluebeam-document-editing-and-manipulation</loc>
@@ -379,10 +381,10 @@
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-bluebeam-form-editing-and-creation</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-form-editing-and-creation-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-form-editing-and-creation-certificate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-nachi-fd-operation-programming</loc>
@@ -397,6 +399,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-nachi-ax-plc-io-certificate.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://samkhalaf.org/credential-bosch-oracle-primavera-p6-ppm-advanced-features</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bosch-oracle-primavera-p6-ppm-advanced-features-certificate.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://samkhalaf.org/credential-bosch-oracle-database-xe-11gr2-jump-start</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bosch-oracle-database-xe-11gr2-jump-start-certificate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-osha-10-hour</loc>

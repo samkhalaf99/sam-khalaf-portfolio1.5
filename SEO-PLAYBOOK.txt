@@ -43,19 +43,21 @@ GOOGLE IMAGES — THE CERTIFICATES UNDER YOUR NAME
 Google Images ranks a picture by the page it sits on and by the words
 attached to it: file name, alt text, caption, the text around it, the page
 title, and the ImageObject record. All of that now says "Sam Khalaf" for
-every one of the 61 credentials:
+every one of the 63 credentials:
   - assets/sam-khalaf-<slug>-certificate.webp, 1600 px wide (the earlier
     cert-*.webp files were 480-800 px and had no name in the file name);
-  - the ten Bluebeam credentials and the LinkedIn Learning Industrial
-    Automation course, which had no certificate picture, now have a record
-    card image (assets/sam-khalaf-<slug>-credential.webp) with the issuer,
-    date and certificate number, so their pages have something to index;
+  - eight of the ten Bluebeam credentials show the real stamp of completion
+    since Jan 1, 2027 (...-certificate.webp, old record-card addresses 301 to
+    them); the other two Bluebeam credentials and the LinkedIn Learning
+    Industrial Automation course, which have no certificate picture yet, have
+    a record card image (assets/sam-khalaf-<slug>-credential.webp) with the
+    issuer, date and certificate number, so their pages have something to index;
   - alt text "Sam Khalaf's <name> certificate (<issuer>, <date>)" on every
     thumbnail and page image, captions that name you, an ImageObject per page
     with name, caption, size, thumbnail and creator, and IPTC/XMP metadata
     inside each file (creator, credit, copyright, web statement = the page);
-  - sitemap.xml lists each credential page's image and all 61 images on
-    credentials.html, served at /credentials (135 image entries in all).
+  - sitemap.xml lists each credential page's image and all 63 images on
+    credentials.html, served at /credentials (146 image entries in all).
 
 What to do, in Search Console (search.google.com/search-console):
 1. Sitemaps: open the samkhalaf.org sitemap entry and submit
@@ -73,7 +75,7 @@ What to do, in Search Console (search.google.com/search-console):
    credentials page; they do not all need a manual request.
 3. After two to four weeks: Performance > Search type: Image shows which
    certificate pictures are appearing and for which queries; Indexing >
-   Pages shows how many of the 61 pages are in. New image URLs usually take
+   Pages shows how many of the 63 pages are in. New image URLs usually take
    two to eight weeks to show up in Google Images, and a picture shows for
    the query "Sam Khalaf" only once its page is indexed and associated with
    the name, so the profile links below matter here as much as on the site.
@@ -88,10 +90,11 @@ Two things that would raise the quality of what Google shows:
   download the certificate as a PDF with real text in it; from those the
   1600 px images come out sharp instead of upscaled. Keep the same file
   names when you replace them.
-- The real Bluebeam University certificates (Bluebeam University > My
+- The two Bluebeam University certificates still missing (Document Editing
+  and Manipulation, Processing Document Content: Bluebeam University > My
   Transcript > the certificate link for each course) and the LinkedIn
-  Learning certificate for Industrial Automation. They can replace the
-  record cards, same file names, and the record cards stay a fallback.
+  Learning certificate for Industrial Automation. They replace the record
+  cards the way the other eight Bluebeam ones did on Jan 1, 2027.
 
 SOURCE CARDS IN GOOGLE'S AI ANSWER — HOW TO GET MANY OF THEM
 -------------------------------------------------------------
@@ -219,7 +222,7 @@ GitHub profile README (repository samkhalaf99/samkhalaf99, file README.md):
    and data center BMS/EMS. Ignition Gold Certified.
 
    - Portfolio and case studies: https://samkhalaf.org
-   - Credentials (61): https://samkhalaf.org/credentials
+   - Credentials (63): https://samkhalaf.org/credentials
    - LinkedIn: https://www.linkedin.com/in/samkhalaf99
    - YouTube: https://www.youtube.com/@samkhalaf99
 
