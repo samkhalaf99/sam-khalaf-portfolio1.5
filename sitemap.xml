@@ -60,7 +60,7 @@
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-project-managers-tier-3-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-start-using-bluebeam-for-estimators-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-studio-sessions-for-administrators-certificate.webp</image:loc></image:image>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-document-editing-and-manipulation-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-document-editing-and-manipulation-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-processing-document-content-credential.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-form-editing-and-creation-certificate.webp</image:loc></image:image>
     <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-nachi-fd-operation-programming-certificate.webp</image:loc></image:image>
@@ -367,10 +367,10 @@
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-bluebeam-document-editing-and-manipulation</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-document-editing-and-manipulation-credential.webp</image:loc></image:image>
+    <image:image><image:loc>https://samkhalaf.org/assets/sam-khalaf-bluebeam-document-editing-and-manipulation-certificate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://samkhalaf.org/credential-bluebeam-processing-document-content</loc>
