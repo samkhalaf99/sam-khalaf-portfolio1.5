@@ -945,6 +945,12 @@ body.lb-locked{overflow:hidden}
 .tl-step::after{content:"";position:absolute;right:-1px;bottom:0;width:0;height:calc(var(--tl-row) + var(--tl-gap));border-left:1.5px dashed #c9a96a}
 .tl-step-up{justify-self:start;width:0;border-top:0}
 .tl-step-up::after{right:auto;left:-1px}
+.tl-key .k-move{width:0;height:.7rem;border-left:1.5px solid #a8894e;border-radius:0;vertical-align:-2px;margin-right:.45rem}
+.tl-years .tl-move{left:calc((var(--c) - 1) / 88 * 100%);top:.15rem;height:calc(.85rem + .55rem + 6 * var(--tl-row) + 5 * var(--tl-gap));border-left:1.5px solid #a8894e;padding:0;z-index:4;pointer-events:none;overflow:visible}
+.tl-years .tl-move::before{content:"";position:absolute;left:-4.25px;top:-3px;width:7px;height:7px;border-radius:50%;background:#a8894e}
+.tl-years .tl-move em{position:absolute;right:.5rem;bottom:.3rem;font:600 .62rem/1 var(--mono);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#8a6d3b;white-space:nowrap;background:#fff;padding:.18rem .35rem;border-radius:3px}
+.tl-years .tl-move em span{position:static;left:auto;top:auto;height:auto;padding:0;border:0;font:inherit;color:inherit;letter-spacing:inherit}
+.tl-years .tl-move em::after{content:"";position:absolute;right:-.5rem;top:50%;width:.5rem;border-top:1px solid #a8894e}
 .quick{display:grid;gap:1.5rem 2.5rem;margin-top:2.5rem;padding:2rem 2.25rem;border:1px solid var(--line);border-radius:var(--r-l);background:linear-gradient(180deg,#fff,var(--bg));box-shadow:var(--shadow-s)}
 .quick-head .eyebrow{margin-bottom:.5rem}
 .quick-head h2{font-size:clamp(1.8rem,3vw,2.4rem);margin:0;line-height:1.05}
@@ -1165,3 +1171,6 @@ h3,h4{color:var(--ink)}
 .gl-entry dd{font-size:1rem;line-height:1.7;color:var(--ink-2)}
 .gl-link{color:var(--ink-3)}
 @media(min-width:48rem){.gl-entry{grid-template-columns:14rem minmax(0,1fr);gap:1.5rem;align-items:start}.gl-entry dt{padding-top:.1rem}}
+@media(max-width:47.99rem){.tl-years span.tl-move{display:block}.tl-years .tl-move em{font-size:.54rem;letter-spacing:.06em}.tl-years .tl-move .tl-long{display:none}.tl-years .tl-move .tl-short{display:inline}}
+@media(min-width:48rem){.tl-years .tl-move .tl-long{display:inline}.tl-years .tl-move .tl-short{display:none}}
+@media(max-width:47.99rem){.tl-years .tl-move::before{display:none}}
